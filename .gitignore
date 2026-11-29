@@ -11,6 +11,9 @@ _site
 _version.yml
 .jekyll-cache
 .claude
+.plan
+.knowledge
+.tmp
 node_modules
 test-results
 playwright-report
