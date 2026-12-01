@@ -14,7 +14,7 @@ MOLGENIS is free and open source (LGPLv3). You do not need your own bioinformati
 {% endfor %}
 ## Docs
 
-- [Documentation]({{ '/docs.html' | absolute_url }}): manuals of each tool, issue trackers and publications
+- [Documentation]({{ '/docs.html' | absolute_url }}): manuals of each tool, free support, issue trackers and publications
 
 ## Services
 

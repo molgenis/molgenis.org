@@ -13,10 +13,10 @@ offers:
     description: Start your own virtual machine from our MOLGENIS template on SURF Research Cloud. You pay SURF, or a SURF grant can cover it.
   - id: own-infrastructure
     name: Help for your IT
-    description: We help your IT run MOLGENIS on your own Linux servers or Kubernetes, free on fair use or paid by a project.
+    description: We help your IT run MOLGENIS on your own Linux servers or Kubernetes, paid by a project.
   - id: training
     name: Training and data-management help
-    description: Training and data-management help on request, free on fair use or paid by a project.
+    description: Training and data-management help on request, paid by a project.
   - id: hpc
     name: HPC and AI clusters
     description: High performance computing clusters with GPUs for large-scale genomic analysis and AI. UMCG users get a free base tier; larger use and use by others is fee for service or included in a project.
@@ -55,13 +55,13 @@ First step: [SURF Research Cloud](https://www.surf.nl/en/services/compute/surf-r
 
 <h2 id="own-infrastructure">{{ page.offers[2].name }}</h2>
 
-We regularly install MOLGENIS at other hospitals. We help your IT run MOLGENIS on your own Linux servers or Kubernetes, in the [ways above](#run-it-yourself). The help is free on fair use (as in [training](#training)) or paid by a project.
+We regularly install MOLGENIS at other hospitals. We help your IT run MOLGENIS on your own Linux servers or Kubernetes, in the [ways above](#run-it-yourself). The help is paid by a project. For free help on fair use, see [Support](/docs.html#support).
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
 
 <h2 id="training">{{ page.offers[3].name }}</h2>
 
-We give training and data-management help on request. It is free on fair use: questions by email or GitHub issue, and a first call to scope the work. Work planned as a project (modelling, loading data, training sessions) is paid by a project.
+We give training and data-management help on request. Work planned as a project (modelling, loading data, training sessions) is paid by a project. For free help on fair use, see [Support](/docs.html#support).
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
 
