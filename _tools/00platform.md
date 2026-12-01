@@ -17,6 +17,7 @@ It is for data managers and principal investigators who run a research database 
 - [Data capture forms](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_forms) generated from your model.
 - [Upload and download](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_updownload) your data as CSV or Excel.
 - [Search and filter](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_tables) every table.
+- Dashboards with counts, bar, column, pie and scatter charts, and maps.
 - [Role-based permissions](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_permissions) per database.
 - A changelog of every edit, when you switch it on.
 - A [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), a [batch API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) and a [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient) for your scripts.
