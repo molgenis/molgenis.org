@@ -11,7 +11,7 @@ MOLGENIS Catalogue is an open-source data catalog for health data. It describes 
 
 It is for consortia, data stewards and data managers who must make their data findable, and for researchers who search for cohorts, samples and variables.
 
-The catalogue publishes its metadata as RDF using DCAT-AP, the Health-RI core metadata schema and terms from HealthDCAT-AP, the draft metadata standard of the European Health Data Space (EHDS). MOLGENIS catalogues are harvested by Health-RI, the Dutch national health data infrastructure, today.
+The catalogue publishes its metadata as RDF using DCAT-AP, the Health-RI core metadata schema and terms from HealthDCAT-AP, the draft metadata standard of the European Health Data Space (EHDS). Each catalogue is also a FAIR Data Point. MOLGENIS catalogues are harvested by Health-RI, the Dutch national health data infrastructure, today.
 
 Standards change fast, so we publish the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) that MOLGENIS ships. Any catalogue can validate its own export at `<server>/<schema>/api/rdf?validate=<set>`; see the [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf).
 
