@@ -34,6 +34,8 @@ The **Genomics Coordination Center (GCC)**, University Medical Center Groningen 
 
 It runs at UMCG, under UMCG's information security policies, which include ISO 27001 certification.
 
+Only need a catalogue for your consortium? Any consortium can join the [shared MOLGENIS data catalogue](/communities.html#multi-center-cohort-studies).
+
 Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf), [Example service agreement](/attachments/MOLGENIS_DVO_annex4_20201120.pdf)
 
 <h2 id="run-it-yourself">Run it yourself</h2>
