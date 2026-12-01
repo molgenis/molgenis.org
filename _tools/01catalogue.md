@@ -16,8 +16,6 @@ The catalogue publishes its metadata as RDF using DCAT-AP, the Health-RI core me
 
 Standards change fast, so we publish the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) that MOLGENIS ships. See the [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf).
 
-<img class="screenshot" src="/images/tools/catalogue-network.jpg" width="1600" height="1002" alt="The catalogue of the EU Child Cohort Network on molgeniscatalogue.org: 49 data and sample collections, 3 networks and 2405 harmonised variables, each with a button to browse them.">
-
 ## Features
 
 - Describe collections, such as cohorts, biobanks, registries and data sources, and the networks they belong to: contents, design, contacts, and access and usage conditions.
@@ -27,6 +25,8 @@ Standards change fast, so we publish the [SHACL shapes](https://github.com/molge
 - Staging areas where each data source fills out its own metadata.
 - Upload variable metadata from spreadsheets.
 - Researchers select the collections they need and request access.
+
+<img class="screenshot" src="/images/tools/catalogue-network.jpg" width="1600" height="1002" alt="The catalogue of the EU Child Cohort Network on molgeniscatalogue.org: 49 data and sample collections, 3 networks and 2405 harmonised variables, each with a button to browse them.">
 
 ## How to get it
 

@@ -12,8 +12,6 @@ MOLGENIS VIP does variant interpretation for rare disease. It is an open-source 
 
 It is for clinical geneticists, laboratory specialists and bioinformaticians in genome diagnostics, and for researchers who look for the cause of a rare disease.
 
-<img class="screenshot" src="/images/tools/vip-report.png" width="1600" height="547" alt="VIP report for sample HG002: the reported variants with their position, genotypes of the trio, effect, gene, inheritance pattern and HPO phenotype, sorted by CAPICE score, with filters for variant type, locus, gene and phenotype.">
-
 ## Features
 
 - Input as fastq, bam, cram, g.vcf or vcf.
@@ -25,6 +23,8 @@ It is for clinical geneticists, laboratory specialists and bioinformaticians in 
 - An interactive HTML report with a genome browser, from report templates that you can change.
 - GRCh38, and GRCh37 and T2T through liftover.
 - Built with Nextflow. It runs its tools in Apptainer containers on Linux, and uses Slurm when the system has it.
+
+<img class="screenshot" src="/images/tools/vip-report.png" width="1600" height="547" alt="VIP report for sample HG002: the reported variants with their position, genotypes of the trio, effect, gene, inheritance pattern and HPO phenotype, sorted by CAPICE score, with filters for variant type, locus, gene and phenotype.">
 
 ## How to get it
 

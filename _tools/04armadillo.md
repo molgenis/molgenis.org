@@ -12,8 +12,6 @@ MOLGENIS Armadillo does federated analysis with DataSHIELD. Each site keeps its 
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
 
-<img class="screenshot" src="/images/tools/armadillo-setup.png" width="778" height="694" alt="Federated analysis with DataSHIELD: a researcher sends DataSHIELD analysis commands from R to three biobanks, two running Armadillo and one running Opal, and gets back only non-disclosive statistics. The data stays at each biobank.">
-
 ## Features
 
 - Upload CSV or TSV files in the web interface or with the Armadillo R package. Armadillo stores them as Parquet files, and other files through DataSHIELD resources.
@@ -24,6 +22,8 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 - Lighter and quicker than Opal, because it stores Parquet files instead of a relational database.
 - Runs as a Java application or in Docker.
 - Support for federated learning with Flower is in development.
+
+<img class="screenshot" src="/images/tools/armadillo-setup.png" width="778" height="694" alt="Federated analysis with DataSHIELD: a researcher sends DataSHIELD analysis commands from R to three biobanks, two running Armadillo and one running Opal, and gets back only non-disclosive statistics. The data stays at each biobank.">
 
 ## How to get it
 
