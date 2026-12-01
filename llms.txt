@@ -6,7 +6,7 @@ permalink: /llms.txt
 
 > {{ site.description }}
 
-MOLGENIS is free and open source (LGPLv3). Run it yourself, start it on SURF Research Cloud from our VM template, or let our team host and support it for you.
+MOLGENIS is free and open source (LGPLv3). You do not need your own bioinformaticians to run MOLGENIS. Run it yourself, start it on SURF Research Cloud from our VM template, or let our team host and support it for you.
 
 ## Tools
 
@@ -14,5 +14,8 @@ MOLGENIS is free and open source (LGPLv3). Run it yourself, start it on SURF Res
 {% endfor %}
 ## Docs
 
-- [Documentation]({{ '/docs.html' | absolute_url }}): manuals of each tool and publications
+- [Documentation]({{ '/docs.html' | absolute_url }}): manuals of each tool, issue trackers and publications
+
+## Services
+
 - [Services]({{ '/services/' | absolute_url }}): hosting, SURF Research Cloud, help to run it on your own infrastructure, HPC and AI, training and help

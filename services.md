@@ -12,8 +12,8 @@ offers:
     name: Start it yourself on SURF Research Cloud
     description: Start your own virtual machine from our MOLGENIS template on SURF Research Cloud. You pay SURF, or a SURF grant can cover it.
   - id: own-infrastructure
-    name: Run it on your own infrastructure
-    description: We help your IT run MOLGENIS on your own Linux servers or Kubernetes.
+    name: Help for your IT
+    description: We help your IT run MOLGENIS on your own Linux servers or Kubernetes, free on fair use or paid by a project.
   - id: training
     name: Training and data-management help
     description: Training and data-management help on request, free on fair use or paid by a project.
@@ -24,11 +24,13 @@ offers:
 
 Our team [hosts it](#hosting), you [run it yourself](#run-it-yourself), you [start it on SURF](#surf), or we [help your IT run it](#own-infrastructure). We also offer [HPC and AI clusters with GPUs](#hpc) and give [training and data-management help](#training).
 
+We built it for that: [MOLGENIS Research: Advanced bioinformatics data software for non-bioinformaticians](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty742/5085379) (Van der Velde et al, Bioinformatics, 2018).
+
 Manuals and issue trackers are in [Docs](/docs.html).
 
 <h2 id="hosting">{{ page.offers[0].name }}</h2>
 
-The **Genomics Coordination Center (GCC)**, University Medical Center Groningen (UMCG), runs a private MOLGENIS server for you, fee for service. Contact us for a quote: <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
+The **Genomics Coordination Center (GCC)**, University Medical Center Groningen (UMCG), runs a private MOLGENIS server for you as managed hosting, fee for service. Contact us for a quote: <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
 
 It runs at UMCG, under UMCG's information security policies, which include ISO 27001 certification.
 
@@ -36,7 +38,7 @@ Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf), [E
 
 <h2 id="run-it-yourself">Run it yourself</h2>
 
-MOLGENIS is free and open source (LGPLv3). Try it on your own computer with Docker Compose.
+MOLGENIS is free and open source (LGPLv3), so you can self-host it. Try it on your own computer with Docker Compose.
 
 We ship MOLGENIS in three ways:
 - a Linux package for Ubuntu (apt) and Red Hat (yum) that runs as a system service
