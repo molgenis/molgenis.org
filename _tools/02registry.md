@@ -2,7 +2,7 @@
 name: registry
 permalink: /registry/
 title: "MOLGENIS Registry: open-source patient registry software"
-excerpt: "Open-source patient registry software for rare disease and other patient groups: data capture forms, follow-up over time and a catalogue of the registry, from a ready-made template."
+excerpt: "Open-source patient registry software for rare disease and other patient groups: data capture forms, follow-up over time and a public dashboard."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Security_1980517_blue.svg
 ---

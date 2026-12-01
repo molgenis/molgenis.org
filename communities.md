@@ -6,7 +6,7 @@ excerpt: "MOLGENIS research communities in biobanking, cancer, exposome, genetic
 ---
 
 <a id="top"/>
-<div class="community-nav">
+<div class="page-nav">
 <p>
 {% for item in site.communities  %}
   <a href="#{{ item.name | strip | slugify }}">{{ item.name }}</a> {% unless forloop.last %}- {% endunless %}

@@ -1,8 +1,8 @@
 ---
 name: platform
 permalink: /platform/
-title: "MOLGENIS Research Data Platform: open-source research data management from your data model"
-excerpt: "Open-source research data management software: describe your data model, and get data capture forms, upload templates, search and a GraphQL API for it."
+title: "MOLGENIS Research Data Platform: open-source research data management"
+excerpt: "Open-source research data management software: describe your data model and get data capture forms, upload templates, search and a GraphQL API."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
 ---

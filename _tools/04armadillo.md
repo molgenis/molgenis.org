@@ -2,7 +2,7 @@
 name: armadillo
 permalink: /armadillo/
 title: "MOLGENIS Armadillo: federated analysis with DataSHIELD and Flower"
-excerpt: "Federated analysis with DataSHIELD and Flower: each site keeps its individual-level data on its own Armadillo server, and researchers analyse the data of many sites without moving it."
+excerpt: "Federated analysis with DataSHIELD and Flower: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
 ---

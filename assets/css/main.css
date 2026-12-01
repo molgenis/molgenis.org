@@ -201,17 +201,6 @@ header h1 {
   font-size: 4.8rem;
   line-height: 4.8rem;
 }
-.tool-switcher {
-  font-size: 1.6rem;
-  line-height: 3.0rem;
-  margin-top: 1.2rem;
-}
-header h1 .subtitle {
-  display: block;
-  font-size: 2.4rem;
-  line-height: 3.2rem;
-  margin-top: 1.2rem;
-}
 header p {
   font-size: 1.6rem;
   line-height: 3.0rem;
@@ -750,12 +739,12 @@ article {
   overflow-x: hidden;
 }
 
-.community-nav {
+.page-nav {
   width: 80%;
   margin: 0 auto;
   text-align: center;
 }
-.community-nav a {
+.page-nav a {
   white-space: nowrap;
 }
 

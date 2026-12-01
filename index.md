@@ -2,7 +2,7 @@
 title: MOLGENIS - the flexible research data platform
 intro: "MOLGENIS is free, open-source software to manage, find and analyse health research data, used by biobanks, cohorts, rare disease registries and large (inter)national research consortia. All MOLGENIS tools implement standards and FAIR principles, and adapt to new research through model-based configuration."
 layout: blue
-excerpt: "MOLGENIS is free, open-source software to manage, find and analyse health research data, used by biobanks, cohorts, rare disease registries and large (inter)national research consortia."
+excerpt: "Free, open-source software to manage, find and analyse health research data, used by biobanks, cohorts, rare disease registries and consortia."
 ---
 
 ## Tools
