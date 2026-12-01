@@ -11,6 +11,18 @@ MOLGENIS Research Data Platform is open-source research data management software
 
 It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it. Researchers looking for an open-source REDCap alternative for data capture in observational studies and registries use it too.
 
+## Features
+
+- Model your data in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema) or as a spreadsheet, with ontology terms.
+- [Data capture forms](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_forms) generated from your model.
+- [Upload and download](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_updownload) your data as CSV or Excel.
+- [Search and filter](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_tables) every table.
+- [Role-based permissions](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_permissions) per database.
+- A changelog of every edit, when you switch it on.
+- A [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), a [batch API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) and a [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient) for your scripts.
+- FAIR data sharing through [RDF](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) and [Beacon v2](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_beaconv2).
+- [Scripts and jobs](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_scripts_jobs) on the server, and [reports](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_reports) in SQL.
+
 ## How to get it
 
 - [Hosting by our team](/services/#hosting): we run a private server for you.

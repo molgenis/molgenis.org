@@ -13,7 +13,18 @@ It is for consortia, data stewards and data managers who must make their data fi
 
 The catalogue publishes its metadata as RDF using DCAT-AP, the Health-RI core metadata schema and terms from HealthDCAT-AP, the draft metadata standard of the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/). MOLGENIS catalogues are harvested by Health-RI, the Dutch national health data infrastructure, today.
 
-Standards change fast, so we publish the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) that MOLGENIS ships. Any catalogue can validate its own export at `<server>/<schema>/api/rdf?validate=<set>`; see the [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf).
+Standards change fast, so we publish the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) that MOLGENIS ships. See the [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf).
+
+## Features
+
+- Describe collections, such as cohorts, biobanks, registries and data sources, and the networks they belong to: contents, design, contacts, and access and usage conditions.
+- Data dictionaries: the variables each collection collects.
+- Common data models and harmonisations: how source variables map to the variables of a network.
+- Search and filter across catalogues, collections, networks and variables.
+- Staging areas where each data source fills out its own metadata.
+- Upload variable metadata from spreadsheets.
+- Researchers collect the collections they need and request access.
+- RDF export with DCAT-AP, Health-RI and HealthDCAT-AP terms, and a FAIR Data Point.
 
 ## How to get it
 

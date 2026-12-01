@@ -11,6 +11,15 @@ MOLGENIS VIP is an open-source pipeline for variant interpretation for rare dise
 
 It is for clinical geneticists, laboratory specialists and bioinformaticians in genome diagnostics, and for researchers who look for the cause of a rare disease.
 
+## Features
+
+- Short- and long-read sequencing data.
+- Best-practice annotations and classification trees.
+- CAPICE pathogenicity prediction.
+- Variant prioritization for rare disease diagnostics.
+- Interactive reports for decision support.
+- Runs its tools in Apptainer containers, on your own computer or on an HPC cluster.
+
 ## How to get it
 
 - [Our team runs VIP for you](/services/#hpc) on our HPC and AI clusters.

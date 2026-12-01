@@ -11,7 +11,12 @@ MOLGENIS Armadillo does federated analysis with DataSHIELD and Flower. Each site
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
 
-Data stewards manage data projects in the efficient Parquet format, grant access through a central login service such as Keycloak, and choose the DataSHIELD analysis profiles a server offers.
+## Features
+
+- Data projects that hold tabular data in the efficient Parquet format, or other files through DataSHIELD resources.
+- Access through a central login service, such as Keycloak or FusionAuth, with a trusted identity provider such as Life Science AAI.
+- DataSHIELD analysis profiles: ready-made sets of DataSHIELD analysis packages that you choose per server.
+- Researchers analyse the data of many servers at once from R, with DataSHIELD, or with Flower.
 
 ## How to get it
 

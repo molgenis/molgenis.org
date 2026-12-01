@@ -13,6 +13,16 @@ It is for principal investigators, project managers and data managers who set up
 
 You do not need your own bioinformaticians: we can host and support it for you.
 
+## Features
+
+- A ready-made patient registry template that you adapt to your disease.
+- Data capture forms and upload templates for the hospitals that take part.
+- Follow patients over time.
+- Role-based permissions, and a changelog of every edit.
+- A catalogue of the registry, so researchers can find it.
+- An ID bank that gives patients one ID across the databases of the hospitals.
+- A dashboard for European Reference Network registries.
+
 ## How to get it
 
 - [Hosting by our team](/services/#hosting): we run a private server for you.
