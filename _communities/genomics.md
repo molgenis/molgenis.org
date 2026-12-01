@@ -17,5 +17,5 @@ tools:
 ---
 
 MOLGENIS team has strong position in UMCG Dept of Genetics, and thus involved in both patient genome diagnostics, as well as large scale genomics research 
-projects. In particular MOLGENIS high performance compute facility, VIP variant interpreration pipeline and FAIR genomes data standard are cornerstones of 
+projects. In particular MOLGENIS high performance compute facility, VIP variant interpretation pipeline and FAIR genomes data standard are cornerstones of 
 our passion for genetics.

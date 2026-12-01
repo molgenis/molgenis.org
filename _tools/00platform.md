@@ -3,6 +3,7 @@ name: platform
 permalink: /tools/platform/
 title: "MOLGENIS Research Data Platform: open-source FAIR data management from your data model"
 excerpt: "Create a custom data model, then capture, query and manage your data, with upload templates generated from your model and user-friendly forms."
+repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
 ---
 
@@ -13,7 +14,7 @@ Using this model, you get tools to capture, query and manage your data.
 Quickly upload data files using templates generated from your model.
 Or enter data via user friendly forms.
 
-Source code: [github.com/molgenis/molgenis-emx2](https://github.com/molgenis/molgenis-emx2)
+Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
 
 Getting started:
 1. install [molgenis platform](https://molgenis.github.io/molgenis-emx2/#/molgenis/)

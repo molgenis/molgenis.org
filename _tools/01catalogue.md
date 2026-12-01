@@ -3,6 +3,7 @@ name: catalogue
 permalink: /tools/catalogue/
 title: "MOLGENIS Catalogue: FAIR data catalogues for health research"
 excerpt: "Create FAIR data catalogues, with support for FDP and DCAT, to increase discoverability and accelerate reuse of data and samples in health research."
+repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
 ---
 MOLGENIS Catalogue enables creation of FAIR data catalogues, including support for FDP and DCAT. In addition we provide MOLGENIS catalogue as a service to a
@@ -11,7 +12,7 @@ accelerate
 reuse of
 data and samples.
 
-Source code: [github.com/molgenis/molgenis-emx2](https://github.com/molgenis/molgenis-emx2)
+Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
 
 Getting started:
 1. install [molgenis platform](https://molgenis.github.io/molgenis-emx2/#/molgenis/)

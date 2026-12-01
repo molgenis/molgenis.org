@@ -3,12 +3,13 @@ name: registry
 permalink: /tools/registry/
 title: "MOLGENIS Registry: best practice of clinical, omics and imaging data on human subjects/patients"
 excerpt: "Best-practice templates for patient, mutation and disease knowledge, to understand relations between genetics, environment and disease."
+repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Security_1980517_blue.svg
 ---
 
 Best practice emx templates for patient, mutation and disease knowledge to understand relations between genetics, environment and disease.
 
-Source code: [github.com/molgenis/molgenis-emx2](https://github.com/molgenis/molgenis-emx2)
+Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
 
 Getting started:
 1. install [molgenis platform](https://molgenis.github.io/molgenis-emx2/#/molgenis/)
