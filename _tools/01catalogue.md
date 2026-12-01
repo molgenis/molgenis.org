@@ -5,6 +5,7 @@ title: "MOLGENIS Catalogue: open-source data catalog for health data"
 excerpt: "Open-source data catalog for health data: describe cohorts, biobanks and data sources down to their variables, and publish them as RDF with DCAT-AP terms."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
+screenshot: /images/tools/catalogue-network.jpg
 ---
 
 MOLGENIS Catalogue is an open-source data catalog for health data. It describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.
@@ -14,6 +15,8 @@ It is for consortia, data stewards and data managers who must make their data fi
 The catalogue publishes its metadata as RDF using DCAT-AP, the Health-RI core metadata schema and terms from HealthDCAT-AP, the draft metadata standard of the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/). MOLGENIS catalogues are harvested by Health-RI, the Dutch national health data infrastructure, today.
 
 Standards change fast, so we publish the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) that MOLGENIS ships. See the [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf).
+
+<img class="screenshot" src="/images/tools/catalogue-network.jpg" width="1600" height="1002" alt="The catalogue of the EU Child Cohort Network on molgeniscatalogue.org: 49 data and sample collections, 3 networks and 2405 harmonised variables, each with a button to browse them.">
 
 ## Features
 
