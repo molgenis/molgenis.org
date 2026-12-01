@@ -33,7 +33,7 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 
 ## Used by
 
-Networks use Armadillo for federated data analysis across their sites, among them [ERN GENTURIS](https://www.genturis.eu/), [ERN ITHACA](https://ern-ithaca.eu/) and the LifeCycle cohort network.
+Networks use Armadillo for federated data analysis across their sites, among them [ERN GENTURIS](https://www.genturis.eu/) and the LifeCycle cohort network.
 
 ## Docs
 

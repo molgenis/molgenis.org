@@ -8,7 +8,7 @@ logo: /images/noun_Security_1980517_blue.svg
 screenshot: /images/tools/registry-rd3.jpg
 ---
 
-MOLGENIS Registry is open-source patient registry software. It records patients or cases over time. Five European Reference Networks use it as their rare disease registry.
+MOLGENIS Registry is open-source patient registry software. It records patients or cases over time. Four European Reference Networks use it as their rare disease registry, and a fifth is setting one up.
 
 It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also an open-source REDCap alternative for a registry.
 
@@ -36,8 +36,8 @@ Our team can host it for you, with daily backups and support during office hours
 
 - [ERN CRANIO registry](https://www.ern-cranio.eu/ern-cranio-registry/), for rare craniofacial anomalies and ear, nose and throat disorders
 - [ERN GENTURIS registry](https://www.genturis.eu/l=eng/research/genturis-registry.html), for genetic tumour risk syndromes
-- [ERN ITHACA](https://ern-ithaca.eu/), for rare malformation syndromes and intellectual disability
-- [ERN ReCONNET](https://ern-reconnet.eu/), for rare connective tissue and musculoskeletal diseases
+- [ERN ITHACA registry](https://ern-ithaca.eu/our-research-activities/iliad/), for rare malformation syndromes and intellectual disability
+- [ERN ReCONNET](https://ern-reconnet.eu/), for rare connective tissue and musculoskeletal diseases (registry planned)
 - [ERN-Skin ERRAS registry](https://ern-skin.eu/erras-registry/), for rare and undiagnosed skin diseases
 - NESTOR, the Dutch registry of hereditary cancer risk, with a registry in each university medical centre
 - [International registry of Microvillus Inclusion Disease (MVID) patients and associated MYO5B, STX3 and STXBP2 mutations](http://www.mvid-central.org)
