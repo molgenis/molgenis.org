@@ -1,5 +1,6 @@
 ---
 name: cancer
+title: Cancer
 summary: Addressing major challenges in cancer research via national and EU data federations
 partners:
 - uncan-connect

@@ -18,7 +18,7 @@ email: <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 
 Find documentation for each MOLGENIS tool:
 - [Platform (EMX2)](https://molgenis.github.io/molgenis-emx2/#/molgenis/) — data platform manual
-- [Catalogue](https://molgenis.github.io/molgenis-emx2/#/catalogue/) — catalogue user guide
+- [Catalogue](https://molgenis.github.io/molgenis-emx2/#/catalogue/) — catalogue docs
 - [Variant Interpretation Pipeline (VIP)](https://molgenis.github.io/vip/) — installation & usage
 - [Armadillo (DataSHIELD)](https://molgenis.github.io/molgenis-service-armadillo/) — federated analysis manual
 - [HPC clusters](https://docs.gcc.rug.nl/) — cluster documentation

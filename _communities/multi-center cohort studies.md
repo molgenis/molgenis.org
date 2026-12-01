@@ -1,5 +1,6 @@
 ---
 name: multi-center cohort studies
+title: Multi-center cohort studies
 summary: population cohort studies provide longitudinal data concerning mental and
   physical health, sociodemographic, lifestyle, economic, and environmental factors.
 ---

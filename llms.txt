@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# MOLGENIS
+
+> {{ site.description }}
+
+MOLGENIS is free and open source (LGPLv3). Run it yourself, start it on SURF Research Cloud from our VM template, or let our team host and support it for you (paid support).
+
+## Tools
+
+{% for tool in site.tools %}- [{{ tool.title | split: ": " | first }}]({{ tool.url | absolute_url }}): {{ tool.excerpt | strip_html | strip }}
+{% endfor %}
+## Docs
+
+- [Documentation]({{ '/docs.html' | absolute_url }}): manuals of each tool and publications
+- [Hosting and support]({{ '/support.html' | absolute_url }}): hosting, support and free services

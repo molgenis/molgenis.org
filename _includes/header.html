@@ -29,20 +29,31 @@
   <meta name="theme-color" content="#ffffff">
   <meta name="version" content="{{ site.version }}">
 
+  {% if page.url == "/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "MOLGENIS",
+    "description": {{ site.description | jsonify }},
+    "url": "{{ site.url }}",
+    "logo": "{{ '/assets/img/logo_blue.png' | absolute_url }}",
+    "email": "{{ site.email }}"
+  }
+  </script>
+  {% elsif page.collection == "tools" %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "MOLGENIS",
-    "description": "{{ site.description }}",
-    "url": "{{ site.url }}",
+    "name": {{ page.title | split: ": " | first | jsonify }},
+    "description": {{ page.excerpt | strip_html | strip | jsonify }},
+    "url": "{{ page.url | absolute_url }}",
     "applicationCategory": "ScienceApplication",
     "license": "https://www.molgenis.org/LICENSE-LGPLv3.html",
-    "author": {
-      "@type": "Organization",
-      "name": "MOLGENIS Team",
-      "url": "{{ site.url }}"
-    }
+    "isBasedOn": { "@type": "SoftwareSourceCode", "codeRepository": "{{ page.repository }}" },
+    "author": { "@type": "Organization", "name": "MOLGENIS", "url": "{{ site.url }}" }
   }
   </script>
+  {% endif %}
 </head>

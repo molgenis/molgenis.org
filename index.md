@@ -9,10 +9,17 @@ excerpt: "MOLGENIS is an open-source platform for scientific data management, us
 
 ## Tools
 <p>MOLGENIS provides FAIR data infrastructure through flexible tools:</p>
+<ul>
+{% for tool in site.tools %}
+  {% assign parts = tool.title | split: ": " %}
+  <li><a href="{{ tool.url }}">{{ parts[0] }}</a>: {{ parts[1] }}</li>
+{% endfor %}
+</ul>
+<p>Run MOLGENIS yourself, start it on SURF Research Cloud from our VM template, or let our team host and support it for you (<a href="/support.html">paid support</a>).</p>
 <div style="text-align: center">
-<img src="/images/molgenis-cycle.png" alt="molgenis data lifecycle tools" style="width: 80%; height: auto;"/>
+<img src="/images/molgenis-cycle.png" alt="The MOLGENIS data lifecycle" style="width: 80%; height: auto;"/>
 </div>
-<p style="text-align: center" ><a href="/tools.html" class="bluebutton">Discover all MOLGENIS tools</a></p>
+<p style="text-align: center" ><a href="/tools/" class="bluebutton">Discover all MOLGENIS tools</a></p>
 
 ## Research communities
 MOLGENIS accelerates research with flexible IT tools, support and hosting:
