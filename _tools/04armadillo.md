@@ -5,11 +5,14 @@ title: "MOLGENIS Armadillo: federated analysis with DataSHIELD"
 excerpt: "Federated analysis with DataSHIELD: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
+screenshot: /images/tools/armadillo-setup.png
 ---
 
 MOLGENIS Armadillo does federated analysis with DataSHIELD. Each site keeps its individual-level data on its own Armadillo server. Researchers run privacy-preserving analyses on the data of many sites at once, and only non-disclosive results leave a site. Armadillo is a DataSHIELD server, like Opal, and MOLGENIS is an active partner in the [DataSHIELD organisation](https://wiki.datashield.org/).
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
+
+<img class="screenshot" src="/images/tools/armadillo-setup.png" width="778" height="692" alt="Federated analysis with DataSHIELD: a researcher sends DataSHIELD analysis commands from R to three biobanks, two running Armadillo and one running Opal, and gets back only non-disclosive statistics. The data stays at each biobank.">
 
 ## Features
 
