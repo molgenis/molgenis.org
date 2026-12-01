@@ -5,6 +5,7 @@ title: "MOLGENIS Registry: open-source patient registry software"
 excerpt: "Open-source patient registry software for rare disease and other patient groups: data capture forms, follow-up over time and a public dashboard."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Security_1980517_blue.svg
+screenshot: /images/tools/registry-rd3.jpg
 ---
 
 MOLGENIS Registry is open-source patient registry software. It records patients or cases over time. Registries for rare diseases and European Reference Networks run on it.
@@ -18,9 +19,12 @@ You do not need your own bioinformaticians. Our team can host and support it.
 - A ready-made patient registry template that you adapt to your disease.
 - Data capture forms and upload templates for the hospitals that take part.
 - Follow patients over time.
+- Link each patient's samples, experiments and result files, as RD3 does for rare disease.
 - Role-based permissions, and a changelog of every edit when you switch it on.
 - A catalogue of the registry, so researchers can find it.
 - A public registry dashboard: counts, charts such as sex, age at inclusion and enrolment over time, and a map of the hospitals that take part.
+
+<img class="screenshot" src="/images/tools/registry-rd3.jpg" width="1600" height="1155" alt="MOLGENIS-RD3, the rare disease database: an overview that counts the individuals, samples, experiments and files it holds.">
 
 ## How to get it
 
