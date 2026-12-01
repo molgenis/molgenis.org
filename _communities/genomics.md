@@ -1,5 +1,6 @@
 ---
 name: genetics
+title: Genetics
 summary: Co-analyzing genetic data from thousands of patients and citizens, including phenotypes, pedigrees, exome/genome
   sequencing, and multiomics data.
 partners:

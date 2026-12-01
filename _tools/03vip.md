@@ -1,5 +1,8 @@
 ---
 name: vip
+permalink: /tools/vip/
+title: "MOLGENIS VIP: variant interpretation pipeline for rare disease"
+excerpt: "A flexible human variant interpretation pipeline for rare disease, with CAPICE pathogenicity prediction and interactive reports for decision support."
 logo: /images/noun_Workflow_1110086_blue.svg
 ---
 MOLGENIS VIP is a flexible human Variant Interpretation Pipeline for rare disease using state-of-the-art pathogenicity prediction (CAPICE) and template-based

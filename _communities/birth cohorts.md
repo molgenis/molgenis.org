@@ -1,5 +1,6 @@
 ---
 name: birth cohorts
+title: Birth cohorts
 summary: Integrating pregnancy and childhood cohorts to jointly study early life to improve health across the full lifecycle. 
 partners:
 - lifecycle

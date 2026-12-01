@@ -1,0 +1,9 @@
+{% assign filtered_posts = site.posts | where_exp: "post", "post.tools contains include.tool" %}
+{% if filtered_posts.size > 0 %}
+News:
+<ul>
+  {% for post in filtered_posts %}
+    <li><a href="/news.html#{{post.title | slugify}}">{% if post.citation %}publication: {{post.citation}} {% else %}{{ post.title }}{% endif %}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}

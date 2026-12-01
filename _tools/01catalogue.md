@@ -1,8 +1,11 @@
 ---
 name: catalogue
+permalink: /tools/catalogue/
+title: "MOLGENIS Catalogue: FAIR data catalogues for health research"
+excerpt: "Create FAIR data catalogues, with support for FDP and DCAT, to increase discoverability and accelerate reuse of data and samples in health research."
 logo: /images/noun_Share_2020990_blue.svg
 ---
-MOLGENIS Catalogue enables creation of FAIR data catalogues, including support for FDP and DCAT. In addition we provide MOLGENIS catalogue as a service a
+MOLGENIS Catalogue enables creation of FAIR data catalogues, including support for FDP and DCAT. In addition we provide MOLGENIS catalogue as a service to a
 range of health research consortia and organisations to increase discoverability and
 accelerate
 reuse of

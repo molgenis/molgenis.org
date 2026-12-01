@@ -1,7 +1,12 @@
 ---
 name: platform
+permalink: /tools/platform/
+title: "MOLGENIS Research Data Platform: open-source FAIR data management from your data model"
+excerpt: "Create a custom data model, then capture, query and manage your data, with upload templates generated from your model and user-friendly forms."
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
 ---
+
+MOLGENIS Research Data Platform is also known as MOLGENIS EMX2.
 
 EMX2 platform is the backend for many of MOLGENIS applications. It provides ability to create a custom data schema.
 Using this model, you get tools to capture, query and manage your data.

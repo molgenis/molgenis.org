@@ -1,5 +1,6 @@
 ---
 name: real-world evidence
+title: Real-world evidence
 summary: Clinical evidence about benefits or risks of medince, derived from the analysis of real-world data (RWD)
 partners:
 - minerva

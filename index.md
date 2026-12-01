@@ -12,7 +12,7 @@ excerpt: "MOLGENIS is an open-source platform for scientific data management, us
 <div style="text-align: center">
 <img src="/images/molgenis-cycle.png" alt="molgenis data lifecycle tools" style="width: 80%; height: auto;"/>
 </div>
-<p style="text-align: center" ><a href="/tools.html" class="bluebutton">Discover all MOLGENIS tools</a></p>
+<p style="text-align: center" ><a href="/tools/" class="bluebutton">Discover all MOLGENIS tools</a></p>
 
 ## Research communities
 MOLGENIS accelerates research with flexible IT tools, support and hosting:

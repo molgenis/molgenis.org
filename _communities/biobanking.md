@@ -1,5 +1,6 @@
 ---
 name: biobanking
+title: Biobanking
 summary: metadata on all types of human biological samples, such as blood, tissue, cells or DNA, as well as
   other biomolecular resources that can be used in health research.
 partners:

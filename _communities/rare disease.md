@@ -1,5 +1,6 @@
 ---
 name: rare disease
+title: Rare disease
 summary: creating (inter)national patient registries to enable breakthrough research into these diseases
 partners:
 - skin

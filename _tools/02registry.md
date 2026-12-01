@@ -1,5 +1,8 @@
 ---
 name: registry
+permalink: /tools/registry/
+title: "MOLGENIS Registry: best practice of clinical, omics and imaging data on human subjects/patients"
+excerpt: "Best-practice templates for patient, mutation and disease knowledge, to understand relations between genetics, environment and disease."
 logo: /images/noun_Security_1980517_blue.svg
 ---
 
