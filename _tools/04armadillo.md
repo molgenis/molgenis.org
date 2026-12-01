@@ -12,7 +12,7 @@ MOLGENIS Armadillo does federated analysis with DataSHIELD. Each site keeps its 
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
 
-<img class="screenshot" src="/images/tools/armadillo-setup.png" width="778" height="692" alt="Federated analysis with DataSHIELD: a researcher sends DataSHIELD analysis commands from R to three biobanks, two running Armadillo and one running Opal, and gets back only non-disclosive statistics. The data stays at each biobank.">
+<img class="screenshot" src="/images/tools/armadillo-setup.png" width="778" height="694" alt="Federated analysis with DataSHIELD: a researcher sends DataSHIELD analysis commands from R to three biobanks, two running Armadillo and one running Opal, and gets back only non-disclosive statistics. The data stays at each biobank.">
 
 ## Features
 
