@@ -1,6 +1,6 @@
 ---
 name: registry
-permalink: /tools/registry/
+permalink: /registry/
 title: "MOLGENIS Registry: best practice of clinical, omics and imaging data on human subjects/patients"
 excerpt: "Best-practice templates for patient, mutation and disease knowledge, to understand relations between genetics, environment and disease."
 repository: https://github.com/molgenis/molgenis-emx2

@@ -1,6 +1,6 @@
 ---
 name: armadillo
-permalink: /tools/armadillo/
+permalink: /armadillo/
 title: "MOLGENIS Armadillo: federated analysis with DataSHIELD and Flower"
 excerpt: "Data stewards share datasets on a server; researchers analyse these data, and data on other servers, with the DataSHIELD analysis tools."
 repository: https://github.com/molgenis/molgenis-service-armadillo

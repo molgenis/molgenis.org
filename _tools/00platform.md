@@ -1,6 +1,6 @@
 ---
 name: platform
-permalink: /tools/platform/
+permalink: /platform/
 title: "MOLGENIS Research Data Platform: open-source FAIR data management from your data model"
 excerpt: "Create a custom data model, then capture, query and manage your data, with upload templates generated from your model and user-friendly forms."
 repository: https://github.com/molgenis/molgenis-emx2

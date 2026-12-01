@@ -1,6 +1,6 @@
 ---
 name: vip
-permalink: /tools/vip/
+permalink: /vip/
 title: "MOLGENIS VIP: variant interpretation pipeline for rare disease"
 excerpt: "A flexible human variant interpretation pipeline for rare disease, with CAPICE pathogenicity prediction and interactive reports for decision support."
 repository: https://github.com/molgenis/vip

@@ -1,6 +1,6 @@
 ---
 name: catalogue
-permalink: /tools/catalogue/
+permalink: /catalogue/
 title: "MOLGENIS Catalogue: FAIR data catalogues for health research"
 excerpt: "Create FAIR data catalogues, with support for FDP and DCAT, to increase discoverability and accelerate reuse of data and samples in health research."
 repository: https://github.com/molgenis/molgenis-emx2
