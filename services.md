@@ -51,9 +51,9 @@ Read the [Run section of the platform manual](https://molgenis.github.io/molgeni
 
 <h2 id="surf">{{ page.offers[1].name }}</h2>
 
-Start your own virtual machine (VM) from our MOLGENIS template on SURF Research Cloud. You pay SURF, or a SURF grant can cover it.
+For Dutch research institutions. Start your own virtual machine (VM) from our MOLGENIS template on SURF Research Cloud. You pay SURF, or a SURF grant can cover it.
 
-First step: [SURF Research Cloud](https://www.surf.nl/en/services/compute/surf-research-cloud)
+First step: log in to [SURF Research Cloud](https://www.surf.nl/en/services/compute/surf-research-cloud) and, in its catalog, search for MOLGENIS.
 
 <h2 id="own-infrastructure">{{ page.offers[2].name }}</h2>
 
