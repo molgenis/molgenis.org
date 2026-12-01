@@ -13,11 +13,8 @@ It is for clinical geneticists, laboratory specialists and bioinformaticians in 
 
 ## How to get it
 
-1. [Install](https://molgenis.github.io/vip/get_started/installation/) VIP. It runs its tools in Apptainer containers.
-2. Create a [sample sheet](https://molgenis.github.io/vip/usage/input/) that describes your data.
-3. Start [running](https://molgenis.github.io/vip/get_started/start_running/).
-
-To run it at scale, use [our HPC and AI clusters](/services/#hpc).
+- [Our team runs VIP for you](/services/#hpc) on our HPC and AI clusters.
+- Run it yourself: [install](https://molgenis.github.io/vip/get_started/installation/) VIP, which runs its tools in Apptainer containers, create a [sample sheet](https://molgenis.github.io/vip/usage/input/) that describes your data, and start [running](https://molgenis.github.io/vip/get_started/start_running/).
 
 ## Docs
 

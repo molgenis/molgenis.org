@@ -15,11 +15,9 @@ Data stewards manage data projects in the efficient Parquet format, grant access
 
 ## How to get it
 
-- [Install Armadillo](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/) on your own server.
-- [Upload data into Armadillo](https://molgenis.github.io/molgenis-service-armadillo/pages/basic_usage/).
-- [Install DataSHIELD analysis packages and grant access](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/armadillo_management/).
-
-For help to set it up, see [Help for your IT](/services/#own-infrastructure).
+- [Hosting by our team](/services/#hosting): we run an Armadillo server for you.
+- [Start it yourself on SURF Research Cloud](/services/#surf), for Dutch research institutions.
+- [Install Armadillo](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/) on your own server, [upload data](https://molgenis.github.io/molgenis-service-armadillo/pages/basic_usage/) and [install DataSHIELD analysis packages and grant access](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/armadillo_management/), or [let us help your IT](/services/#own-infrastructure).
 
 ## Docs
 
