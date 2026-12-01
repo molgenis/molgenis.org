@@ -20,7 +20,7 @@ You do not need your own bioinformaticians. Our team can host and support it.
 - Follow patients over time.
 - Role-based permissions, and a changelog of every edit when you switch it on.
 - A catalogue of the registry, so researchers can find it.
-- A public registry dashboard: counts, charts such as sex, age at inclusion and enrolment over time, and a map of the hospitals that take part. ERN GENTURIS, ERN ITHACA, ERN-Skin, CRANIO and NESTOR show theirs.
+- A public registry dashboard: counts, charts such as sex, age at inclusion and enrolment over time, and a map of the hospitals that take part.
 
 ## How to get it
 
