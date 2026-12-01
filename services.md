@@ -38,7 +38,7 @@ Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf), [E
 
 <h2 id="run-it-yourself">Run it yourself</h2>
 
-MOLGENIS is free and open source (LGPLv3), so you can self-host it. Try it on your own computer with Docker Compose.
+MOLGENIS is free and open source (LGPLv3), so you can self-host it. Try it on your own computer with Docker Compose: download, run and log in, in about 3 minutes.
 
 We ship MOLGENIS in three ways:
 - a Linux package for Ubuntu (apt) and Red Hat (yum) that runs as a system service
@@ -55,7 +55,7 @@ First step: [SURF Research Cloud](https://www.surf.nl/en/services/compute/surf-r
 
 <h2 id="own-infrastructure">{{ page.offers[2].name }}</h2>
 
-We help your IT run MOLGENIS on your own Linux servers or Kubernetes, in the [ways above](#run-it-yourself). The help is free on fair use (as in [training](#training)) or paid by a project.
+We regularly install MOLGENIS at other hospitals. We help your IT run MOLGENIS on your own Linux servers or Kubernetes, in the [ways above](#run-it-yourself). The help is free on fair use (as in [training](#training)) or paid by a project.
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
 
