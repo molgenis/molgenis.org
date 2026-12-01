@@ -8,18 +8,18 @@ logo: /images/noun_Security_1980517_blue.svg
 screenshot: /images/tools/registry-rd3.jpg
 ---
 
-MOLGENIS Registry is open-source patient registry software. It records patients or cases over time. Registries for rare diseases and European Reference Networks run on it.
+MOLGENIS Registry is open-source patient registry software. It records patients or cases over time. Five European Reference Networks use it as their rare disease registry.
 
 It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also an open-source REDCap alternative for a registry.
 
-You do not need your own bioinformaticians. Our team can host and support it.
+Our team can host it for you, with daily backups and support during office hours, so you need no IT staff of your own.
 
 ## Features
 
 - A ready-made patient registry template that you adapt to your disease.
 - Data capture forms and upload templates for the hospitals that take part.
 - Follow patients over time.
-- Link each patient's samples, experiments and result files, as RD3 does for rare disease.
+- Link each patient's samples, experiments and result files, as RD3, the rare disease database, does.
 - Role-based permissions, and a changelog of every edit when you switch it on.
 - A catalogue of the registry, so researchers can find it.
 - A public registry dashboard: counts, charts such as sex, age at inclusion and enrolment over time, and a map of the hospitals that take part.
@@ -32,9 +32,14 @@ You do not need your own bioinformaticians. Our team can host and support it.
 - [Start it yourself on SURF Research Cloud](/services/#surf), for Dutch research institutions.
 - [Run the MOLGENIS Research Data Platform](/platform/) yourself, create a database from the 'Patient registry' template, and adapt the disease details.
 
-## Examples
+## Used by
 
-- [Deb-central: patient registry for Epidermolysis Bullosa](http://www.deb-central.org)
+- [ERN CRANIO registry](https://www.ern-cranio.eu/ern-cranio-registry/), for rare craniofacial anomalies and ear, nose and throat disorders
+- [ERN GENTURIS registry](https://www.genturis.eu/l=eng/research/genturis-registry.html), for genetic tumour risk syndromes
+- [ERN ITHACA](https://ern-ithaca.eu/), for rare malformation syndromes and intellectual disability
+- [ERN ReCONNET](https://ern-reconnet.eu/), for rare connective tissue and musculoskeletal diseases
+- [ERN-Skin ERRAS registry](https://ern-skin.eu/erras-registry/), for rare and undiagnosed skin diseases
+- NESTOR, the Dutch registry of hereditary cancer risk, with a registry in each university medical centre
 - [International registry of Microvillus Inclusion Disease (MVID) patients and associated MYO5B, STX3 and STXBP2 mutations](http://www.mvid-central.org)
 - [Arrhythmogenic Right Ventricular Dysplasia/Cardiomyopathy (ARVD/C) Genetic Variants Database](https://arvc.molgeniscloud.org)
 - [Open-access database on CHD7 mutations](http://www.CHD7.org)
@@ -42,6 +47,6 @@ You do not need your own bioinformaticians. Our team can host and support it.
 ## Docs
 
 - [Platform manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/)
-- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
+- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }}), free and open source under the LGPLv3 licence.
 
 {% include tool-news.html tool=page.name %}

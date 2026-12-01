@@ -30,7 +30,7 @@ Manuals and issue trackers are in [Docs](/docs.html).
 
 <h2 id="hosting">{{ page.offers[0].name }}</h2>
 
-The **Genomics Coordination Center (GCC)**, University Medical Center Groningen (UMCG), runs a private MOLGENIS server for you as managed hosting, fee for service. Contact us for a quote: <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
+The **Genomics Coordination Center (GCC)**, University Medical Center Groningen (UMCG), runs a private MOLGENIS server for you as managed hosting, starting from €5,000. It includes daily backups and support during office hours, with a first response within half a working day. Contact us for a quote: <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
 
 It runs at UMCG, under UMCG's information security policies, which include ISO 27001 certification.
 

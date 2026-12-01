@@ -1,14 +1,14 @@
 ---
 name: platform
 permalink: /platform/
-title: "MOLGENIS Research Data Platform: open-source research data management"
+title: "MOLGENIS Research Data Platform: research data management"
 excerpt: "Open-source research data management software: describe your data model and get data capture forms, upload templates, search and a GraphQL API."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
-screenshot: /images/tools/platform-features.png
+screenshot: /images/tools/platform-features.jpg
 ---
 
-MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2. You describe your data model, and the platform builds the database, the forms and the API for it. Your data is stored in PostgreSQL.
+MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2, the name of its code. You describe your data model, and the platform creates the database tables, the forms and the API for it right away, with no code to write. Your data is stored in PostgreSQL.
 
 It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it. It is also an open-source REDCap alternative for data capture in observational studies and registries.
 
@@ -25,7 +25,7 @@ It is for data managers and principal investigators who run a research database 
 - FAIR data sharing through [RDF](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) and [Beacon v2](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_beaconv2).
 - [Scripts and jobs](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_scripts_jobs) on the server, and [reports](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_reports) in SQL.
 
-<figure><a href="/images/tools/platform-features.png"><img class="screenshot" src="/images/tools/platform-features.png" width="1600" height="1598" alt="How the MOLGENIS Research Data Platform works. You describe your data model in the schema designer; the platform builds the database, the screens and the APIs, and stores your data in PostgreSQL. For data managers and researchers you get a table navigator, queries and filters, data entry forms, batch upload from CSV and Excel, dashboards and maps, custom home pages, login with OpenID, SURFconext or LS Login, and templates. For developers you get jobs and scripts in Python and bash, a Python client, a GraphQL and JSON API, and a semantic API with RDF and SHACL."></a><figcaption>How the platform turns your data model into a database, and what you get as a data manager or a developer.</figcaption></figure>
+<figure><a href="/images/tools/platform-features.png"><img class="screenshot" src="/images/tools/platform-features.jpg" width="1100" height="1098" alt="How the MOLGENIS Research Data Platform works. You describe your data model in the schema designer; the platform builds the database, the screens and the APIs, and stores your data in PostgreSQL. For data managers and researchers you get a table navigator, queries and filters, data entry forms, batch upload from CSV and Excel, dashboards and maps, custom home pages, login with OpenID, SURFconext or LS Login, and templates. For developers you get jobs and scripts in Python and bash, a Python client, a GraphQL and JSON API, and a semantic API with RDF and SHACL."></a><figcaption>How the platform turns your data model into a database, and what you get as a data manager or a developer.</figcaption></figure>
 
 ## How to get it
 
@@ -43,6 +43,12 @@ When you create a database, you start empty and design your model in the [schema
 - Registry dashboard: counts, charts and a map for a registry.
 - Pages: custom pages for your database.
 
+## Run it yourself
+
+- Try it on your own computer with [Docker Compose](https://molgenis.github.io/molgenis-emx2/#/molgenis/run_docker), in about 3 minutes.
+- Run it in production with [Java 21 and PostgreSQL 15](https://molgenis.github.io/molgenis-emx2/#/molgenis/run_java), or on Kubernetes with the [Helm chart](https://molgenis.github.io/molgenis-emx2/#/molgenis/run_helm).
+- Connect your institute login through [OIDC](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_permissions), and make daily [backups](https://molgenis.github.io/molgenis-emx2/#/molgenis/run_backup).
+
 ## Examples
 
 - [Prospective study of 1000 IBD patients from the Northern provinces of the Netherlands](http://1000ibd.org)
@@ -52,6 +58,6 @@ When you create a database, you start empty and design your model in the [schema
 ## Docs
 
 - [Platform manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/): how to run, use and program it.
-- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
+- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }}), free and open source under the LGPLv3 licence.
 
 {% include tool-news.html tool=page.name %}

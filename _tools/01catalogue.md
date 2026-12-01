@@ -8,13 +8,13 @@ logo: /images/noun_Share_2020990_blue.svg
 screenshot: /images/tools/catalogue-network.jpg
 ---
 
-MOLGENIS Catalogue is an open-source data catalog for health data. It describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.
+MOLGENIS Catalogue is an open-source data catalog for health data. As a health data catalogue, it describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.
 
 It is for consortia, data stewards and data managers who must make their data findable, and for researchers who search for cohorts, samples and variables.
 
-The catalogue publishes its metadata as RDF using DCAT-AP, the Health-RI core metadata schema and terms from HealthDCAT-AP, the draft metadata standard of the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/). MOLGENIS catalogues are harvested by Health-RI, the Dutch national health data infrastructure, today.
+The catalogue publishes its metadata in standard formats, so that national and European portals can collect it automatically. It uses DCAT-AP, the European standard for describing datasets, the Health-RI core metadata schema, and HealthDCAT-AP, the health version of DCAT-AP for the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/), a standard web service that makes metadata findable. Health-RI, the Dutch national health data infrastructure, already collects the metadata of MOLGENIS catalogues this way.
 
-Standards change fast, so we publish the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) that MOLGENIS ships. See the [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf).
+To see exactly what we support, read the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) in our code: the machine-readable rules that a metadata export must pass. The [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) explains them.
 
 ## Features
 
@@ -22,7 +22,7 @@ Standards change fast, so we publish the [SHACL shapes](https://github.com/molge
 - Data dictionaries: the variables each collection collects.
 - Common data models and harmonisations: how source variables map to the variables of a network.
 - Search and filter across catalogues, collections, networks and variables.
-- Staging areas where each data source fills out its own metadata.
+- A separate workspace for each data source, where it fills out its own metadata before it is published.
 - Upload variable metadata from spreadsheets.
 - Researchers select the collections they need and request access.
 
@@ -38,7 +38,6 @@ Standards change fast, so we publish the [SHACL shapes](https://github.com/molge
 - [European health data and sample network catalogue](https://molgeniscatalogue.org/)
 - [UMCG Research Data Catalogue](https://umcgresearchdatacatalogue.nl/)
 - [European directory of biobank collections (BBMRI-ERIC)](http://directory.bbmri-eric.eu)
-- [LifeLines request portal of data and materials](https://data-catalogue.lifelines.nl/)
 - [Dutch catalogue of human data and sample collections (BBMRI-NL)](http://catalogue.bbmri.nl)
 - [Catalogue of rare disease samples (RD-Connect)](http://samples.rd-connect.eu)
 - [Dutch catalogue of pathology samples (PALGA)](http://www.palgaopenbaredatabank.nl/)
@@ -48,6 +47,6 @@ Standards change fast, so we publish the [SHACL shapes](https://github.com/molge
 ## Docs
 
 - [Catalogue manual](https://molgenis.github.io/molgenis-emx2/#/catalogue/)
-- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
+- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }}), free and open source under the LGPLv3 licence.
 
 {% include tool-news.html tool=page.name %}
