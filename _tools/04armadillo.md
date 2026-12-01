@@ -16,6 +16,9 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 - Data projects that hold tabular data in Parquet format, or other files through DataSHIELD resources.
 - Access through a central login service, such as Keycloak or FusionAuth, with a trusted identity provider such as Life Science AAI.
 - DataSHIELD analysis profiles: ready-made sets of DataSHIELD analysis packages that you choose per server.
+- Researchers analyse the data of many servers at once from R with DataSHIELD, or with Flower.
+- A web interface to manage projects, users and profiles.
+- Runs as a Java application or in Docker.
 
 ## How to get it
 

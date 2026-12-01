@@ -2,7 +2,7 @@
 name: catalogue
 permalink: /catalogue/
 title: "MOLGENIS Catalogue: open-source data catalog for health data"
-excerpt: "Open-source data catalog for health data: describe cohorts, biobanks and data sources down to their variables, and publish them as DCAT-AP and FDP."
+excerpt: "Open-source data catalog for health data: describe cohorts, biobanks and data sources down to their variables, and publish them as RDF with DCAT-AP terms."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
 ---
