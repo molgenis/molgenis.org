@@ -13,13 +13,14 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 
 ## Features
 
-- Data projects that hold tabular data in Parquet format, or other files through DataSHIELD resources.
-- Access through a central login service, such as Keycloak or FusionAuth, with a trusted identity provider such as Life Science AAI.
+- Upload CSV or TSV files in the web interface or with the Armadillo R package. Armadillo stores them as Parquet files, and other files through DataSHIELD resources.
+- Views that give a researcher only the variables of their project.
+- Login with your institute account through a central login service, such as Keycloak or FusionAuth, or with a username and password.
 - DataSHIELD analysis profiles: ready-made sets of DataSHIELD analysis packages that you choose per server.
-- Researchers analyse the data of many servers at once from R with DataSHIELD.
-- Support for federated learning with Flower is in development.
-- A web interface to manage projects, users and profiles.
+- Researchers analyse the data of many servers at once from R, with the DSMolgenisArmadillo package, or from a Central Analysis Server, a web RStudio. The Armadillo servers then accept traffic from that one server only.
+- Lighter and quicker than Opal, because it stores Parquet files instead of a relational database.
 - Runs as a Java application or in Docker.
+- Support for federated learning with Flower is in development.
 
 ## How to get it
 

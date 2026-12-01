@@ -7,23 +7,32 @@ repository: https://github.com/molgenis/vip
 logo: /images/noun_Workflow_1110086_blue.svg
 ---
 
-MOLGENIS VIP does variant interpretation for rare disease. It is an open-source pipeline that takes short- and long-read sequencing data and produces interactive reports for diagnostic decision support.
+MOLGENIS VIP does variant interpretation for rare disease. It is an open-source pipeline that takes your sequencing data and returns the annotated, classified and filtered variants, with an interactive report that ranks them by CAPICE pathogenicity score. It works for single patients, families and cohorts.
 
 It is for clinical geneticists, laboratory specialists and bioinformaticians in genome diagnostics, and for researchers who look for the cause of a rare disease.
 
 ## Features
 
-- Short- and long-read sequencing data.
-- Best-practice annotations and classification trees.
-- CAPICE pathogenicity prediction.
-- Variant prioritization for rare disease diagnostics.
-- Interactive reports for decision support.
-- Runs its tools in Apptainer containers, on your own computer or on an HPC cluster.
+- Input as fastq, bam, cram, g.vcf or vcf.
+- Short reads (Illumina) and long reads (Oxford Nanopore, PacBio HiFi).
+- Detects short variants, structural variants and short tandem repeats, and copy number variants in long-read data.
+- Variant prioritization with CAPICE pathogenicity prediction.
+- Phenotype matching with HPO terms, and inheritance matching.
+- Classification and filtering with decision trees that you can change.
+- An interactive HTML report with a genome browser, from report templates that you can change.
+- GRCh38, and GRCh37 and T2T through liftover.
+- Built with Nextflow. It runs its tools in Apptainer containers on Linux, and uses Slurm when the system has it.
 
 ## How to get it
 
+- [Try VIP online](https://vip.molgeniscloud.org/) with your own variants.
 - [Our team runs VIP for you](/services/#hpc) on our HPC and AI clusters.
-- Run it yourself: [install](https://molgenis.github.io/vip/get_started/installation/) VIP, create a [sample sheet](https://molgenis.github.io/vip/usage/input/) that describes your data, and start [running](https://molgenis.github.io/vip/get_started/start_running/).
+- Run it yourself: check the [requirements](https://molgenis.github.io/vip/get_started/requirements/), [install](https://molgenis.github.io/vip/get_started/installation/) VIP, create a [sample sheet](https://molgenis.github.io/vip/usage/input/) that describes your data, and start [running](https://molgenis.github.io/vip/get_started/start_running/).
+
+## Examples
+
+- [Example report](https://molgenis.github.io/vip/vip_giab_hg002.html) for the Genome in a Bottle sample HG002.
+- [The VIP article](https://doi.org/10.1093/nargab/lqaf087) in NAR Genomics and Bioinformatics.
 
 ## Docs
 
