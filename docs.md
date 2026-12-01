@@ -6,14 +6,25 @@ excerpt: "MOLGENIS documentation: user manuals, API references, and scientific p
 ---
 
 ## Manuals
-Find here user manuals of broadly used MOLGENIS applications:
+Find here user manuals of MOLGENIS tools and the HPC clusters:
 
-* [MOLGENIS Data Platform manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/use)
-* [MOLGENIS Catalogue](https://data-catalogue.molgeniscloud.org/catalogue/catalogue/about)
-* [MOLGENIS Armadillo DataSHIELD manual](https://molgenis.github.io/molgenis-service-armadillo/)
-* [MOLGENIS Variant Interpretation Pipeline manual](https://molgenis.github.io/vip/)
+* [Platform (EMX2)](https://molgenis.github.io/molgenis-emx2/#/molgenis/) — data platform manual
+* [Catalogue](https://molgenis.github.io/molgenis-emx2/#/catalogue/) — catalogue docs
+* [Variant Interpretation Pipeline (VIP)](https://molgenis.github.io/vip/) — installation & usage
+* [Armadillo (DataSHIELD)](https://molgenis.github.io/molgenis-service-armadillo/) — federated analysis manual
+* [HPC clusters](https://docs.gcc.rug.nl/) — cluster documentation
 
-The full list of applications can be found at the MOLGENIS [Github](https://github.com/molgenis).
+The full list of applications can be found at the MOLGENIS [GitHub](https://github.com/molgenis).
+
+## Report an issue
+
+Report issues or request features via GitHub Issues:
+* [Platform / Catalogue / Registry](https://github.com/molgenis/molgenis-emx2/issues)
+* [VIP](https://github.com/molgenis/vip/issues)
+* [Armadillo](https://github.com/molgenis/molgenis-service-armadillo/issues)
+* [HPC](https://github.com/rug-cit-hpc/league-of-robots/issues)
+
+For hands-on help, see [training and data-management help](/services/#training).
 
 ## Publications
 

@@ -41,6 +41,21 @@
     "email": "{{ site.email }}"
   }
   </script>
+  {% elsif page.url == "/services/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [{% for offer in page.offers %}
+      {
+        "@type": "Service",
+        "name": {{ offer.name | jsonify }},
+        "description": {{ offer.description | jsonify }},
+        "url": "{{ page.url | absolute_url }}#{{ offer.id }}",
+        "provider": { "@type": "Organization", "name": "Genomics Coordination Center, UMCG" }
+      }{% unless forloop.last %},{% endunless %}{% endfor %}
+    ]
+  }
+  </script>
   {% elsif page.collection == "tools" %}
   <script type="application/ld+json">
   {
