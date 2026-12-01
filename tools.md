@@ -18,7 +18,6 @@ excerpt: "MOLGENIS tools: data catalogue, patient registry, federated analysis, 
 {% for item in site.tools %}
   <h2 id="{{ item.name | strip | slugify }}"><a href="{{ item.url }}">{{ item.title }}</a></h2>
   <p>{{ item.excerpt }} <a href="{{ item.url }}">Read more about {{ item.title | split: ":" | first }}</a></p>
-{% include tool-news.html tool=item.name %}
 {% endfor %}
 
 <h2 id="hpc">HPC</h2>

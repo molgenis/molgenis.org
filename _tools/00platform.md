@@ -24,3 +24,5 @@ Examples:
 - [Prospectively study of 1000 IBD patients from the Northern provinces of the Netherlands](http://1000ibd.org)
 - [Human Functional Genomics Project](http://hfgp.bbmri.nl)
 - [WormQTL - Public archive and analysis web portal for natural variation data in Caenorhabditis spp](http://www.wormqtl.org)
+
+{% include tool-news.html tool=page.name %}

@@ -20,3 +20,5 @@ Examples:
 - [International registry of Microvillus Inclusion Disease (MVID) patients and associated MYO5B, STX3 and STXBP2 mutations](http://www.mvid-central.org)
 - [Arrhythmogenic Right Ventricular Dysplasia/Cardiomyopathy (ARVD/C) Genetic Variants Database](https://arvc.molgeniscloud.org)
 - [Open-access database on CHD7 mutations](http://www.CHD7.org)
+
+{% include tool-news.html tool=page.name %}

@@ -14,3 +14,5 @@ Getting started:
 1. [install](https://molgenis.github.io/vip/get_started/installation/) VIP
 2. create a [sample sheet](https://molgenis.github.io/vip/usage/input/) describing your data 
 3. start [running](https://molgenis.github.io/vip/get_started/start_running/)
+
+{% include tool-news.html tool=page.name %}

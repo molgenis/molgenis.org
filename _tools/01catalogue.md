@@ -28,3 +28,5 @@ Public instances:
 - [Dutch catalogue of pathology samples (PALGA)](http://www.palgaopenbaredatabank.nl/)
 - [Health data space Utrecht Catalogue](https://catalogue.hdsu.nl/)
 - [Datapoort Metadata Catalogus](https://catalogue.datapoortnoord.nl/)
+
+{% include tool-news.html tool=page.name %}

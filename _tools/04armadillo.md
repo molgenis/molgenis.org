@@ -16,3 +16,5 @@ Getting started:
 1. [Download and install armadillo](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/)
 2. [Upload data into Armadillo](https://molgenis.github.io/molgenis-service-armadillo/pages/basic_usage/)
 3. [Install DataSHIELD analysis packages and grant access](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/armadillo_management/)
+
+{% include tool-news.html tool=page.name %}
