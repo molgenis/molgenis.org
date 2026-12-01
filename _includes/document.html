@@ -29,9 +29,9 @@
     </header>
   <main id="main-content">
     {% if page.collection == "tools" %}
-    <nav class="page-nav" aria-label="MOLGENIS tools"><p>
+    <div class="page-nav"><p>
     {% for tool in site.tools %}{% assign label = tool.title | split: ": " | first | remove: "MOLGENIS " %}<a href="{{ tool.url }}"{% if tool.url == page.url %} aria-current="page"><strong>{{ label }}</strong>{% else %}>{{ label }}{% endif %}</a>{% unless forloop.last %} - {% endunless %}{% endfor %}
-    </p></nav>
+    </p></div>
     {% endif %}
     {{ content }}
   </main>
