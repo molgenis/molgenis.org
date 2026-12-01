@@ -5,6 +5,7 @@ title: "MOLGENIS Research Data Platform: open-source research data management"
 excerpt: "Open-source research data management software: describe your data model and get data capture forms, upload templates, search and a GraphQL API."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
+screenshot: /images/tools/platform-features.png
 ---
 
 MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2. You describe your data model, and the platform builds the database, the forms and the API for it. Your data is stored in PostgreSQL.
@@ -23,6 +24,8 @@ It is for data managers and principal investigators who run a research database 
 - A [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), a [batch API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) and a [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient) for your scripts.
 - FAIR data sharing through [RDF](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) and [Beacon v2](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_beaconv2).
 - [Scripts and jobs](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_scripts_jobs) on the server, and [reports](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_reports) in SQL.
+
+<img class="screenshot" src="/images/tools/platform-features.png" width="1600" height="1598" alt="How the MOLGENIS Research Data Platform works. You describe your data model in the schema designer; the platform builds the database, the screens and the APIs, and stores your data in PostgreSQL. For data managers and researchers you get a table navigator, queries and filters, data entry forms, batch upload from CSV and Excel, dashboards and maps, custom home pages, login with OpenID, SURFconext or LS Login, and templates. For developers you get jobs and scripts in Python and bash, a Python client, a GraphQL and JSON API, and a semantic API with RDF and SHACL.">
 
 ## How to get it
 
