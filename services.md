@@ -67,7 +67,7 @@ First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 
 <h2 id="hpc">{{ page.offers[4].name }}</h2>
 
-MOLGENIS provides high performance computing (HPC) clusters for large-scale genomic analysis, data processing and AI. The clusters have GPUs for AI work. The clusters run on OpenStack with Rocky Linux and use Slurm for workload management. Multiple clusters are available for different research groups, including Hyperchicken and Nibbler (UMCG Research IT).
+Our team, the Genomics Coordination Center (GCC) at UMCG, runs high performance computing (HPC) clusters for large-scale genomic analysis, data processing and AI. The clusters have GPUs for AI work. The clusters run on OpenStack with Rocky Linux and use Slurm for workload management. Multiple clusters are available for different research groups, including Hyperchicken and Nibbler. The Center for Information Technology (CIT) of the University of Groningen supports us.
 
 The HPC environment supports a wide range of bioinformatics tools via EasyBuild modules, Conda/Bioconda, containers (Apptainer/Singularity), Nextflow pipelines, Jupyter notebooks, and RStudio.
 
