@@ -5,11 +5,14 @@ title: "MOLGENIS VIP: variant interpretation pipeline for rare disease"
 excerpt: "Variant interpretation for rare disease: an open-source pipeline for short- and long-read data, with CAPICE prediction and interactive reports."
 repository: https://github.com/molgenis/vip
 logo: /images/noun_Workflow_1110086_blue.svg
+screenshot: /images/tools/vip-report.png
 ---
 
 MOLGENIS VIP does variant interpretation for rare disease. It is an open-source pipeline that takes your sequencing data and returns the annotated, classified and filtered variants, with an interactive report that ranks them by CAPICE pathogenicity score. It works for single patients, families and cohorts.
 
 It is for clinical geneticists, laboratory specialists and bioinformaticians in genome diagnostics, and for researchers who look for the cause of a rare disease.
+
+<img class="screenshot" src="/images/tools/vip-report.png" width="1600" height="547" alt="VIP report for sample HG002: the reported variants with their position, genotypes of the trio, effect, gene, inheritance pattern and HPO phenotype, sorted by CAPICE score, with filters for variant type, locus, gene and phenotype.">
 
 ## Features
 

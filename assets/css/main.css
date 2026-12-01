@@ -739,6 +739,12 @@ article {
   overflow-x: hidden;
 }
 
+main img.screenshot {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+}
+
 .page-nav {
   width: 80%;
   margin: 0 auto;
