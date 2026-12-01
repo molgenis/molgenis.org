@@ -743,15 +743,41 @@ main img.screenshot {
   display: block;
   max-width: 100%;
   height: auto;
-  margin: 3.2rem auto;
-  border: 1px solid #ddd;
+  border-radius: 0.4rem;
+  box-shadow: 0 0.2rem 1.6rem rgba(0, 0, 0, 0.18);
+}
+main figure {
+  margin: 4rem 0 3.2rem;
+}
+main figcaption {
+  text-align: left;
+  line-height: 1.4;
+  font-size: 1.3rem;
+  color: #666;
+  margin-top: 1.2rem;
+}
+a:has(img.screenshot) {
+  cursor: zoom-in;
+}
+main h2 {
+  padding-bottom: 0.8rem;
+}
+main h2 + ul, main h2 + p {
+  margin-top: 0;
+}
+.page-nav, .page-nav ~ * {
+  max-width: 72rem;
+}
+@media (max-width: 40em) {
+  main ul {
+    padding-left: 2rem;
+  }
+}
+.page-nav a[aria-current] {
+  color: #353535;
+  text-decoration: none;
 }
 
-.page-nav {
-  width: 80%;
-  margin: 0 auto;
-  text-align: center;
-}
 .page-nav a {
   white-space: nowrap;
 }

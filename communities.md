@@ -9,7 +9,7 @@ excerpt: "MOLGENIS research communities in biobanking, cancer, exposome, genetic
 <div class="page-nav">
 <p>
 {% for item in site.communities  %}
-  <a href="#{{ item.name | strip | slugify }}">{{ item.name }}</a> {% unless forloop.last %}- {% endunless %}
+  <a href="#{{ item.name | strip | slugify }}">{{ item.name }}</a> {% unless forloop.last %}· {% endunless %}
 {% endfor %}
 </p>
 </div>

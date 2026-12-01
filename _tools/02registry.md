@@ -24,7 +24,7 @@ You do not need your own bioinformaticians. Our team can host and support it.
 - A catalogue of the registry, so researchers can find it.
 - A public registry dashboard: counts, charts such as sex, age at inclusion and enrolment over time, and a map of the hospitals that take part.
 
-<a href="/images/tools/registry-rd3.jpg"><img class="screenshot" src="/images/tools/registry-rd3.jpg" width="1600" height="1155" alt="MOLGENIS-RD3, the rare disease database: an overview that counts the individuals, samples, experiments and files it holds."></a>
+<figure><a href="/images/tools/registry-rd3.jpg"><img class="screenshot" src="/images/tools/registry-rd3.jpg" width="1600" height="1155" alt="MOLGENIS-RD3, the rare disease database: an overview that counts the individuals, samples, experiments and files it holds."></a><figcaption>RD3, the rare disease database.</figcaption></figure>
 
 ## How to get it
 
