@@ -1,13 +1,13 @@
 ---
 name: armadillo
 permalink: /armadillo/
-title: "MOLGENIS Armadillo: federated analysis with DataSHIELD and Flower"
-excerpt: "Federated analysis with DataSHIELD and Flower: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
+title: "MOLGENIS Armadillo: federated analysis with DataSHIELD"
+excerpt: "Federated analysis with DataSHIELD: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
 ---
 
-MOLGENIS Armadillo does federated analysis with DataSHIELD and Flower. Each site keeps its individual-level data on its own Armadillo server. Researchers run privacy-preserving analyses on the data of many sites at once, and only non-disclosive results leave a site. Armadillo is a DataSHIELD server, like Opal, and MOLGENIS is an active partner in the [DataSHIELD organisation](https://wiki.datashield.org/).
+MOLGENIS Armadillo does federated analysis with DataSHIELD. Each site keeps its individual-level data on its own Armadillo server. Researchers run privacy-preserving analyses on the data of many sites at once, and only non-disclosive results leave a site. Armadillo is a DataSHIELD server, like Opal, and MOLGENIS is an active partner in the [DataSHIELD organisation](https://wiki.datashield.org/).
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
 
@@ -16,7 +16,8 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 - Data projects that hold tabular data in Parquet format, or other files through DataSHIELD resources.
 - Access through a central login service, such as Keycloak or FusionAuth, with a trusted identity provider such as Life Science AAI.
 - DataSHIELD analysis profiles: ready-made sets of DataSHIELD analysis packages that you choose per server.
-- Researchers analyse the data of many servers at once from R with DataSHIELD, or with Flower.
+- Researchers analyse the data of many servers at once from R with DataSHIELD.
+- Support for federated learning with Flower is in development.
 - A web interface to manage projects, users and profiles.
 - Runs as a Java application or in Docker.
 
