@@ -1,25 +1,27 @@
 ---
 name: catalogue
 permalink: /catalogue/
-title: "MOLGENIS Catalogue: FAIR data catalogues for health research"
-excerpt: "Create FAIR data catalogues, with support for FDP and DCAT, to increase discoverability and accelerate reuse of data and samples in health research."
+title: "MOLGENIS Catalogue: open-source data catalog for health data"
+excerpt: "An open-source data catalog for health data: describe cohorts, biobanks, registries and data sources down to their variables, and publish the metadata as DCAT-AP and HealthDCAT-AP terms."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
 ---
-MOLGENIS Catalogue enables creation of FAIR data catalogues, including support for FDP and DCAT. In addition we provide MOLGENIS catalogue as a service to a
-range of health research consortia and organisations to increase discoverability and
-accelerate
-reuse of
-data and samples.
 
-Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
+MOLGENIS Catalogue is an open-source data catalog for health data. It describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.
 
-Getting started:
-1. install [molgenis platform](https://molgenis.github.io/molgenis-emx2/#/molgenis/)
-2. create new database and select the 'catalogue' template
-3. read more in [catalogue docs](https://molgenis.github.io/molgenis-emx2/#/catalogue/)
+It is for consortia, data stewards and data managers who must make their data findable, and for researchers who search for cohorts, samples and variables.
 
-Public instances:
+The catalogue publishes its metadata as RDF using DCAT-AP, the Health-RI core metadata schema and terms from HealthDCAT-AP, the draft metadata standard of the European Health Data Space (EHDS). MOLGENIS catalogues are harvested by Health-RI, the Dutch national health data infrastructure, today.
+
+Standards change fast, so we publish the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) that MOLGENIS ships. Any catalogue can validate its own export at `<server>/<schema>/api/rdf?validate=<set>`; see the [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf).
+
+## How to get it
+
+- Join the [shared MOLGENIS data catalogue](/communities.html#multi-center-cohort-studies): any consortium can.
+- Get your own catalogue: [hosting by our team](/services/#hosting), [start it on SURF Research Cloud](/services/#surf), or [run the MOLGENIS Research Data Platform](/platform/) yourself and create a database from the 'Data catalogue' template.
+
+## Public instances
+
 - [European health data and sample network catalogue](https://molgeniscatalogue.org/)
 - [UMCG Research Data Catalogue](https://umcgresearchdatacatalogue.nl/)
 - [European directory of biobank collections (BBMRI-ERIC)](http://directory.bbmri-eric.eu)
@@ -29,5 +31,10 @@ Public instances:
 - [Dutch catalogue of pathology samples (PALGA)](http://www.palgaopenbaredatabank.nl/)
 - [Health data space Utrecht Catalogue](https://catalogue.hdsu.nl/)
 - [Datapoort Metadata Catalogus](https://catalogue.datapoortnoord.nl/)
+
+## Docs
+
+- [Catalogue manual](https://molgenis.github.io/molgenis-emx2/#/catalogue/)
+- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
 
 {% include tool-news.html tool=page.name %}
