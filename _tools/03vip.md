@@ -24,7 +24,7 @@ It is for clinical geneticists, laboratory specialists and bioinformaticians in 
 - GRCh38, and GRCh37 and T2T through liftover.
 - Built with Nextflow. It runs its tools in Apptainer containers on Linux, and uses Slurm when the system has it.
 
-<img class="screenshot" src="/images/tools/vip-report.png" width="1600" height="547" alt="VIP report for sample HG002: the reported variants with their position, genotypes of the trio, effect, gene, inheritance pattern and HPO phenotype, sorted by CAPICE score, with filters for variant type, locus, gene and phenotype.">
+<a href="/images/tools/vip-report.png"><img class="screenshot" src="/images/tools/vip-report.png" width="1600" height="547" alt="VIP report for sample HG002: the reported variants with their position, genotypes of the trio, effect, gene, inheritance pattern and HPO phenotype, sorted by CAPICE score, with filters for variant type, locus, gene and phenotype."></a>
 
 ## How to get it
 

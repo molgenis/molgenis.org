@@ -26,7 +26,7 @@ Standards change fast, so we publish the [SHACL shapes](https://github.com/molge
 - Upload variable metadata from spreadsheets.
 - Researchers select the collections they need and request access.
 
-<img class="screenshot" src="/images/tools/catalogue-network.jpg" width="1600" height="1002" alt="The catalogue of the EU Child Cohort Network on molgeniscatalogue.org: 49 data and sample collections, 3 networks and 2405 harmonised variables, each with a button to browse them.">
+<a href="/images/tools/catalogue-network.jpg"><img class="screenshot" src="/images/tools/catalogue-network.jpg" width="1600" height="1002" alt="The catalogue of the EU Child Cohort Network on molgeniscatalogue.org: 49 data and sample collections, 3 networks and 2405 harmonised variables, each with a button to browse them."></a>
 
 ## How to get it
 
