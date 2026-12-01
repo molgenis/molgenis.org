@@ -7,11 +7,11 @@ repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Security_1980517_blue.svg
 ---
 
-MOLGENIS Registry is open-source patient registry software. It records patients or cases over time, with data capture forms, upload templates and a catalogue that makes the registry findable. It starts from a ready-made patient registry template that you adapt to your disease. Registries for rare diseases and European Reference Networks run on it.
+MOLGENIS Registry is open-source patient registry software. It records patients or cases over time. Registries for rare diseases and European Reference Networks run on it.
 
-It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. Researchers who look for an open-source REDCap alternative for a registry use it too.
+It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also an open-source REDCap alternative for a registry.
 
-You do not need your own bioinformaticians: we can host and support it for you.
+You do not need your own bioinformaticians. Our team can host and support it.
 
 ## Features
 

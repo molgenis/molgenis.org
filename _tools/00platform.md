@@ -7,9 +7,9 @@ repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
 ---
 
-MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2. You describe your data model, and the platform gives you the database for it: data capture forms, upload templates for CSV and Excel, search and filters, and a GraphQL API. It stores your data in PostgreSQL, and it can log every change in a changelog.
+MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2. You describe your data model, and the platform builds the database, the forms and the API for it. Your data is stored in PostgreSQL.
 
-It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it. Researchers looking for an open-source REDCap alternative for data capture in observational studies and registries use it too.
+It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it. It is also an open-source REDCap alternative for data capture in observational studies and registries.
 
 ## Features
 
@@ -36,7 +36,7 @@ When you create a database, you start empty and design your model in the [schema
 - Patient registry: a registry with its own catalogue. See [MOLGENIS Registry](/registry/).
 - FAIR Genomes: the semantic metadata schema for reuse of NGS data in research and healthcare.
 - Biobank directory: the model of the BBMRI-ERIC directory of biobanks and collections.
-- ERN dashboard: a dashboard for European Reference Network registries.
+- Registry dashboard: counts, charts and a map for a registry.
 - Pages: custom pages for your database.
 
 ## Examples
@@ -47,7 +47,7 @@ When you create a database, you start empty and design your model in the [schema
 
 ## Docs
 
-- [Platform manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/): run, use and program it, including the [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql) and [RDF](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf).
+- [Platform manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/): how to run, use and program it.
 - Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
 
 {% include tool-news.html tool=page.name %}

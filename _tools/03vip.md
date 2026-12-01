@@ -7,7 +7,7 @@ repository: https://github.com/molgenis/vip
 logo: /images/noun_Workflow_1110086_blue.svg
 ---
 
-MOLGENIS VIP is an open-source pipeline for variant interpretation for rare disease. It takes short- and long-read sequencing data, annotates and prioritizes the variants with best-practice annotations, classification trees and CAPICE pathogenicity prediction, and produces interactive reports for diagnostic decision support.
+MOLGENIS VIP does variant interpretation for rare disease. It is an open-source pipeline that takes short- and long-read sequencing data and produces interactive reports for diagnostic decision support.
 
 It is for clinical geneticists, laboratory specialists and bioinformaticians in genome diagnostics, and for researchers who look for the cause of a rare disease.
 
@@ -23,7 +23,7 @@ It is for clinical geneticists, laboratory specialists and bioinformaticians in 
 ## How to get it
 
 - [Our team runs VIP for you](/services/#hpc) on our HPC and AI clusters.
-- Run it yourself: [install](https://molgenis.github.io/vip/get_started/installation/) VIP, which runs its tools in Apptainer containers, create a [sample sheet](https://molgenis.github.io/vip/usage/input/) that describes your data, and start [running](https://molgenis.github.io/vip/get_started/start_running/).
+- Run it yourself: [install](https://molgenis.github.io/vip/get_started/installation/) VIP, create a [sample sheet](https://molgenis.github.io/vip/usage/input/) that describes your data, and start [running](https://molgenis.github.io/vip/get_started/start_running/).
 
 ## Docs
 

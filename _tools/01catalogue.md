@@ -23,8 +23,7 @@ Standards change fast, so we publish the [SHACL shapes](https://github.com/molge
 - Search and filter across catalogues, collections, networks and variables.
 - Staging areas where each data source fills out its own metadata.
 - Upload variable metadata from spreadsheets.
-- Researchers collect the collections they need and request access.
-- RDF export with DCAT-AP, Health-RI and HealthDCAT-AP terms, and a FAIR Data Point.
+- Researchers select the collections they need and request access.
 
 ## How to get it
 
