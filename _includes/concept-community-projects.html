@@ -1,1 +1,0 @@
-{% assign names = "" | split: "" %}{% for pid in include.community.partners %}{% assign p = site.partners | where: "slug", pid | first %}{% if p %}{% assign anchor = p.name | strip | slugify %}{% capture link %}<a href="/partners.html#{{ anchor }}">{{ p.name }}</a>{% endcapture %}{% assign names = names | push: link %}{% endif %}{% endfor %}{{ names | join: ", " }}

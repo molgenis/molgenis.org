@@ -6,6 +6,9 @@ excerpt: "Federated analysis with DataSHIELD: each site keeps its data on its ow
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
 screenshot: /images/tools/armadillo-setup.png
+get_started:
+  - {name: Install, url: "https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/"}
+  - {name: Source, url: "https://github.com/molgenis/molgenis-service-armadillo"}
 ---
 
 MOLGENIS Armadillo does federated analysis with DataSHIELD, the open-source R software for analysing data that stays where it is. Each site keeps its individual-level data on its own Armadillo server. Researchers analyse the data of many sites at once, and only summary results that cannot identify a person leave a site. DataSHIELD needs a server at each site: Armadillo is one, Opal from OBiBa is the other. MOLGENIS is an active partner in the [DataSHIELD organisation](https://wiki.datashield.org/).

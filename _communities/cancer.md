@@ -9,6 +9,7 @@ partners:
 - genturis
 - nestor
 - health-ri
+built: "Federated cancer research data hubs, and registries for hereditary and rare cancers."
 ---
 
 Our cancer communities propose to set up National and European Federated Cancer Research data hubs and to generate a series of use cases, addressing major

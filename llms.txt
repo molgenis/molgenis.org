@@ -6,16 +6,23 @@ permalink: /llms.txt
 
 > {{ site.description }}
 
+MOLGENIS is research infrastructure for health research data: the research communities, open-source tools and services that let university medical centres, research consortia, biobanks, cohorts and rare disease networks manage, find and analyse their data. It aims to be open science infrastructure in the three pillars of POSI (Principles of Open Scholarly Infrastructure): governance with its communities, sustainability through service fees and base funding from UMCG, and insurance through open source and full data download.
+
 MOLGENIS is free and open source (LGPLv3). You do not need your own bioinformaticians to run MOLGENIS. Run it yourself, start it on SURF Research Cloud from our VM template, or let our team host and support it for you.
 
 ## Tools
 
 {% for tool in site.tools %}- [{{ tool.title | split: ": " | first }}]({{ tool.url | absolute_url }}): {{ tool.excerpt | strip_html | strip }}
 {% endfor %}
+## Communities
+
+{% for c in site.communities %}- [{{ c.title }}]({{ '/communities.html' | absolute_url }}#{{ c.name | slugify }}): {{ c.built }}
+{% endfor %}- [Partners]({{ '/communities.html' | absolute_url }}#partners): the organisations and funded projects that build MOLGENIS with us
+
 ## Docs
 
 - [Documentation]({{ '/docs.html' | absolute_url }}): manuals of each tool, free support, issue trackers and publications
 
 ## Services
 
-- [Services]({{ '/services/' | absolute_url }}): hosting, SURF Research Cloud, help to run it on your own infrastructure, HPC and AI, training and help
+- [Services]({{ '/services/' | absolute_url }}): hosting, large data storage, HPC and AI, sustainability after your project, SURF Research Cloud, help to run it on your own infrastructure, training and help

@@ -6,6 +6,9 @@ excerpt: "Open-source data catalog for health data: describe cohorts, biobanks a
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
 screenshot: /images/tools/catalogue-network.jpg
+get_started:
+  - {name: Live catalogue, url: "https://molgeniscatalogue.org/"}
+  - {name: Docs, url: "https://molgenis.github.io/molgenis-emx2/#/catalogue/"}
 ---
 
 MOLGENIS Catalogue is an open-source data catalog for health data. As a health data catalogue, it describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.

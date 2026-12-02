@@ -6,6 +6,9 @@ excerpt: "Open-source patient registry software for rare disease and other patie
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Security_1980517_blue.svg
 screenshot: /images/tools/registry-rd3.jpg
+get_started:
+  - {name: Example registry, url: "https://arvc.molgeniscloud.org"}
+  - {name: Docs, url: "https://molgenis.github.io/molgenis-emx2/#/molgenis/"}
 ---
 
 MOLGENIS Registry is open-source patient registry software. It records patients or cases over time. Four European Reference Networks use it as their rare disease registry, and a fifth is setting one up.
