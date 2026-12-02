@@ -41,8 +41,8 @@ groups:
 
 <h2 id="start">What do you need?</h2>
 <div class="doors">
-<div class="door"><h3>A data partner for your project</h3><ul><li>Data management as your data work package</li><li><a href="#services">Hosting, storage, HPC and AI</a></li><li>Your data stays available after the project ends</li></ul></div>
-<div class="door"><h3>Make your data findable</h3><ul><li>A HealthDCAT-AP catalogue for your EHDS readiness</li><li><a href="/catalogue/">Catalogue</a> and <a href="/registry/">Registry</a> for cohorts, biobanks and registries</li><li>Join the <a href="https://molgeniscatalogue.org/">European health data catalogue</a></li></ul></div>
+<div class="door"><h3>A data partner for your project</h3><ul><li>Data management as your data work package</li><li><a href="#services">Hosting, storage, HPC and AI</a></li><li><a href="/services/#hpc">A secure research environment</a> to analyse sensitive data</li><li>Your data stays available after the project ends</li></ul></div>
+<div class="door"><h3>Make your data findable</h3><ul><li>Publish your metadata as a HealthDCAT-AP catalogue and FAIR Data Point, ready for the EHDS</li><li><a href="/catalogue/">Catalogue</a> and <a href="/registry/">Registry</a> for cohorts, biobanks and registries</li><li>Join the <a href="https://molgeniscatalogue.org/">European health data catalogue</a></li></ul></div>
 <div class="door"><h3>Run MOLGENIS yourself</h3><ul><li><a href="/docs.html">Docs</a> and <a href="https://github.com/molgenis">source code</a></li><li>Our template on SURF Research Cloud</li></ul></div>
 </div>
 
