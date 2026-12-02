@@ -1,0 +1,42 @@
+---
+layout: null
+permalink: /concept-test/
+sitemap: false
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>MOLGENIS home page: five-second test</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:56em;margin:2em auto;padding:0 1em;line-height:1.5}
+#shot{display:none;position:fixed;inset:0;background:#fff;z-index:9}
+#shot iframe{width:100%;height:100%;border:0}
+button{font-size:1.1em;padding:.5em 1.2em;margin:.3em .3em .3em 0;cursor:pointer}
+td,th{border:1px solid #ccc;padding:.3em .6em} table{border-collapse:collapse}
+</style></head><body>
+<h1>MOLGENIS home page: five-second test</h1>
+<p>Each page shows for exactly 5 seconds, then hides. After each page, ask the questions below and write down the answers word for word. Do not explain MOLGENIS before or during the test. Test people from outside the MOLGENIS team.</p>
+<h2>Order per participant</h2>
+<table><tr><th>Participant</th><th>1st</th><th>2nd</th><th>3rd</th></tr>
+<tr><td>1</td><td>P</td><td>Q</td><td>R</td></tr>
+<tr><td>2</td><td>Q</td><td>R</td><td>P</td></tr>
+<tr><td>3</td><td>R</td><td>P</td><td>Q</td></tr>
+<tr><td>4</td><td>P</td><td>R</td><td>Q</td></tr>
+<tr><td>5</td><td>Q</td><td>P</td><td>R</td></tr></table>
+<p><button onclick="show('P')">Show page P</button>
+<button onclick="show('Q')">Show page Q</button>
+<button onclick="show('R')">Show page R</button></p>
+<h2>Questions after each page</h2>
+<ol>
+<li>In one sentence: what does MOLGENIS offer?</li>
+<li>Who is it for?</li>
+<li>What would you click first?</li>
+<li>Is MOLGENIS software, a service, a community, or something else?</li>
+</ol>
+<h2>Question after all three pages</h2>
+<ol start="5"><li>You need a data partner for a health research project. After which page would you contact MOLGENIS? Why?</li></ol>
+<p style="color:#666">Key, for the facilitator only, after the test: P = current home page, Q = E5 (research infrastructure lead, six numbers), R = E6 (data partner lead, four numbers).</p>
+<div id="shot" onclick="hide()"><iframe id="frame" title="page under test" tabindex="-1"></iframe></div>
+<script>
+const pages = {P:'/?test', Q:'/concept-e5/?test', R:'/concept-e6/?test'};
+let timer;
+function show(k){const f=document.getElementById('frame'); f.onload=function(){document.getElementById('shot').style.display='block'; clearTimeout(timer); timer=setTimeout(hide,5000);}; f.src=pages[k];}
+function hide(){const f=document.getElementById('frame'); f.onload=null; clearTimeout(timer); document.getElementById('shot').style.display='none'; f.src='about:blank';}
+</script></body></html>
