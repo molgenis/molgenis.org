@@ -1,21 +1,43 @@
 ---
 name: armadillo
 permalink: /armadillo/
-title: "MOLGENIS Armadillo: federated analysis with DataSHIELD and Flower"
-excerpt: "Data stewards share datasets on a server; researchers analyse these data, and data on other servers, with the DataSHIELD analysis tools."
+title: "MOLGENIS Armadillo: federated analysis with DataSHIELD"
+excerpt: "Federated analysis with DataSHIELD: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
+screenshot: /images/tools/armadillo-setup.png
 ---
-MOLGENIS Armadillo is a data portal that allows data stewards to share datasets on a server, and researchers to analyse these data and those shared on other
-servers
-using the DataSHIELD analysis tools. MOLGENIS is active partner in the [DataSHIELD organisation](https://wiki.datashield.org/). More info: <a
-href="https://molgenis.github.io/molgenis-service-armadillo/">https://molgenis.github.io/molgenis-service-armadillo/</a>
 
-Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
+MOLGENIS Armadillo does federated analysis with DataSHIELD, the open-source R software for analysing data that stays where it is. Each site keeps its individual-level data on its own Armadillo server. Researchers analyse the data of many sites at once, and only summary results that cannot identify a person leave a site. DataSHIELD needs a server at each site: Armadillo is one, Opal from OBiBa is the other. MOLGENIS is an active partner in the [DataSHIELD organisation](https://wiki.datashield.org/).
 
-Getting started:
-1. [Download and install armadillo](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/)
-2. [Upload data into Armadillo](https://molgenis.github.io/molgenis-service-armadillo/pages/basic_usage/)
-3. [Install DataSHIELD analysis packages and grant access](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/armadillo_management/)
+It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
+
+## Features
+
+- Upload CSV or TSV files in the web interface or with the Armadillo R package. Armadillo stores them as Parquet files, a compact file format for tables, and other files through DataSHIELD resources.
+- Views that give a researcher only the variables of their project.
+- Login with your institute account through a central login service, such as Keycloak or FusionAuth, or with a username and password.
+- DataSHIELD analysis profiles: ready-made sets of DataSHIELD analysis packages that you choose per server.
+- Researchers analyse the data of many servers at once from R, with the DSMolgenisArmadillo package, or from a Central Analysis Server, a web RStudio that we run. Each Armadillo server can then refuse every connection except the one from that analysis server.
+- [Lighter and quicker than Opal](https://molgenis.github.io/molgenis-service-armadillo/pages/armadillo_vs_opal/) in a benchmark on equal machines, because it stores Parquet files instead of a relational database.
+- Runs as a Java application or in Docker.
+- Support for federated learning with Flower is in development.
+
+<figure><a href="/images/tools/armadillo-setup.png"><img class="screenshot" src="/images/tools/armadillo-setup.png" width="778" height="694" alt="Federated analysis with DataSHIELD: a researcher sends DataSHIELD analysis commands from R to three biobanks, two running Armadillo and one running Opal, and gets back only non-disclosive statistics. The data stays at each biobank."></a><figcaption>A researcher sends DataSHIELD commands to Armadillo and Opal servers, and gets back only non-disclosive statistics.</figcaption></figure>
+
+## How to get it
+
+- [Hosting by our team](/services/#hosting): we run an Armadillo server for you.
+- [Start it yourself on SURF Research Cloud](/services/#surf), for Dutch research institutions.
+- [Install Armadillo](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/) on your own server, with Java 21 and Docker, sized by the number of participants, [upload data](https://molgenis.github.io/molgenis-service-armadillo/pages/basic_usage/) and [install DataSHIELD analysis packages and grant access](https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/armadillo_management/), or [let us help your IT](/services/#own-infrastructure).
+
+## Used by
+
+Networks use Armadillo for federated data analysis across their sites, among them [ERN GENTURIS](https://www.genturis.eu/) and the LifeCycle cohort network.
+
+## Docs
+
+- [Armadillo manual](https://molgenis.github.io/molgenis-service-armadillo/)
+- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }}), free and open source under the LGPLv3 licence.
 
 {% include tool-news.html tool=page.name %}

@@ -9,12 +9,13 @@
   <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
   <meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | truncate: 160 }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:type" content="{% if page.collection == "posts" %}article{% else %}website{% endif %}">
+  <meta property="og:site_name" content="MOLGENIS">
+  <meta name="twitter:card" content="{% if page.screenshot %}summary_large_image{% else %}summary{% endif %}">
   <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
   <meta name="twitter:description" content="{{ page.excerpt | default: site.description | strip_html | truncate: 160 }}">
-  <meta property="og:image" content="{{ '/assets/img/logo_blue.png' | absolute_url }}">
-  <meta name="twitter:image" content="{{ '/assets/img/logo_blue.png' | absolute_url }}">
+  <meta property="og:image" content="{{ page.screenshot | default: '/assets/img/logo_blue.png' | absolute_url }}">
+  <meta name="twitter:image" content="{{ page.screenshot | default: '/assets/img/logo_blue.png' | absolute_url }}">
 
   <link rel="stylesheet" href="{{ "/assets/css/main.css " | relative_url }}">
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
@@ -65,6 +66,8 @@
     "description": {{ page.excerpt | strip_html | strip | jsonify }},
     "url": "{{ page.url | absolute_url }}",
     "applicationCategory": "ScienceApplication",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
     "license": "https://www.molgenis.org/LICENSE-LGPLv3.html",
     "isBasedOn": { "@type": "SoftwareSourceCode", "codeRepository": "{{ page.repository }}" },
     "author": { "@type": "Organization", "name": "MOLGENIS", "url": "{{ site.url }}" }

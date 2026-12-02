@@ -1,19 +1,45 @@
 ---
 name: vip
 permalink: /vip/
-title: "MOLGENIS VIP: variant interpretation pipeline for rare disease"
-excerpt: "A flexible human variant interpretation pipeline for rare disease, with CAPICE pathogenicity prediction and interactive reports for decision support."
+title: "MOLGENIS VIP: variant interpretation for rare disease"
+excerpt: "Variant interpretation for rare disease: an open-source pipeline for short- and long-read data, with CAPICE prediction and interactive reports."
 repository: https://github.com/molgenis/vip
 logo: /images/noun_Workflow_1110086_blue.svg
+screenshot: /images/tools/vip-report.png
 ---
-MOLGENIS VIP is a flexible human Variant Interpretation Pipeline for rare disease using state-of-the-art pathogenicity prediction (CAPICE) and template-based
-interactive reporting to facilitate decision support. More info: <a href="https://molgenis.github.io/vip/" target="_blank">https://molgenis.github.io/vip/</a>
 
-Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }})
+MOLGENIS VIP does variant interpretation for rare disease. It is open-source variant interpretation software that takes your sequencing data and returns the annotated, classified and filtered variants, with an interactive report that ranks them by CAPICE score: a machine-learning prediction of how likely a variant causes disease. It works for single patients, families and cohorts.
 
-Getting started:
-1. [install](https://molgenis.github.io/vip/get_started/installation/) VIP
-2. create a [sample sheet](https://molgenis.github.io/vip/usage/input/) describing your data 
-3. start [running](https://molgenis.github.io/vip/get_started/start_running/)
+It is for clinical geneticists, laboratory specialists and bioinformaticians in genome diagnostics, and for researchers who look for the cause of a rare disease.
+
+## Features
+
+- Input as fastq, bam, cram, g.vcf or vcf.
+- Short reads (Illumina) and long reads (Oxford Nanopore, PacBio HiFi).
+- Detects short variants, structural variants and short tandem repeats, and copy number variants in long-read data.
+- Variant prioritization with CAPICE pathogenicity prediction.
+- Phenotype matching with HPO terms, and inheritance matching.
+- Classification and filtering with decision trees that you can change.
+- An interactive HTML report with a genome browser, from report templates that you can change.
+- GRCh38, and GRCh37 and T2T through liftover.
+- Built with Nextflow. It runs its tools in Apptainer containers on Linux, and uses Slurm when the system has it.
+
+<figure><a href="/images/tools/vip-report.png"><img class="screenshot" src="/images/tools/vip-report.png" width="1600" height="547" alt="VIP report for sample HG002: the reported variants with their position, genotypes of the trio, effect, gene, inheritance pattern and HPO phenotype, sorted by CAPICE score, with filters for variant type, locus, gene and phenotype."></a><figcaption>A VIP report for sample HG002, with the variants ranked by CAPICE score.</figcaption></figure>
+
+## How to get it
+
+- [Try VIP online](https://vip.molgeniscloud.org/) with your own variants.
+- [Our team runs VIP for you](/services/#hpc) on our HPC and AI clusters.
+- Run it yourself: check the [requirements](https://molgenis.github.io/vip/get_started/requirements/), [install](https://molgenis.github.io/vip/get_started/installation/) VIP, create a [sample sheet](https://molgenis.github.io/vip/usage/input/) that describes your data, and start [running](https://molgenis.github.io/vip/get_started/start_running/).
+
+## Examples
+
+- [Example report](https://molgenis.github.io/vip/vip_giab_hg002.html) for the Genome in a Bottle sample HG002.
+- [The VIP article](https://doi.org/10.1093/nargab/lqaf087) in NAR Genomics and Bioinformatics.
+
+## Docs
+
+- [VIP manual](https://molgenis.github.io/vip/)
+- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }}), free and open source under the LGPLv3 licence.
 
 {% include tool-news.html tool=page.name %}

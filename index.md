@@ -1,10 +1,8 @@
 ---
-title: MOLGENIS - the flexible research data platform
-intro: "MOLGENIS provides virtual data infrastructure to large (inter)national health research projects and groups. 
-All MOLGENIS tools are free and open source, implement standards and FAIR principles, and have model-based configuration to quickly adapt to new 
-research."
+title: "MOLGENIS: open-source software for health research data"
+intro: "MOLGENIS is free, open-source software to manage, find and analyse health research data, used by biobanks, cohorts, rare disease registries and large (inter)national research consortia. You describe your data in a model, and the tools adapt to it without new code."
 layout: blue
-excerpt: "MOLGENIS is an open-source platform for scientific data management, used in biobanking, genomics, rare disease research and more."
+excerpt: "Free, open-source software to manage, find and analyse health research data, used by biobanks, cohorts, rare disease registries and consortia."
 ---
 
 ## Tools
@@ -19,7 +17,6 @@ excerpt: "MOLGENIS is an open-source platform for scientific data management, us
 <div style="text-align: center">
 <img src="/images/molgenis-cycle.png" alt="The MOLGENIS data lifecycle" style="width: 80%; height: auto;"/>
 </div>
-<p style="text-align: center" ><a href="/tools/" class="bluebutton">Discover all MOLGENIS tools</a></p>
 
 ## Research communities
 MOLGENIS accelerates research with flexible IT tools, support and hosting:

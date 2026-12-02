@@ -35,12 +35,13 @@ A community page is proof of use, not a route through the site.
 
 ## Registry
 
-A record of patients or cases, followed over time.
+A record of patients or cases, followed over time. It may link each patient's samples, omics data
+and files.
 
 ## Repository
 
-Data taken in, described, stored and governed for reuse. Not the same as a registry: the two do
-different jobs and answer different searches.
+Data deposited, described, stored and governed for reuse, with no patient at the centre. A database
+with the patient at the centre is a registry.
 
 ## Data holder
 
