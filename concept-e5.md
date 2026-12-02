@@ -44,7 +44,7 @@ groups:
 <h2 id="start">What do you need?</h2>
 <div class="doors">
 <div class="door"><h3>A data partner for your project</h3><ul><li>Data management as your data work package</li><li><a href="#services">Hosting, storage, HPC and AI</a></li><li>Your data stays available after the project ends</li></ul></div>
-<div class="door"><h3>Make your data findable</h3><ul><li><a href="/tools/01catalogue.html">Catalogue</a> and <a href="/tools/02registry.html">Registry</a> for cohorts, biobanks and registries</li><li>Join the <a href="https://molgeniscatalogue.org/">European health data catalogue</a></li></ul></div>
+<div class="door"><h3>Make your data findable</h3><ul><li><a href="/catalogue/">Catalogue</a> and <a href="/registry/">Registry</a> for cohorts, biobanks and registries</li><li>Join the <a href="https://molgeniscatalogue.org/">European health data catalogue</a></li></ul></div>
 <div class="door"><h3>Run MOLGENIS yourself</h3><ul><li><a href="/docs.html">Docs</a> and <a href="https://github.com/molgenis">source code</a></li><li>Our template on SURF Research Cloud</li></ul></div>
 </div>
 
@@ -67,11 +67,9 @@ groups:
 <table class="community-table parts-table">
 <thead><tr><th scope="col">Tool</th><th scope="col">What it does</th><th scope="col">Get started</th></tr></thead>
 <tbody>
-<tr><td><a href="/tools/00platform.html">MOLGENIS Research Data Platform</a></td><td>FAIR data management from your own data model</td><td><a href="https://molgenis.github.io/molgenis-emx2/#/molgenis/">Docs</a> · <a href="https://github.com/molgenis/molgenis-emx2">Source</a></td></tr>
-<tr><td><a href="/tools/01catalogue.html">MOLGENIS Catalogue</a></td><td>FAIR catalogues of cohorts, biobanks, registries and their variables</td><td><a href="https://molgeniscatalogue.org/">Live catalogue</a> · <a href="https://molgenis.github.io/molgenis-emx2/#/catalogue/">Docs</a></td></tr>
-<tr><td><a href="/tools/02registry.html">MOLGENIS Registry</a></td><td>Patient and case records, followed over time</td><td><a href="https://arvc.molgeniscloud.org">Example registry</a> · <a href="https://molgenis.github.io/molgenis-emx2/#/molgenis/">Docs</a></td></tr>
-<tr><td><a href="/tools/04armadillo.html">MOLGENIS Armadillo</a></td><td>Federated analysis with DataSHIELD, so the data stays where it is</td><td><a href="https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/">Install</a> · <a href="https://github.com/molgenis/molgenis-service-armadillo">Source</a></td></tr>
-<tr><td><a href="/tools/03vip.html">MOLGENIS VIP</a></td><td>Variant interpretation pipeline for rare disease diagnostics</td><td><a href="https://molgenis.github.io/vip/get_started/installation/">Install</a> · <a href="https://github.com/molgenis/vip">Source</a></td></tr>
+{% for tool in site.tools %}{% assign parts = tool.title | split: ": " %}{% case tool.name %}{% when "platform" %}{% capture gs %}<a href="https://molgenis.github.io/molgenis-emx2/#/molgenis/">Docs</a> · <a href="https://github.com/molgenis/molgenis-emx2">Source</a>{% endcapture %}{% when "catalogue" %}{% capture gs %}<a href="https://molgeniscatalogue.org/">Live catalogue</a> · <a href="https://molgenis.github.io/molgenis-emx2/#/catalogue/">Docs</a>{% endcapture %}{% when "registry" %}{% capture gs %}<a href="https://arvc.molgeniscloud.org">Example registry</a> · <a href="https://molgenis.github.io/molgenis-emx2/#/molgenis/">Docs</a>{% endcapture %}{% when "armadillo" %}{% capture gs %}<a href="https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/">Install</a> · <a href="https://github.com/molgenis/molgenis-service-armadillo">Source</a>{% endcapture %}{% when "vip" %}{% capture gs %}<a href="https://molgenis.github.io/vip/get_started/installation/">Install</a> · <a href="https://github.com/molgenis/vip">Source</a>{% endcapture %}{% else %}{% assign gs = "" %}{% endcase %}
+<tr><td><a href="{{ tool.url }}">{{ parts[0] }}</a></td><td>{{ parts[1] | slice: 0 | upcase }}{{ parts[1] | slice: 1, 300 }}</td><td>{{ gs }}</td></tr>
+{% endfor %}
 </tbody>
 </table>
 
@@ -81,10 +79,10 @@ groups:
 <thead><tr><th scope="col">Service</th><th scope="col">What you get</th><th scope="col">By</th><th scope="col">Terms</th></tr></thead>
 <tbody>
 <tr><td><a href="/services/#hosting">Hosting</a></td><td>A private MOLGENIS server, run for you at UMCG</td><td>Our team</td><td>Fee for service</td></tr>
-<tr><td><a href="/services/">Large data storage</a></td><td>Omics and imaging files, stored with their metadata</td><td>Our team</td><td><span style="color:#b00">to settle</span></td></tr>
+<tr><td><a href="/services/#storage">Large data storage</a></td><td>Omics and imaging files, next to our HPC and AI clusters</td><td>Our team</td><td>Fee for service</td></tr>
 <tr><td><a href="/services/#hpc">HPC and AI</a></td><td>Compute clusters with GPUs for sensitive health data</td><td>Our team, at UMCG</td><td>Free base tier for UMCG; otherwise fee or in a project</td></tr>
 <tr><td><a href="/services/#training">Data management and training</a></td><td>Modelling, loading and harmonising your data; training sessions</td><td>Our team</td><td>Paid by a project; free help on fair use</td></tr>
-<tr><td><a href="/services/">Sustainability</a></td><td>Your catalogue or database keeps running for at least 5 years after your project ends</td><td>Our team</td><td>Included when we are a project partner <span style="color:#b00">(to confirm)</span></td></tr>
+<tr><td><a href="/services/#sustainability">Sustainability</a></td><td>Your catalogue or database keeps running for at least 5 years after your project ends</td><td>Our team</td><td>Included when we are a project partner; otherwise fee for service</td></tr>
 <tr><td><a href="/services/#own-infrastructure">Help for your IT</a></td><td>We help your IT run MOLGENIS on your own servers or Kubernetes</td><td>Our team</td><td>Paid by a project</td></tr>
 <tr><td><a href="/services/#surf">SURF Research Cloud</a></td><td>Start MOLGENIS from our template, for Dutch research institutions</td><td>SURF</td><td>You pay SURF, or a SURF grant covers it</td></tr>
 <tr><td><a href="/services/#run-it-yourself">Run it yourself</a></td><td>Install it with a Linux package, Docker Compose or a Helm chart</td><td>You</td><td>Free and open source</td></tr>
