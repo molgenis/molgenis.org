@@ -15,7 +15,7 @@ excerpt: "MOLGENIS is an open-source platform for scientific data management, us
   <li><a href="{{ tool.url }}">{{ parts[0] }}</a>: {{ parts[1] }}</li>
 {% endfor %}
 </ul>
-<p>Run MOLGENIS yourself, start it on SURF Research Cloud from our VM template, or let our team host and support it for you (<a href="/support.html">paid support</a>).</p>
+<p>Run MOLGENIS yourself, start it on SURF Research Cloud from our VM template, or let our team host and support it for you (see <a href="/services/">our services</a>).</p>
 <div style="text-align: center">
 <img src="/images/molgenis-cycle.png" alt="The MOLGENIS data lifecycle" style="width: 80%; height: auto;"/>
 </div>
