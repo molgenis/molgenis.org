@@ -1,21 +1,63 @@
 ---
 name: platform
+permalink: /platform/
+title: "MOLGENIS Research Data Platform: research data management"
+excerpt: "Open-source research data management software: describe your data model and get data capture forms, upload templates, search and a GraphQL API."
+repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
+screenshot: /images/tools/platform-features.jpg
 ---
 
-EMX2 platform is the backend for many of MOLGENIS applications. It provides ability to create a custom data schema.
-Using this model, you get tools to capture, query and manage your data.
-Quickly upload data files using templates generated from your model.
-Or enter data via user friendly forms.
+MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2, the name of its code. You describe your data model, and the platform creates the database tables, the forms and the API for it right away, with no code to write. Your data is stored in PostgreSQL.
 
-Source code: [github.com/molgenis/molgenis-emx2](https://github.com/molgenis/molgenis-emx2)
+It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it. It is also an open-source REDCap alternative for data capture in observational studies and registries.
 
-Getting started:
-1. install [molgenis platform](https://molgenis.github.io/molgenis-emx2/#/molgenis/)
-2. create new database and select no template
-3. use the [schema](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema) editor to create your model or [upload](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_updownload) a schema template
+## Features
 
-Examples:
-- [Prospectively study of 1000 IBD patients from the Northern provinces of the Netherlands](http://1000ibd.org)
+- Model your data in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema) or as a spreadsheet, with ontology terms.
+- [Data capture forms](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_forms) generated from your model.
+- [Upload and download](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_updownload) your data as CSV or Excel.
+- [Search and filter](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_tables) every table.
+- Dashboards with counts, bar, column, pie and scatter charts, and maps.
+- [Role-based permissions](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_permissions) per database.
+- A changelog of every edit, when you switch it on.
+- A [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), a [batch API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) and a [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient) for your scripts.
+- FAIR data sharing through [RDF](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) and [Beacon v2](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_beaconv2).
+- [Scripts and jobs](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_scripts_jobs) on the server, and [reports](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_reports) in SQL.
+
+<figure><a href="/images/tools/platform-features.png"><img class="screenshot" src="/images/tools/platform-features.jpg" width="1100" height="1098" alt="How the MOLGENIS Research Data Platform works. You describe your data model in the schema designer; the platform builds the database, the screens and the APIs, and stores your data in PostgreSQL. For data managers and researchers you get a table navigator, queries and filters, data entry forms, batch upload from CSV and Excel, dashboards and maps, custom home pages, login with OpenID, SURFconext or LS Login, and templates. For developers you get jobs and scripts in Python and bash, a Python client, a GraphQL and JSON API, and a semantic API with RDF and SHACL."></a><figcaption>How the platform turns your data model into a database, and what you get as a data manager or a developer.</figcaption></figure>
+
+## How to get it
+
+- [Hosting by our team](/services/#hosting): we run a private server for you.
+- [Start it yourself on SURF Research Cloud](/services/#surf), for Dutch research institutions.
+- [Run it yourself](/services/#run-it-yourself) with Docker Compose, a Linux package or a Helm chart, or [let us help your IT](/services/#own-infrastructure).
+
+When you create a database, you start empty and design your model in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema), or you pick a template:
+
+- Data catalogue: describe cohorts, data sources and their variables. See [MOLGENIS Catalogue](/catalogue/).
+- Data catalogue aggregates: counts per data collection, for a catalogue.
+- Patient registry: a registry with its own catalogue. See [MOLGENIS Registry](/registry/).
+- FAIR Genomes: the semantic metadata schema for reuse of NGS data in research and healthcare.
+- Biobank directory: the model of the BBMRI-ERIC directory of biobanks and collections.
+- Registry dashboard: counts, charts and a map for a registry.
+- Pages: custom pages for your database.
+
+## Run it yourself
+
+- Try it on your own computer with [Docker Compose](https://molgenis.github.io/molgenis-emx2/#/molgenis/run_docker), in about 3 minutes.
+- Run it in production with [Java 21 and PostgreSQL 15](https://molgenis.github.io/molgenis-emx2/#/molgenis/run_java), or on Kubernetes with the [Helm chart](https://molgenis.github.io/molgenis-emx2/#/molgenis/run_helm).
+- Connect your institute login through [OIDC](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_permissions), and make daily [backups](https://molgenis.github.io/molgenis-emx2/#/molgenis/run_backup).
+
+## Examples
+
+- [Prospective study of 1000 IBD patients from the Northern provinces of the Netherlands](http://1000ibd.org)
 - [Human Functional Genomics Project](http://hfgp.bbmri.nl)
-- [WormQTL - Public archive and analysis web portal for natural variation data in Caenorhabditis spp](http://www.wormqtl.org)
+- [WormQTL: public archive and analysis web portal for natural variation data in Caenorhabditis spp](http://www.wormqtl.org)
+
+## Docs
+
+- [Platform manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/): how to run, use and program it.
+- Source code: [{{ page.repository | remove: 'https://' }}]({{ page.repository }}), free and open source under the LGPLv3 licence.
+
+{% include tool-news.html tool=page.name %}

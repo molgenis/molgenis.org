@@ -1,5 +1,6 @@
 ---
 name: human exposome
+title: Human exposome
 summary: Research into the unhealthy environments that contribute to three quarters of the global burden of disease. 
 partners:
 - ehen
