@@ -30,8 +30,6 @@ offers:
 
 Our team [hosts it](#hosting), you [run it yourself](#run-it-yourself), you [start it on SURF](#surf), or we [help your IT run it](#own-infrastructure). We also offer [HPC and AI clusters with GPUs](#hpc), [large data storage](#storage) and [sustainability after your project](#sustainability), and give [training and data-management help](#training).
 
-We built it for that: [MOLGENIS Research: Advanced bioinformatics data software for non-bioinformaticians](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty742/5085379) (Van der Velde et al, Bioinformatics, 2018).
-
 Manuals and issue trackers are in [Docs](/docs.html).
 
 <h2 id="hosting">{{ page.offers[0].name }}</h2>
@@ -48,10 +46,11 @@ Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf), [E
 
 MOLGENIS is free and open source (LGPLv3), so you can self-host it. Try it on your own computer with Docker Compose: download, run and log in, in about 3 minutes.
 
-We ship MOLGENIS in three ways:
+We ship MOLGENIS in four ways:
 - a Linux package for Ubuntu (apt) and Red Hat (yum) that runs as a system service
 - Docker Compose
 - a Helm chart for Kubernetes
+- for developers, a single Java jar: `java -jar molgenis-emx2-<version>-all.jar`
 
 Read the [Run section of the platform manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/run) or take the [Helm chart](https://github.com/molgenis/molgenis-emx2/tree/master/helm-chart).
 
@@ -81,7 +80,7 @@ The HPC environment supports a wide range of bioinformatics tools via EasyBuild 
 
 UMCG and project funding pay for the HPC. UMCG users get a free base tier. Larger use, and use by others, is fee for service or included in a project.
 
-Source code: [github.com/rug-cit-hpc/league-of-robots](https://github.com/rug-cit-hpc/league-of-robots)
+Source code: [github.com/rug-cit-hpc/league-of-robots](https://github.com/rug-cit-hpc/league-of-robots). Our EasyBuild recipes for the bioinformatics tools: [github.com/molgenis/take-it-easyconfigs](https://github.com/molgenis/take-it-easyconfigs).
 
 Getting started:
 1. [Request access](https://umcgresearch.org/w/high-performance-computing) with the UMCG request form

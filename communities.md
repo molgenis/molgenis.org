@@ -5,14 +5,14 @@ layout: blue
 excerpt: "MOLGENIS research communities in biobanking, cohort studies, cancer, the human exposome, rare disease and real-world evidence, and the partners that build MOLGENIS with us."
 ---
 
-<a id="top"></a>
+{% assign communities = site.communities | sort: "order" %}<a id="top"></a>
 <div class="page-nav">
 <p>
-{% for item in site.communities %}<a href="#{{ item.name | slugify }}">{{ item.title }}</a> · {% endfor %}<a href="#partners">Partners</a>
+{% for item in communities %}<a href="#{{ item.name | slugify }}">{{ item.title }}</a> · {% endfor %}<a href="#partners">Partners</a>
 </p>
 </div>
 
-{% for item in site.communities %}
+{% for item in communities %}
 <div>
   <h2 id="{{ item.name | slugify }}">{% for a in item.old_anchors %}<span id="{{ a }}"></span>{% endfor %}{{ item.title }}</h2>
   <div class="community-detail">
@@ -50,7 +50,7 @@ Partners:
     <small><small>{{ item.start }} - {{ item.end }}</small></small>
     <img class="partner-logo" src="{{ item.logo }}" alt="{{ item.name }}">
   </h3>
-{% capture comms %}{% for c in site.communities %}{% if c.partners contains item.slug %}<a href="#{{ c.name | slugify }}">{{ c.title }}</a> {% endif %}{% endfor %}{% endcapture %}
+{% capture comms %}{% for c in communities %}{% if c.partners contains item.slug %}<a href="#{{ c.name | slugify }}">{{ c.title }}</a> {% endif %}{% endfor %}{% endcapture %}
 <p>Communities: {{ comms | strip | replace: "</a> <a", "</a>, <a" }}</p>
   {{ item.content | markdownify }}
 {% if item.tools %}

@@ -16,7 +16,7 @@ MOLGENIS is free and open source (LGPLv3). You do not need your own bioinformati
 {% endfor %}
 ## Communities
 
-{% for c in site.communities %}- [{{ c.title }}]({{ '/communities.html' | absolute_url }}#{{ c.name | slugify }}): {{ c.built }}
+{% assign communities = site.communities | sort: "order" %}{% for c in communities %}- [{{ c.title }}]({{ '/communities.html' | absolute_url }}#{{ c.name | slugify }}): {{ c.built }}
 {% endfor %}- [Partners]({{ '/communities.html' | absolute_url }}#partners): the organisations and funded projects that build MOLGENIS with us
 
 ## Docs
