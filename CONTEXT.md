@@ -16,7 +16,7 @@ data and settings. In the platform's own docs a "schema" is one database. The si
 
 ## Service
 
-What our team does for you, free or paid: hosting, the SURF Research Cloud template route, HPC,
+What our team or SURF does for you, free or paid: hosting, the SURF Research Cloud template route, HPC,
 large data storage, sustainability after a project, training and help. Each offer states its terms. A public instance, such as molgeniscatalogue.org, is not a service. A consortium can join the shared catalogue; that sits with its community, and `/services/` links to it.
 
 ## Guide
