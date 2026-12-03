@@ -9,6 +9,7 @@ partners:
 - genturis
 - nestor
 - health-ri
+- immune-image
 built: "Federated cancer research data hubs, and registries for hereditary and rare cancers."
 order: 4
 ---
