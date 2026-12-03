@@ -1,8 +1,8 @@
 ---
 name: vip
 permalink: /vip/
-title: "MOLGENIS VIP: diagnostic grade DNA variant interpretation pipeline for rare disease"
-excerpt: "Variant interpretation for rare disease: an open-source pipeline for short- and long-read data, with CAPICE prediction and interactive reports."
+title: "MOLGENIS VIP: DNA variant interpretation pipeline for rare disease"
+excerpt: "Diagnostic-grade DNA variant interpretation for rare disease: an open-source pipeline for short- and long-read data, with CAPICE and interactive reports."
 repository: https://github.com/molgenis/vip
 logo: /images/noun_Workflow_1110086_blue.svg
 screenshot: /images/tools/vip-report.png

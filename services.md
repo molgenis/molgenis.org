@@ -22,7 +22,7 @@ offers:
     description: High performance computing clusters with GPUs for large-scale genomic analysis and AI. UMCG users get a free base tier; larger use and use by others is fee for service or included in a project.
   - id: storage
     name: Large data storage
-    description: The Genomics Coordination Center, UMCG, stores large data files, such as omics and imaging data, on the platform of its HPC and AI clusters, fee for service.
+    description: The Genomics Coordination Center, UMCG, stores large data files, such as omics and imaging data, on the platform of its HPC and AI clusters. UMCG users get a free base tier; otherwise it is fee for service.
   - id: sustainability
     name: Sustainability after your project
     description: When your project ends, the Genomics Coordination Center, UMCG, keeps its catalogue or database running for at least 5 years. Included when we are a project partner; otherwise fee for service.
@@ -91,7 +91,7 @@ Getting started:
 
 Our team, the Genomics Coordination Center (GCC) at UMCG, stores large data files for your project, such as omics and imaging data. The storage is part of the same platform as our [HPC and AI clusters](#hpc), so you can analyse the data where it is stored. The storage runs at UMCG, under UMCG's information security policies.
 
-Large data storage is fee for service. Contact us for a quote.
+UMCG users get a free base tier. Otherwise large data storage is fee for service. Contact us for a quote.
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
 

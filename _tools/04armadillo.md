@@ -2,7 +2,7 @@
 name: armadillo
 permalink: /armadillo/
 title: "MOLGENIS Armadillo: federated analysis with DataSHIELD"
-excerpt: "Federated analysis with DataSHIELD: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
+excerpt: "Open-source federated analysis with DataSHIELD: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
 screenshot: /images/tools/armadillo-setup.png
@@ -13,7 +13,7 @@ get_started:
 
 MOLGENIS Armadillo does federated analysis with DataSHIELD, the open-source R software for analysing data that stays where it is. Each site keeps its individual-level data on its own Armadillo server. Researchers analyse the data of many sites at once, and only summary results that cannot identify a person leave a site. DataSHIELD needs a server at each site: Armadillo is one, Opal from OBiBa is the other. MOLGENIS is an active partner in the [DataSHIELD organisation](https://wiki.datashield.org/).
 
-Currently the platform is being extended to federated learning, using Flower. Also vantage6 integration is being piloted. With this implemented Armadillo is your one-stop-shop for enabeling privacy preserving analysis on your sensitive health data. 
+We are extending Armadillo to federated learning with Flower, and piloting vantage6. Armadillo then covers privacy-preserving analysis of sensitive health data in one place.
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
 

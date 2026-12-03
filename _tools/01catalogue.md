@@ -1,8 +1,8 @@
 ---
 name: catalogue
 permalink: /catalogue/
-title: "MOLGENIS Catalogue: Make health data, samples, and tools findable, interoperable and requestable"
-excerpt: "Open-source data catalog for health data: describe cohorts, biobanks, registries, trials and data sources down to their variables, and publish them as RDF with HealthDCAT terms."
+title: "MOLGENIS Catalogue: data catalog for health data"
+excerpt: "Open-source data catalog for health data: make cohorts, biobanks, samples and tools findable, interoperable and requestable, as HealthDCAT-AP for the EHDS."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
 screenshot: /images/tools/catalogue-network.jpg
@@ -12,7 +12,7 @@ get_started:
   - {name: Source, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
-MOLGENIS Catalogue is an open-source data catalog for health data. As a health data catalogue, it describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.
+MOLGENIS Catalogue is an open-source data catalog for health data. It makes health data, samples and tools findable, interoperable and requestable. As a health data catalogue, it describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.
 
 It is for consortia, data stewards and data managers who must make their data findable, and for researchers who search for cohorts, samples and variables. With each partner, we grow and refine the metadata options for the benefit of all. To not be overwhelmed, you can run a personal profile that suits your organisation.
 

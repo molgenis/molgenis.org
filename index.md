@@ -1,8 +1,8 @@
 ---
 title: "MOLGENIS: data infrastructure for health research"
-intro: 'We are the data infrastructure partner of university medical centres, research consortia, biobanks, cohort studies and (rare) disease networks. We help all to manage, find and analyse their data, with open-source <a href="#tools">tools</a>, <a href="#services">services</a> and the <a href="#communities">research communities</a> that build them.'
+intro: 'We are the data infrastructure partner of university medical centres, research consortia, biobanks, cohort studies, and rare disease and other patient networks. We help them manage, find and analyse their data, with open-source <a href="#tools">tools</a>, <a href="#services">services</a> and the <a href="#communities">research communities</a> that build them.'
 layout: blue
-excerpt: "Research infrastructure for health research data: open-source tools, services and research communities, for university medical centres, biobanks, cohorts and rare disease networks."
+excerpt: "Open-source data infrastructure for health research: tools, hosting and communities for medical centres, biobanks, cohorts and rare disease networks."
 ---
 <ul class="stat-band">
 {% for n in site.data.numbers %}<li><b>{{ n.value }}</b>{{ n.label }}</li>
@@ -10,9 +10,9 @@ excerpt: "Research infrastructure for health research data: open-source tools, s
 
 <h2 id="start">What do you need?</h2>
 <div class="doors">
-<div class="door"><h3>The 'data work package' for your project</h3><ul><li><a href="#services">Data modeling, management, hosting, storage, HPC and AI</a></li><li><a href="/services/#hpc">Secure research environments</a> or <a href="/armadillo/">federated analysis</a> for sensitive data</li><li>Providing sustainability after your project ends</li></ul></div>
-<div class="door"><h3>Research data management platform</h3><ul><li>A <a href="/registry/">FAIR registry</a> to capture and use your individual/patient, clinical, sample, experiment data and their large omics and imaging data files</li><li>And a <a href="/catalogue/">FAIR catalogue</a> to publish your metadata as EHDS ready HealthDCAT-AP and FAIR Data Point </li></ul></div>
-<div class="door"><h3>Run or build your own application</h3><ul><li><a href="/docs.html">Docs</a> and <a href="https://github.com/molgenis">source code</a></li><li><a href="/services/#surf">Our template on SURF Research Cloud</a></li><li>Build your own application using your own data models and plug-in your own apps</li></ul></div>
+<div class="door"><h3>The 'data work package' for your project</h3><ul><li><a href="#services">Data modeling, management, hosting, storage, HPC and AI</a></li><li><a href="/services/#hpc">Secure research environments</a> or <a href="/armadillo/">federated analysis</a> for sensitive data</li><li>Sustainability after your project ends</li></ul></div>
+<div class="door"><h3>Research data management platform</h3><ul><li>A <a href="/registry/">FAIR patient registry or research database</a> for your clinical, sample and experiment data, and their large omics and imaging files</li><li>A <a href="/catalogue/">FAIR catalogue</a> to publish your metadata as HealthDCAT-AP and a FAIR Data Point, ready for the EHDS</li></ul></div>
+<div class="door"><h3>Run or build your own application</h3><ul><li><a href="/docs.html">Docs</a> and <a href="https://github.com/molgenis">source code</a></li><li><a href="/services/#surf">Our template on SURF Research Cloud</a></li><li>Build your own application from your own data model, and plug in your own apps</li></ul></div>
 </div>
 
 ## Communities {#communities}
@@ -35,13 +35,13 @@ All tools are free and open source. You describe your data in a model, and the t
 
 ## Services {#services}
 
-We run MOLGENIS for you, or help you run it yourself. We provide data management, compute, storage, support and training. It runs at UMCG or SURF, their information security policies, which include ISO 27001 certification.
+We run MOLGENIS for you, or help you run it yourself. We provide data management, compute, storage, support and training. It runs at UMCG or at SURF, under their information security policies, which include ISO 27001 certification.
 
 | Service | What you get | Terms |
 |---|---|---|
-| [Hosting](/services/#hosting) | A MOLGENIS server, run for you at UMCG. | Fee for service or community paid |
+| [Hosting](/services/#hosting) | A MOLGENIS server, run for you at UMCG. | Fee for service, or paid by the community |
 | [HPC and AI](/services/#hpc) | High performance compute with GPUs for sensitive health data | Free base tier for UMCG; otherwise fee or in a project |
-| [Large data storage](/services/#storage) | Omics and imaging files, next to our HPC and AI clusters | Fee for service, free base tier for UMCG. |
+| [Large data storage](/services/#storage) | Omics and imaging files, next to our HPC and AI clusters | Free base tier for UMCG; otherwise fee for service |
 | [FAIR data management and training](/services/#training) | Modelling, loading and harmonising your data; training sessions | Paid by a project; free help on fair use |
 | [Sustainability](/services/#sustainability) | Your catalogue or database keeps running for at least 5 years after your project ends | Included when we are a project partner; otherwise fee for service |
 | [Help for your IT](/services/#own-infrastructure) | We help your IT run MOLGENIS on your own servers or Kubernetes | Paid by a project or fee for service |

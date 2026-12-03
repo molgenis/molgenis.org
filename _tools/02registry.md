@@ -1,8 +1,8 @@
 ---
 name: registry
 permalink: /registry/
-title: "MOLGENIS Registry: Manage and query individual, clinical, research, sample, omics and imaging data"
-excerpt: "Open-source registry software for rare disease patients and other human subjects: data capture forms, follow-up over time and a public dashboard."
+title: "MOLGENIS Registry: patient registry and research database"
+excerpt: "Open-source patient registry and research database: manage and query clinical, sample, omics and imaging data of patients and research participants."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Security_1980517_blue.svg
 screenshot: /images/tools/registry-rd3.jpg
@@ -12,7 +12,7 @@ get_started:
   - {name: Source, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
-MOLGENIS Registry is open-source  registry software. It records patients or healthy subjects over time. Four European Reference Networks use it as their rare disease registry, and several consortia use it for deep metadata capture and sharing including the clinical data, cohort study data, samples, experiments, omics and imaging, down to their data lake of files. This enables deep queries and powers multi-modal analyses.
+MOLGENIS Registry is open-source patient registry and research database software. It manages and queries individual, clinical, research, sample, omics and imaging data of patients and healthy research participants, over time. Four European Reference Networks use it as their rare disease registry, and several consortia use it for deep metadata capture and sharing including the clinical data, cohort study data, samples, experiments, omics and imaging, down to their data lake of files. This enables deep queries and powers multi-modal analyses.
 
 It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also an open-source REDCap alternative for a registry, or for a departmental data repository.
 
