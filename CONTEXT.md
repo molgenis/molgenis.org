@@ -17,7 +17,7 @@ data and settings. In the platform's own docs a "schema" is one database. The si
 ## Service
 
 What our team does for you, free or paid: hosting, the SURF Research Cloud template route, HPC,
-training and help. Each offer states its terms. A public instance, such as molgeniscatalogue.org, is not a service. A consortium can join the shared catalogue; that sits with its community, and `/services/` links to it.
+large data storage, sustainability after a project, training and help. Each offer states its terms. A public instance, such as molgeniscatalogue.org, is not a service. A consortium can join the shared catalogue; that sits with its community, and `/services/` links to it.
 
 ## Guide
 
@@ -26,13 +26,14 @@ services, and links into the docs. We do not say "solution" or "use case".
 
 ## Docs
 
-The manuals of one tool. A docs page is never called a "guide", so that word keeps one meaning.
+The manuals of one tool. A docs page is never called a "guide", so that word keeps one meaning. The menu labels `/docs.html` "Help".
 
 ## Research infrastructure
 
 MOLGENIS as a whole: the communities, tools and services that let health research projects manage,
 find and analyse their data, in the sense NWO and ESFRI use. "Platform" is the name of one tool,
 never the whole. "Infrastructure" alone never means the services.
+Page copy says "data infrastructure for health research", the plainer phrase for the same thing.
 
 ## Community
 

@@ -2,7 +2,7 @@
 title: Communities and partners
 intro: "Research communities share MOLGENIS and decide together what we build next. Partners are the organisations and funded projects we build it with."
 layout: blue
-excerpt: "MOLGENIS research communities in biobanking, cohort studies, cancer, the human exposome, rare disease and real-world evidence, and the partners that build MOLGENIS with us."
+excerpt: "MOLGENIS communities in cohort studies, biobanking, rare disease, cancer, real-world evidence and the human exposome, and the partners who build it with us."
 ---
 
 {% assign communities = site.communities | sort: "order" %}<a id="top"></a>
