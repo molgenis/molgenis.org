@@ -1,16 +1,12 @@
 - value: "100+"
-  label: institutes
-  source: NWO research infrastructure landscape questionnaire
+  label: servers
   date: 2025-04
 - value: "26"
   label: countries
-  source: NWO research infrastructure landscape questionnaire
   date: 2025-04
 - value: "900+"
   label: data collections
-  source: NWO research infrastructure landscape questionnaire
   date: 2025-04
 - value: "2002"
   label: open source since
-  source: first MOLGENIS publication
   date: 2002
