@@ -109,24 +109,6 @@ header p, main, main h2, main h3, .feature_box {
   height: 15rem;
 }
 
-#footer_logo_nwo, .footer_logo_rir {
-  margin-top: 15px;
-  max-width: 3em;
-  float: left;
-  margin-right: 10px;
-}
-
-.footer_block_nwo {
-  font-size: 0.7em;
-  display: flow-root;
-}
-
-.footer_text_nwo {
-  overflow: hidden;
-  padding-top: 25px;
-  line-height: 1.5;
-}
-
 label[for=menu] {
   display: inline-block;
   float: right;
@@ -824,3 +806,6 @@ main .door h3 { margin: 0 0 .4em; padding: 0; font-size: 1.9rem; line-height: 2.
   .parts-table td { border: 0; padding: .1em 0; }
   .cols-services td:nth-child(3)::before { content: "Terms: "; font-weight: bold; }
 }
+.recognition { display: flex; flex-wrap: wrap; gap: 1.5em 3em; align-items: center; margin: 1em 0 2em; }
+.recognition a { display: flex; align-items: center; gap: .8em; text-decoration: none; color: inherit; }
+.recognition img { height: 4.5em; width: auto; }

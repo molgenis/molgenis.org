@@ -57,6 +57,12 @@ We run MOLGENIS for you, or help you run it yourself. We provide data management
 <li><b>Insurance.</b> You can download all your data and your model at any time, and run them yourself, on SURF Research Cloud, or with another host. If our team stops, your data and your model stay yours, and anyone can run the open-source tools.</li>
 </ul>
 
+<p>MOLGENIS is recognised as:</p>
+<div class="recognition">
+<a href="https://www.onderzoeksfaciliteiten.nl/en/facilities/molgenis"><img src="/assets/img/logo-gwi-blue.png" alt=""><span>NWO Large Scale<br>Research Infrastructure</span></a>
+<a href="https://elixir-europe.org/platforms/interoperability/rirs"><img src="/images/elixir-rir.gif" alt=""><span>ELIXIR Recommended<br>Interoperability Resource</span></a>
+</div>
+
 <h2 id="partners">Partners</h2>
 <p>These organisations and projects build MOLGENIS with us.</p>
 {% assign sorted_partners = site.partners | sort: "name" %}
