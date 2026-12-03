@@ -8,6 +8,9 @@ partners:
 - lifelines
 - health-ri
 - integrate
+- cbch
+built: "The BBMRI-ERIC Directory, which makes the samples of 470+ European biobanks findable, and catalogues for national biobanks."
+order: 2
 ---
 
 MOLGENIS work with individual biobanks and networks across Europe, coordinated by BBMRI-ERIC the European research infrastructure for biobanking. BBMRI-ERIC

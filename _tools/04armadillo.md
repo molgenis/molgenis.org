@@ -2,18 +2,24 @@
 name: armadillo
 permalink: /armadillo/
 title: "MOLGENIS Armadillo: federated analysis with DataSHIELD"
-excerpt: "Federated analysis with DataSHIELD: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
+excerpt: "Open-source federated analysis with DataSHIELD: each site keeps its data on its own Armadillo server, and researchers analyse many sites at once."
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
 screenshot: /images/tools/armadillo-setup.png
+get_started:
+  - {name: Install, url: "https://molgenis.github.io/molgenis-service-armadillo/pages/install_management/"}
+  - {name: Source, url: "https://github.com/molgenis/molgenis-service-armadillo"}
 ---
 
 MOLGENIS Armadillo does federated analysis with DataSHIELD, the open-source R software for analysing data that stays where it is. Each site keeps its individual-level data on its own Armadillo server. Researchers analyse the data of many sites at once, and only summary results that cannot identify a person leave a site. DataSHIELD needs a server at each site: Armadillo is one, Opal from OBiBa is the other. MOLGENIS is an active partner in the [DataSHIELD organisation](https://wiki.datashield.org/).
+
+We are extending Armadillo to federated learning with Flower, and piloting vantage6. Armadillo then covers privacy-preserving analysis of sensitive health data in one place.
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
 
 ## Features
 
+- Privacy-preserving analysis: individual-level data never leaves the site. Each DataSHIELD function checks its result before it leaves, for example against a minimum cell count that the data owner sets, so researchers get only summary statistics that cannot identify a person.
 - Upload CSV or TSV files in the web interface or with the Armadillo R package. Armadillo stores them as Parquet files, a compact file format for tables, and other files through DataSHIELD resources.
 - Views that give a researcher only the variables of their project.
 - Login with your institute account through a central login service, such as Keycloak or FusionAuth, or with a username and password.
@@ -33,7 +39,7 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 
 ## Used by
 
-Networks use Armadillo for federated data analysis across their sites, among them [ERN GENTURIS](https://www.genturis.eu/) and the LifeCycle cohort network.
+Networks use Armadillo for federated data analysis across their sites, among them the Netherlands Cohorts Consortium (NCC), the [EU Child Cohort Network](/communities.html#lifecycle) of the LifeCycle project, and [ATHLETE](/communities.html#athlete).
 
 ## Docs
 

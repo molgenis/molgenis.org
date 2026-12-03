@@ -1,25 +1,29 @@
 ---
 name: registry
 permalink: /registry/
-title: "MOLGENIS Registry: open-source patient registry software"
-excerpt: "Open-source patient registry software for rare disease and other patient groups: data capture forms, follow-up over time and a public dashboard."
+title: "MOLGENIS Registry: patient registry and research database"
+excerpt: "Open-source patient registry and research database: manage and query clinical, sample, omics and imaging data of patients and research participants."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Security_1980517_blue.svg
 screenshot: /images/tools/registry-rd3.jpg
+get_started:
+  - {name: Example registry, url: "https://arvc.molgeniscloud.org"}
+  - {name: Docs, url: "https://molgenis.github.io/molgenis-emx2/#/molgenis/"}
+  - {name: Source, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
-MOLGENIS Registry is open-source patient registry software. It records patients or cases over time. Four European Reference Networks use it as their rare disease registry, and a fifth is setting one up.
+MOLGENIS Registry is open-source patient registry and research database software. It manages and queries individual, clinical, research, sample, omics and imaging data of patients and healthy research participants, over time. Four European Reference Networks use it as their rare disease registry, and several consortia use it for deep metadata capture and sharing including the clinical data, cohort study data, samples, experiments, omics and imaging, down to their data lake of files. This enables deep queries and powers multi-modal analyses.
 
-It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also an open-source REDCap alternative for a registry.
+It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also an open-source REDCap alternative for a registry, or for a departmental data repository.
 
 Our team can host it for you, with daily backups and support during office hours, so you need no IT staff of your own.
 
 ## Features
 
-- A ready-made patient registry template that you adapt to your disease.
+- A ready-made registry template that you adapt to your study or disease.
 - Data capture forms and upload templates for the hospitals that take part.
 - Follow patients over time.
-- Link each patient's samples, experiments and result files, as RD3, the rare disease database, does.
+- Link each patient's samples, experiments and result files, like RD3, the rare disease database, does (see figure).
 - Role-based permissions, and a changelog of every edit when you switch it on.
 - A catalogue of the registry, so researchers can find it.
 - A public registry dashboard: counts, charts such as sex, age at inclusion and enrolment over time, and a map of the hospitals that take part.
@@ -34,6 +38,8 @@ Our team can host it for you, with daily backups and support during office hours
 
 ## Used by
 
+- [ERDERA](https://erdera.org/), the European Rare Diseases Research Alliance
+- [UNCAN-connect](/communities.html#uncan-connect), a data deposition template for cancer research data (planned)
 - [ERN CRANIO registry](https://www.ern-cranio.eu/ern-cranio-registry/), for rare craniofacial anomalies and ear, nose and throat disorders
 - [ERN GENTURIS registry](https://www.genturis.eu/l=eng/research/genturis-registry.html), for genetic tumour risk syndromes
 - [ERN ITHACA registry](https://ern-ithaca.eu/our-research-activities/iliad/), for rare malformation syndromes and intellectual disability

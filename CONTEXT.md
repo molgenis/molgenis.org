@@ -28,10 +28,21 @@ services, and links into the docs. We do not say "solution" or "use case".
 
 The manuals of one tool. A docs page is never called a "guide", so that word keeps one meaning.
 
+## Research infrastructure
+
+MOLGENIS as a whole: the communities, tools and services that let health research projects manage,
+find and analyse their data, in the sense NWO and ESFRI use. "Platform" is the name of one tool,
+never the whole. "Infrastructure" alone never means the services.
+
 ## Community
 
-The people who already use MOLGENIS in one research domain, such as rare disease or birth cohorts.
-A community page is proof of use, not a route through the site.
+The people in one research field who use MOLGENIS and decide together, through their projects, what
+we build for that field, such as rare disease or cohort studies.
+
+## Partner
+
+An organisation or a funded project we build MOLGENIS with. Every partner belongs to at least one
+community. We do not split partners into projects and organisations.
 
 ## Registry
 

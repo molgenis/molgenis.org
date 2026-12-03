@@ -2,10 +2,13 @@
 name: platform
 permalink: /platform/
 title: "MOLGENIS Research Data Platform: research data management"
-excerpt: "Open-source research data management software: describe your data model and get data capture forms, upload templates, search and a GraphQL API."
+excerpt: "Open-source research data management software: build data capture, management and analysis applications from your own data model, with forms and a GraphQL API."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
 screenshot: /images/tools/platform-features.jpg
+get_started:
+  - {name: Docs, url: "https://molgenis.github.io/molgenis-emx2/#/molgenis/"}
+  - {name: Source, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
 MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2, the name of its code. You describe your data model, and the platform creates the database tables, the forms and the API for it right away, with no code to write. Your data is stored in PostgreSQL.
