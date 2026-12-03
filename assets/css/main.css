@@ -749,7 +749,7 @@ main h2 {
 main h2 + ul, main h2 + p {
   margin-top: 0;
 }
-.page-nav, .page-nav ~ * {
+.page-nav.narrow, .page-nav.narrow ~ * {
   max-width: 72rem;
 }
 @media (max-width: 40em) {
