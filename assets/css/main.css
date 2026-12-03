@@ -109,7 +109,7 @@ header p, main, main h2, main h3, .feature_box {
   height: 15rem;
 }
 
-#footer_logo_nwo {
+#footer_logo_nwo, .footer_logo_rir {
   margin-top: 15px;
   max-width: 3em;
   float: left;
@@ -118,9 +118,11 @@ header p, main, main h2, main h3, .feature_box {
 
 .footer_block_nwo {
   font-size: 0.7em;
+  display: flow-root;
 }
 
 .footer_text_nwo {
+  overflow: hidden;
   padding-top: 25px;
   line-height: 1.5;
 }
