@@ -39,7 +39,7 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 
 ## Used by
 
-Networks use Armadillo for federated data analysis across their sites, among them the Netherlands Cohorts Consortium (NCC), the [EU Child Cohort Network](/communities.html#lifecycle) of the LifeCycle project, and [ATHLETE](/communities.html#athlete).
+Networks use Armadillo for federated data analysis across their sites, among them the [Netherlands Cohorts Consortium (NCC)](/communities.html#ncc), the [EU Child Cohort Network](/communities.html#lifecycle) of the LifeCycle project, and [ATHLETE](/communities.html#athlete).
 
 ## Docs
 
