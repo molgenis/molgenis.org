@@ -13,6 +13,7 @@ partners:
 - lifelines
 - cbch
 - ncc
+- 1000ibd
 old_anchors: [multi-center-cohort-studies, birth-cohorts]
 built: "Shared catalogues of cohorts and their harmonised variables, and federated analysis across cohorts without moving the data, as in the EU Child Cohort Network of 49 cohorts."
 order: 1
