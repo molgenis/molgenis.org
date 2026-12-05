@@ -12,6 +12,7 @@ partners:
 - ncc
 built: "The BBMRI-ERIC Directory, which makes the samples of 470+ European biobanks findable, and catalogues for national biobanks."
 order: 2
+short: "The BBMRI-ERIC Directory of European biobanks, and catalogues for national biobanks."
 ---
 
 MOLGENIS work with individual biobanks and networks across Europe, coordinated by BBMRI-ERIC the European research infrastructure for biobanking. BBMRI-ERIC

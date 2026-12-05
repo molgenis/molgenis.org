@@ -15,52 +15,58 @@ excerpt: "Open-source data infrastructure for health research: tools, hosting an
 <div class="door"><h3>Run or build your own application</h3><ul><li><a href="/docs.html">Docs</a> and <a href="https://github.com/molgenis">source code</a></li><li><a href="/services/#surf">Our template on SURF Research Cloud</a></li><li>Build your own application from your own data model, and plug in your own apps</li></ul></div>
 </div>
 
-## Communities {#communities}
-
-Research communities share MOLGENIS and the partners decide together what we build next.
-
-| Community | What we build together |
-|---|---|
-{% assign communities = site.communities | sort: "order" %}{% for c in communities %}{% capture names %}{% for pid in c.partners %}{% assign p = site.partners | where: "slug", pid | first %}{% if p %}[{{ p.name | strip }}](/communities.html#{{ p.name | strip | slugify }}){% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}{% endcapture %}| [{{ c.title }}](/communities.html#{{ c.name | slugify }}) | {{ c.built }} Partners: {{ names | strip }}. |
-{% endfor %}{: .parts-table .cols-2}
-
 ## Tools {#tools}
 
 All tools are free and open source. You describe your data in a model, and the tools adapt to it. You can always download all your data and your model, so you are never locked in.
 
-| Tool | What it does | Get started |
-|---|---|---|
-{% for tool in site.tools %}{% assign parts = tool.title | split: ": " %}| [{{ parts[0] }}]({{ tool.url }}) | {{ parts[1] | slice: 0 | upcase }}{{ parts[1] | slice: 1, 300 }} | {% for g in tool.get_started %}[{{ g.name }}]({{ g.url }}){% unless forloop.last %} · {% endunless %}{% endfor %} |
-{% endfor %}{: .parts-table .cols-3}
+<ul class="rows">{% for tool in site.tools %}{% assign parts = tool.title | split: ": " %}
+<li class="t-item"><b><a href="{{ tool.url }}">{{ parts[0] }}</a></b><span>{{ parts[1] | slice: 0 | upcase }}{{ parts[1] | slice: 1, 300 }}</span><small>{% for g in tool.get_started %}<a href="{{ g.url }}">{{ g.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</small></li>{% endfor %}
+</ul>
+
+## Join our communities {#communities}
+
+Research communities share MOLGENIS and the partners decide together what we build next.
+
+<div class="ccards-wrap"><div class="ccards">{% assign communities = site.communities | sort: "order" %}{% for c in communities %}
+<div class="ccard"><h3><a href="/communities.html#{{ c.name | slugify }}">{{ c.title }}</a></h3><p>{{ c.short }}</p><div class="logo-wrap">{% for pid in c.partners %}{% assign p = site.partners | where: "slug", pid | first %}{% if p %}<a href="/communities.html#{{ p.name | strip | slugify }}" title="{{ p.name | strip }}: {{ p.title | strip | escape }}"><img src="{{ p.logo | strip }}" alt="{{ p.name | strip }}"></a>{% endif %}{% endfor %}</div></div>{% endfor %}
+</div></div>
 
 ## Services {#services}
 
 We run MOLGENIS for you, or help you run it yourself. We provide data management, compute, storage, support and training. It runs at UMCG or at SURF, under their information security policies, which include ISO 27001 certification.
 
-| Service | What you get | Terms |
-|---|---|---|
-| [Hosting](/services/#hosting) | A MOLGENIS server, run for you at UMCG. | Fee for service, or paid by the community |
-| [HPC and AI](/services/#hpc) | High performance compute with GPUs for sensitive health data | Free base tier for UMCG; otherwise fee or in a project |
-| [Large data storage](/services/#storage) | Omics and imaging files, next to our HPC and AI clusters | Free base tier for UMCG; otherwise fee for service |
-| [FAIR data management and training](/services/#training) | Modelling, loading and harmonising your data; training sessions | Paid by a project; free help on fair use |
-| [Sustainability](/services/#sustainability) | Your catalogue or database keeps running for at least 5 years after your project ends | Included when we are a project partner; otherwise fee for service |
-| [Help for your IT](/services/#own-infrastructure) | We help your IT run MOLGENIS on your own servers or Kubernetes | Paid by a project or fee for service |
-| [SURF Research Cloud](/services/#surf) | Start MOLGENIS from our template, for Dutch research institutions | You pay SURF, or a SURF grant covers it |
-| [Run it yourself](/services/#run-it-yourself) | Install it with a Linux package, Docker Compose or a Helm chart, or run the Java jar as a developer | Free and open source, forever |
-{: .parts-table .cols-services}
+<div class="groups">
+<div class="group"><h3>We run it for you</h3><ul>
+<li><b><a href="/services/#hosting">Hosting</a></b>: A MOLGENIS server, run for you at UMCG.</li>
+<li><b><a href="/services/#hpc">HPC and AI</a></b>: High performance compute with GPUs for sensitive health data</li>
+<li><b><a href="/services/#storage">Large data storage</a></b>: Omics and imaging files, next to our HPC and AI clusters</li>
+<li><b><a href="/services/#sustainability">Sustainability</a></b>: Your catalogue or database keeps running for at least 5 years after your project ends</li>
+</ul><p class="g-terms"><b>Terms:</b> Fee for service, or paid by your community or project.</p></div>
+<div class="group"><h3>We help you</h3><ul>
+<li><b><a href="/services/#training">FAIR data management and training</a></b>: Modelling, loading and harmonising your data; training sessions</li>
+<li><b><a href="/services/#own-infrastructure">Help for your IT</a></b>: We help your IT run MOLGENIS on your own servers or Kubernetes</li>
+</ul><p class="g-terms"><b>Terms:</b> Free help on fair use. Otherwise fee for service, or paid by your community or project.</p></div>
+<div class="group you"><h3>You run it yourself</h3><ul>
+<li><b><a href="/services/#run-it-yourself">On your own servers</a></b>: install it with a Linux package, Docker Compose or a Helm chart</li>
+<li><b><a href="/services/#surf">On SURF Research Cloud</a></b>: start from our template, for Dutch research institutions. You pay SURF, or a SURF grant covers it</li>
+<li><b><a href="/services/#run-it-yourself">As a developer</a></b>: run the Java jar</li>
+</ul><p class="g-terms"><b>Terms:</b> Source code open and free, forever.</p></div>
+</div>
 
 <h2 id="open-science">Build on open science infrastructure principles</h2>
 <p>MOLGENIS aims to be open science infrastructure, in the three pillars of the <a href="https://openscholarlyinfrastructure.org/">Principles of Open Scholarly Infrastructure (POSI)</a>.</p>
 <ul>
 <li><b>Governance.</b> The communities of each field set its priorities. Today UMCG leads MOLGENIS, and we work towards a board of partner institutes. MOLGENIS cannot be bought: the software is open source under LGPLv3, and a public university medical centre hosts it.</li>
 <li><b>Sustainability.</b> A team of 40+ people runs MOLGENIS. Service fees and base funding from UMCG pay for operations. MOLGENIS has run since 2002. When your project ends, we keep its catalogue or database running for at least 5 years.</li>
-<li><b>Insurance.</b> You can download all your data and your model at any time, and run them yourself, on SURF Research Cloud, or with another host. If our team stops, your data and your model stay yours, and anyone can run the open-source tools.</li>
+<li><b>Insurance.</b> You can download all your data and your model at any time, and run them yourself, on SURF Research Cloud, or with another host.</li>
 </ul>
 
 <p>MOLGENIS is recognised as:</p>
 <div class="recognition">
-<a href="https://www.onderzoeksfaciliteiten.nl/en/facilities/molgenis"><img src="/assets/img/logo-gwi-blue.png" alt=""><span>NWO Large Scale<br>Research Infrastructure</span></a>
-<a href="https://elixir-europe.org/platforms/interoperability/rirs"><img src="/images/elixir-rir.gif" alt=""><span>ELIXIR Recommended<br>Interoperability Resource</span></a>
+<a href="https://www.onderzoeksfaciliteiten.nl/en/facilities/molgenis"><span class="seal"><img src="/assets/img/logo-gwi-blue.png" alt=""></span><span>NWO Large Scale<br>Research Infrastructure</span></a>
+<a href="https://elixir-europe.org/platforms/interoperability/rirs"><span class="seal"><img src="/images/elixir-rir.gif" alt=""></span><span>ELIXIR Recommended<br>Interoperability Resource</span></a>
+<a href="https://molgeniscatalogue.org/"><span class="seal"><img src="/assets/favicon/android-chrome-192x192.png" alt=""></span><span>Open access EU<br>health data catalogue</span></a>
+<a href="/communities.html"><span class="seal"><svg viewBox="0 0 24 24" fill="none" stroke="#017FFD" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg></span><span>International research<br>infrastructures<small>Technology adopted by BBMRI-ERIC, GDI and European Reference Networks</small></span></a>
 </div>
 
 <h2 id="partners">Partners</h2>

@@ -22,6 +22,7 @@ partners:
 old_anchors: [genetics]
 built: "Registries for 5 European Reference Networks, the database and HPC to reanalyse the genomes of 19,000+ undiagnosed patients, the VIP pipeline for genome diagnostics, and the FAIR Genomes standard."
 order: 3
+short: "Registries for European Reference Networks, and genome reanalysis for undiagnosed patients."
 ---
 A rare disease is any disease that affects a small percentage of the population. Due to the low prevalence of each disease, medical expertise is rare, 
 knowledge is scarce, care offerings inadequate and research limited. With MOLGENIS we aim to help and bring as much data together as we can and provide 

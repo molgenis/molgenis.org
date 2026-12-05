@@ -10,6 +10,7 @@ partners:
 - ncc
 built: "The catalogue of exposome studies and their harmonised variables, and federated analysis across their cohorts."
 order: 6
+short: "A catalogue of exposome studies, with harmonised variables and federated analysis."
 ---
 
 Unhealthy environments contribute to about three quarters of the global burden of disease. Exposure to air pollution and harmful chemicals, or a lack of access
