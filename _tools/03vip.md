@@ -9,7 +9,7 @@ icon: '<path d="M8 2c0 5 8 5 8 10s-8 5-8 10"/><path d="M16 2c0 5-8 5-8 10s8 5 8 
 screenshot: /images/tools/vip-report.png
 get_started:
   - {name: Install, url: "https://molgenis.github.io/vip/get_started/installation/"}
-  - {name: Source, url: "https://github.com/molgenis/vip"}
+  - {name: Source code, url: "https://github.com/molgenis/vip"}
 ---
 
 MOLGENIS VIP does variant interpretation for rare disease. It is open-source variant interpretation software that takes your sequencing data and returns the annotated, classified and filtered variants, with an interactive report that ranks them by CAPICE score: a machine-learning prediction of how likely a variant causes disease. It works for single patients, families and cohorts.

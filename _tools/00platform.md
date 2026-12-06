@@ -9,7 +9,8 @@ icon: '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" heig
 screenshot: /images/tools/platform-features.jpg
 get_started:
   - {name: Docs, url: "https://molgenis.github.io/molgenis-emx2/#/molgenis/"}
-  - {name: Source, url: "https://github.com/molgenis/molgenis-emx2"}
+  - {name: Install, url: "https://molgenis.github.io/molgenis-emx2/#/molgenis/run"}
+  - {name: Source code, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
 MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2, the name of its code. You describe your data model, and the platform creates the database tables, the forms and the API for it right away, with no code to write. Your data is stored in PostgreSQL.

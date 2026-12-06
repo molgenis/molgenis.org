@@ -795,13 +795,13 @@ main .door h3 { margin: 0 0 .4em; padding: 0; font-size: 1.9rem; line-height: 2.
   .stat-band b { font-size: 1.6em; }
 }
 .rows { list-style: none; padding: 0; margin: 1em 0 2em; }
-.rows .t-item { display: grid; grid-template-columns: 32px 16em 1fr auto; align-items: center; gap: 1em; padding: .5em 0; border-bottom: 1px solid #d6e6f7; }
+.rows .t-item { display: grid; grid-template-columns: 32px 16em 1fr auto; align-items: center; gap: .75em; padding: .5em 0; border-bottom: 1px solid #d6e6f7; }
 .rows .ic { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; background: #eaf4ff; color: #017FFD; }
 .rows .t-item:nth-child(4n+2) .ic { background: #e6faf0; color: #1f9d63; }
 .rows .t-item:nth-child(4n+3) .ic { background: #fff4e5; color: #c96e0a; }
 .rows .t-item:nth-child(4n+4) .ic { background: #f1ecff; color: #6941c6; }
 .rows .t-item small { font-size: .85em; }
-.rows .t-item small a { display: inline-block; padding: .15em .65em; margin: .1em 0; border: 1px solid #b8ccee; border-radius: 99px; text-decoration: none; }
+.rows .t-item small a { display: inline-block; padding: .15em .55em; margin: .1em 0; border: 1px solid #b8ccee; border-radius: 99px; text-decoration: none; }
 .rows .t-item small a:hover, .rows .t-item small a:focus-visible { background: #017FFD; color: #fff; border-color: #017FFD; }
 .ccards-wrap { container-type: inline-size; }
 .ccards { display: grid; grid-template-columns: 1fr; column-gap: 1em; margin: 1em 0 2em; }
@@ -814,6 +814,7 @@ main .ccard h3 { margin: 0; padding: 0; font-size: 1.9rem; line-height: 2.1rem; 
 .ccard p { margin: .4em 0 .5em; font-size: .88em; line-height: 1.5; color: #444; text-wrap: pretty; }
 .logo-wrap { text-align: center; text-wrap: balance; line-height: 0; }
 .logo-wrap a { display: inline-block; vertical-align: middle; margin: .3em .45em; }
+.logo-wrap .lw-h { display: block; margin-bottom: .45em; font-size: .72em; line-height: 1.4; letter-spacing: .08em; text-transform: uppercase; color: #555; }
 .logo-wrap img { display: block; height: 1.25em; width: auto; max-width: 4.6em; object-fit: contain; }
 .groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(16em, 1fr)); gap: 1em; margin: 1em 0 2em; }
 .group { display: grid; grid-template-rows: subgrid; grid-row: span 3; padding: 1em; background: #f0f6fd; border-radius: 6px; border-top: 4px solid #017FFD; }
