@@ -13,6 +13,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - CONTEXT.md
+  - .claude
+  - .plan
 
 collections:
   partners:
