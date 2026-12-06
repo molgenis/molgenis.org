@@ -17,7 +17,7 @@ excerpt: "Open-source data infrastructure for health research: tools, hosting an
 
 ## Tools {#tools}
 
-All tools are free and open source. You describe your data in a model, and the tools adapt to it. You can always download all your data and your model, so you are never locked in.
+Free and open source tools that adapt to your data. No lock-in: export everything, always.
 
 <ul class="rows">{% for tool in site.tools %}{% assign parts = tool.title | split: ": " %}
 <li class="t-item"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{{ tool.icon }}</svg></span><b><a href="{{ tool.url }}">{{ parts[0] }}</a></b><span>{{ parts[1] | slice: 0 | upcase }}{{ parts[1] | slice: 1, 300 }}</span><small>{% for g in tool.get_started %}<a href="{{ g.url }}">{{ g.name }}</a>{% unless forloop.last %} {% endunless %}{% endfor %}</small></li>{% endfor %}
