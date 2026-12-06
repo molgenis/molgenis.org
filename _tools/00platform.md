@@ -5,6 +5,7 @@ title: "MOLGENIS Research Data Platform: research data management"
 excerpt: "Open-source research data management software: build data capture, management and analysis applications from your own data model, with forms and a GraphQL API."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
+icon: '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>'
 screenshot: /images/tools/platform-features.jpg
 get_started:
   - {name: Docs, url: "https://molgenis.github.io/molgenis-emx2/#/molgenis/"}

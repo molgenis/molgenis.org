@@ -5,6 +5,7 @@ title: "MOLGENIS VIP: DNA variant interpretation pipeline for rare disease"
 excerpt: "Diagnostic-grade DNA variant interpretation for rare disease: an open-source pipeline for short- and long-read data, with CAPICE and interactive reports."
 repository: https://github.com/molgenis/vip
 logo: /images/noun_Workflow_1110086_blue.svg
+icon: '<path d="M8 2c0 5 8 5 8 10s-8 5-8 10"/><path d="M16 2c0 5-8 5-8 10s8 5 8 10"/><path d="M9 6h6M9 18h6"/>'
 screenshot: /images/tools/vip-report.png
 get_started:
   - {name: Install, url: "https://molgenis.github.io/vip/get_started/installation/"}

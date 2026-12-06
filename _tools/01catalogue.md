@@ -5,6 +5,7 @@ title: "MOLGENIS Catalogue: data catalog for health data"
 excerpt: "Open-source data catalog for health data: make cohorts, biobanks, samples and tools findable, interoperable and requestable, as HealthDCAT-AP for the EHDS."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
+icon: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>'
 screenshot: /images/tools/catalogue-network.jpg
 get_started:
   - {name: Live catalogue, url: "https://molgeniscatalogue.org/"}
