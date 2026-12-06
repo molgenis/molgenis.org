@@ -23,14 +23,6 @@ All tools are free and open source. You describe your data in a model, and the t
 <li class="t-item"><b><a href="{{ tool.url }}">{{ parts[0] }}</a></b><span>{{ parts[1] | slice: 0 | upcase }}{{ parts[1] | slice: 1, 300 }}</span><small>{% for g in tool.get_started %}<a href="{{ g.url }}">{{ g.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</small></li>{% endfor %}
 </ul>
 
-## Join our communities {#communities}
-
-Research communities share MOLGENIS and the partners decide together what we build next.
-
-<div class="ccards-wrap"><div class="ccards">{% assign communities = site.communities | sort: "order" %}{% for c in communities %}
-<div class="ccard"><h3><a href="/communities.html#{{ c.name | slugify }}">{{ c.title }}</a></h3><p>{{ c.short }}</p><div class="logo-wrap">{% for pid in c.partners %}{% assign p = site.partners | where: "slug", pid | first %}{% if p %}<a href="/communities.html#{{ p.name | strip | slugify }}" title="{{ p.name | strip }}: {{ p.title | strip | escape }}"><img src="{{ p.logo | strip }}" alt="{{ p.name | strip }}"></a>{% endif %}{% endfor %}</div></div>{% endfor %}
-</div></div>
-
 ## Services {#services}
 
 We run MOLGENIS for you, or help you run it yourself. We provide data management, compute, storage, support and training. It runs at UMCG or at SURF, under their information security policies, which include ISO 27001 certification.
@@ -52,6 +44,14 @@ We run MOLGENIS for you, or help you run it yourself. We provide data management
 <li><b><a href="/services/#run-it-yourself">As a developer</a></b>: run the Java jar</li>
 </ul><p class="g-terms"><b>Terms:</b> Source code open and free, forever.</p></div>
 </div>
+
+## Join our communities {#communities}
+
+Research communities share MOLGENIS and the partners decide together what we build next.
+
+<div class="ccards-wrap"><div class="ccards">{% assign communities = site.communities | sort: "order" %}{% for c in communities %}
+<div class="ccard"><h3><a href="/communities.html#{{ c.name | slugify }}">{{ c.title }}</a></h3><p>{{ c.short }}</p><div class="logo-wrap">{% for pid in c.partners %}{% assign p = site.partners | where: "slug", pid | first %}{% if p %}<a href="/communities.html#{{ p.name | strip | slugify }}" title="{{ p.name | strip }}: {{ p.title | strip | escape }}"><img src="{{ p.logo | strip }}" alt="{{ p.name | strip }}"></a>{% endif %}{% endfor %}</div></div>{% endfor %}
+</div></div>
 
 <h2 id="open-science">Build on open science infrastructure principles</h2>
 <p>MOLGENIS aims to be open science infrastructure, in the three pillars of the <a href="https://openscholarlyinfrastructure.org/">Principles of Open Scholarly Infrastructure (POSI)</a>.</p>
