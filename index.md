@@ -50,7 +50,7 @@ We run MOLGENIS for you, or help you run it yourself. We provide data management
 Research communities share MOLGENIS and the partners decide together what we build next.
 
 <div class="ccards-wrap"><div class="ccards">{% assign communities = site.communities | sort: "order" %}{% for c in communities %}
-<div class="ccard"><h3><a href="/communities.html#{{ c.name | slugify }}">{{ c.title }}</a></h3><p>{{ c.short }}</p><div class="logo-wrap"><span class="lw-h">Partners</span>{% for pid in c.partners %}{% assign p = site.partners | where: "slug", pid | first %}{% if p %}<a href="/communities.html#{{ p.name | strip | slugify }}" title="{{ p.name | strip }}: {{ p.title | strip | escape }}"><img src="{{ p.logo | strip }}" alt="{{ p.name | strip }}"></a>{% endif %}{% endfor %}</div></div>{% endfor %}
+<div class="ccard"><h3><a href="/communities.html#{{ c.name | slugify }}">{{ c.title }}</a></h3><p>{{ c.short }}</p><div class="logo-wrap"><span class="lw-h">Partners:</span>{% for pid in c.partners %}{% assign p = site.partners | where: "slug", pid | first %}{% if p %}<a href="/communities.html#{{ p.name | strip | slugify }}" title="{{ p.name | strip }}: {{ p.title | strip | escape }}"><img src="{{ p.logo | strip }}" alt="{{ p.name | strip }}"></a>{% endif %}{% endfor %}</div></div>{% endfor %}
 </div></div>
 
 <h2 id="open-science">Build on open science infrastructure principles</h2>
