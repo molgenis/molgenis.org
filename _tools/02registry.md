@@ -16,7 +16,7 @@ get_started:
 
 MOLGENIS Registry is open-source patient registry and research database software. It manages and queries individual, clinical, research, sample, omics and imaging data of patients and healthy research participants, over time. Four European Reference Networks use it as their rare disease registry, and several consortia use it for deep metadata capture and sharing including the clinical data, cohort study data, samples, experiments, omics and imaging, down to their data lake of files. This enables deep queries and powers multi-modal analyses.
 
-It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also an open-source REDCap alternative for a registry, or for a departmental data repository.
+It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also open-source EDC software, for electronic data capture in observational clinical research, and a REDCap alternative.
 
 Our team can host it for you, with daily backups and support during office hours, so you need no IT staff of your own.
 
