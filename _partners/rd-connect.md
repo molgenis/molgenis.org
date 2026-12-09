@@ -1,6 +1,6 @@
 ---
 name: RD-connect
-title: The Dutch national integrated health data infrastructure
+title: Integrated platform for rare disease research data, registries and biobanks
 logo: /images/rd-connect.png
 start: 2012
 end: 2018
