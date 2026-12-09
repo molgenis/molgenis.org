@@ -2,7 +2,7 @@
 name: platform
 permalink: /platform/
 title: "MOLGENIS Research Data Platform: research data management"
-excerpt: "Open-source research data management software: build data capture, management and analysis applications from your own data model, with forms and a GraphQL API."
+excerpt: "Open-source research data management software and REDCap alternative: forms and a GraphQL API from your data model, on PostgreSQL, Docker or Kubernetes."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
 icon: '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>'
@@ -38,7 +38,9 @@ It is for data managers and principal investigators who run a research database 
 - [Start it yourself on SURF Research Cloud](/services/#surf), for Dutch research institutions.
 - [Run it yourself](/services/#run-it-yourself) with Docker Compose, a Linux package or a Helm chart, or [let us help your IT](/services/#own-infrastructure).
 
-When you create a database, you start empty and design your model in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema), or you pick a template:
+## Templates: reusable FAIR data models
+
+Every template is a reusable FAIR data model and metadata schema: a common data model that all databases built from it share. When you create a database, you start empty and design your model in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema), or you pick a template:
 
 - Data catalogue: describe cohorts, data sources and their variables. See [MOLGENIS Catalogue](/catalogue/).
 - Data catalogue aggregates: counts per data collection, for a catalogue.
