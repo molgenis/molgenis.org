@@ -2,7 +2,7 @@
 name: catalogue
 permalink: /catalogue/
 title: "MOLGENIS Catalogue: data catalog for health data"
-excerpt: "Open-source data catalog for health data: make cohorts, biobanks, samples and tools findable, interoperable and requestable, as HealthDCAT-AP for the EHDS."
+excerpt: "Open-source metadata catalogue for health research: make cohorts, biobanks and samples findable and requestable, as HealthDCAT-AP and a FAIR Data Point."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
 icon: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>'
@@ -14,13 +14,13 @@ get_started:
   - {name: Source code, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
-MOLGENIS Catalogue is an open-source data catalog for health data. It makes health data, samples and tools findable, interoperable and requestable. As a health data catalogue, it describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.
+MOLGENIS Catalogue is an open-source data catalog and metadata management tool for health research. It makes health data, samples and tools findable, interoperable and requestable. As a health data catalogue, it describes cohorts, biobanks, registries and other data sources, the variables they collect and how they are harmonised, so researchers can find data for their study. The catalogue holds metadata only, never the data values themselves.
 
 It is for consortia, data stewards and data managers who must make their data findable, and for researchers who search for cohorts, samples and variables. With each partner, we grow and refine the metadata options for the benefit of all. To not be overwhelmed, you can run a personal profile that suits your organisation.
 
 You can run it yourself, join our open access [European catalogue](https://molgeniscatalogue.org), or get a private catalogue as a service.
 
-The catalogue publishes its metadata in standard formats, so that national and European portals can collect it automatically. It uses DCAT-AP, the European standard for describing datasets, HealthDCAT-AP, the health version of DCAT-AP for the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/), a standard web service that makes metadata findable. Health-RI, the Dutch national health data infrastructure, already collects the metadata of MOLGENIS catalogues this way.
+The catalogue publishes its metadata in standard formats, so that national and European portals can collect it automatically. It uses DCAT-AP, the European standard for describing datasets, HealthDCAT-AP, the health version of DCAT-AP for the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/), a standard web service that makes metadata findable. Health-RI, the Dutch national health data infrastructure, already collects the metadata of MOLGENIS catalogues this way. This is also how data holders under the EHDS can publish their dataset descriptions to a health data access body.
 
 To see exactly what we support, read the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) in our code: the machine-readable rules that a metadata export must pass. The [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) explains them.
 
