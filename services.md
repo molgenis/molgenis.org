@@ -20,9 +20,15 @@ offers:
   - id: hpc
     name: HPC and AI clusters
     description: High performance computing clusters with GPUs for large-scale genomic analysis and AI. UMCG users get a free base tier; larger use and use by others is fee for service or included in a project.
+  - id: storage
+    name: Large data storage
+    description: The Genomics Coordination Center, UMCG, stores large data files, such as omics and imaging data, on the platform of its HPC and AI clusters, fee for service.
+  - id: sustainability
+    name: Sustainability after your project
+    description: When your project ends, the Genomics Coordination Center, UMCG, keeps its catalogue or database running for at least 5 years. Included when we are a project partner; otherwise fee for service.
 ---
 
-Our team [hosts it](#hosting), you [run it yourself](#run-it-yourself), you [start it on SURF](#surf), or we [help your IT run it](#own-infrastructure). We also offer [HPC and AI clusters with GPUs](#hpc) and give [training and data-management help](#training).
+Our team [hosts it](#hosting), you [run it yourself](#run-it-yourself), you [start it on SURF](#surf), or we [help your IT run it](#own-infrastructure). We also offer [HPC and AI clusters with GPUs](#hpc), [large data storage](#storage) and [sustainability after your project](#sustainability), and give [training and data-management help](#training).
 
 We built it for that: [MOLGENIS Research: Advanced bioinformatics data software for non-bioinformaticians](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty742/5085379) (Van der Velde et al, Bioinformatics, 2018).
 
@@ -81,3 +87,19 @@ Getting started:
 1. [Request access](https://umcgresearch.org/w/high-performance-computing) with the UMCG request form
 2. [Learn how to use the HPC](https://docs.gcc.rug.nl/)
 3. Generate an SSH key pair and connect via jumphost
+
+<h2 id="storage">{{ page.offers[5].name }}</h2>
+
+Our team, the Genomics Coordination Center (GCC) at UMCG, stores large data files for your project, such as omics and imaging data. The storage is part of the same platform as our [HPC and AI clusters](#hpc), so you can analyse the data where it is stored. The storage runs at UMCG, under UMCG's information security policies.
+
+Large data storage is fee for service. Contact us for a quote.
+
+First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
+
+<h2 id="sustainability">{{ page.offers[6].name }}</h2>
+
+When your project ends, its catalogue or database keeps running for at least 5 years. Our team, the Genomics Coordination Center (GCC) at UMCG, runs it, so its data stays findable and available.
+
+Sustainability is included when we are a partner in your project. Otherwise it is fee for service.
+
+First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
