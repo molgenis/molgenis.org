@@ -1,6 +1,6 @@
 ---
 title: About
-intro: MOLGENIS consists of a team of over 30 developers, researchers and data managers that develop, support and continuously improve the software and 
+intro: MOLGENIS consists of a team of over 40 developers, researchers and data managers that develop, support and continuously improve the software and 
   services. 
   Furthermore we 
   have a large community of international and national partners supporting the infrastructure.
