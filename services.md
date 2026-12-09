@@ -74,13 +74,13 @@ First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 
 <h2 id="hpc">{{ page.offers[4].name }}</h2>
 
-Our team, the Genomics Coordination Center (GCC) at UMCG, runs high performance computing (HPC) clusters for large-scale genomic analysis, data processing and AI. The clusters have GPUs for AI work. The clusters run on OpenStack with Rocky Linux and use Slurm for workload management. Multiple clusters are available for different research groups, including Hyperchicken and Nibbler. The Center for Information Technology (CIT) of the University of Groningen supports us.
+Our team, the Genomics Coordination Center (GCC) at UMCG, runs high performance computing (HPC) clusters for large-scale genomic analysis, data processing and AI. The clusters have GPUs for AI work. The clusters run on OpenStack with Rocky Linux and use Slurm for workload management. Multiple clusters are available for different research groups, including Hyperchicken and Nibbler. The Center for Information Technology (CIT) of the University of Groningen supports us. Together with our large data storage, the clusters form a secure research environment: you analyse sensitive data where it is stored.
 
 The HPC environment supports a wide range of bioinformatics tools via EasyBuild modules, Conda/Bioconda, containers (Apptainer/Singularity), Nextflow pipelines, Jupyter notebooks, and RStudio.
 
 UMCG and project funding pay for the HPC. UMCG users get a free base tier. Larger use, and use by others, is fee for service or included in a project.
 
-Source code: [github.com/rug-cit-hpc/league-of-robots](https://github.com/rug-cit-hpc/league-of-robots). Our EasyBuild recipes for the bioinformatics tools: [github.com/molgenis/take-it-easyconfigs](https://github.com/molgenis/take-it-easyconfigs).
+The Ansible playbooks that deploy and run these clusters are open source: [league-of-robots](https://github.com/rug-cit-hpc/league-of-robots). Our EasyBuild recipes for the bioinformatics tools: [github.com/molgenis/take-it-easyconfigs](https://github.com/molgenis/take-it-easyconfigs).
 
 Getting started:
 1. [Request access](https://umcgresearch.org/w/high-performance-computing) with the UMCG request form
