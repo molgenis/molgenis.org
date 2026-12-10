@@ -26,6 +26,9 @@ collections:
   redirects:
     output: true
     permalink: /:path
+  shortlinks:
+    output: true
+    permalink: /:path/
 
 defaults:
   - scope: { type: tools }
@@ -35,4 +38,6 @@ defaults:
   - scope: { type: partners }
     values: { layout: blue }
   - scope: { type: redirects }
+    values: { layout: redirect, sitemap: false }
+  - scope: { type: shortlinks }
     values: { layout: redirect, sitemap: false }
