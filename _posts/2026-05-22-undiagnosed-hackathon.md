@@ -2,7 +2,7 @@
 title: National Undiagnosed Hackathon at Radboudumc
 category: news
 layout: blue
-tool: vip
+tools: [vip]
 ---
 
 Several of our colleagues recently took part in the first National Undiagnosed Hackathon at Radboudumc, where 140 specialists from all Dutch university medical centers joined forces to help patients with rare, undiagnosed conditions. Over the course of 48 hours, multidisciplinary teams of clinicians, researchers, bioinformaticians and data analysts worked intensively on 33 complex patient cases in the hope of finding long-awaited diagnoses.

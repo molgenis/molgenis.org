@@ -4,7 +4,7 @@ title: Our researchers, developers and data managers are constantly improving MO
 citation: 'Van der Velde et al (2018) MOLGENIS research: advanced bioinformatics data software for non-bioinformaticians. Bioinformatics.'
 layout: blue
 category: publication
-tool: platform
+tools: [platform]
 doi: https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty742/5085379
 ---
 

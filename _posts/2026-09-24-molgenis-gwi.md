@@ -2,7 +2,7 @@
 title: MOLGENIS listed as NWO Large Scale Research Infrastructure
 category: news
 layout: blue
-tool: platform
+tools: [platform]
 ---
 
 MOLGENIS has been listed as NWO Large-Scale Research Infrastructure by the NWO. 

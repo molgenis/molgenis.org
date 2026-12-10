@@ -2,7 +2,7 @@
 title: Accelerating rare disease diagnostics by linking DNA and RNA through an explainable and interactive RNA-guided workflow
 category: publication
 layout: blue
-tool: vip
+tools: [vip]
 citation: Willem T.K. Maassen et al (2025) Accelerating rare disease diagnostics by linking DNA and RNA through an explainable and interactive RNA-guided workflow
 doi: https://academic.oup.com/nargab/article/8/1/lqag016/8472097?login=false
 ---
