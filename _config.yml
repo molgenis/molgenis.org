@@ -1,7 +1,6 @@
 title: MOLGENIS
 email: support@molgenis.org
-description: "MOLGENIS is an open-source platform for FAIR scientific data management in genomics, biobanking, and rare disease research."
-layout: blue #default layout
+description: "Open-source data infrastructure for health research: tools, hosting and communities for medical centres, biobanks, cohorts and rare disease networks."
 url: https://www.molgenis.org
 
 # Build settings
@@ -13,6 +12,9 @@ plugins:
 exclude:
   - Gemfile
   - Gemfile.lock
+  - CONTEXT.md
+  - .claude
+  - .plan
 
 collections:
   partners:
@@ -21,3 +23,11 @@ collections:
     output: true
   communities:
     output: true
+
+defaults:
+  - scope: { type: tools }
+    values: { layout: blue }
+  - scope: { type: communities }
+    values: { layout: blue }
+  - scope: { type: partners }
+    values: { layout: blue }

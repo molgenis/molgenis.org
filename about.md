@@ -1,6 +1,6 @@
 ---
 title: About
-intro: MOLGENIS consists of a team of over 30 developers, researchers and data managers that develop, support and continuously improve the software and 
+intro: MOLGENIS consists of a team of over 40 developers, researchers and data managers that develop, support and continuously improve the software and 
   services. 
   Furthermore we 
   have a large community of international and national partners supporting the infrastructure.
@@ -23,7 +23,7 @@ MOLGENIS is currently coordinated by [Prof.Dr. Morris Swertz](http://www.rug.nl/
 Center ([GCC](https://umcgresearch.org/w/gcc)), 
 kindly hosted by the Department of 
 Genetics of the University Medical Center Groningen. Please contact at: <a href="mailto:support@molgenis.org">support@molgenis.org</a>. MOLGENIS is funded 
-by a large range of public projects from various academic sponsors (see [Partners](/partners.html)).
+by a large range of public projects from various academic sponsors (see [Partners](/communities.html#partners)).
 
 ### Governance
 MOLGENIS development is strategically guided by a large list of academic partner projects, the PIs of which provide solicited and unsolicited scientific and strategic advice. Also, they highlight critical issues and emerging global trends in academia where MOLGENIS could fill a gap or meet a need and help the MOLGENIS team to push forward FAIR data and FAIR data stewardship in a national and international context, in particular in human data research, biobanking and rare disease. 
@@ -38,7 +38,7 @@ MOLGENIS is co-developed, used and funded by UMCG and the following partnerships
 {% assign sorted_partners_by_start = site.partners | sort: "start" | reverse %}
 <ul>
 {% for item in sorted_partners_by_start %}
-<li><a href="/partners.html#{{ item.name | strip | slugify }}">{{item.start}} - {{item.end}}: {{item.name}} {% if item.funding %} ({{item.funding}}) {% endif %}
+<li><a href="/communities.html#{{ item.name | strip | slugify }}">{{item.start}} - {{item.end}}: {{item.name}} {% if item.funding %} ({{item.funding}}) {% endif %}
 </a></li>
 {% endfor %}
 </ul>

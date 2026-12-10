@@ -12,10 +12,15 @@
 
             <div class="content">
                 {% include nav.html %}
+                {% if page.collection == "tools" %}
+                {% assign parts = page.title | split: ": " %}
+                <h1>{{ parts[0] }}</h1>
+                {% else %}
                 <h1>{{ page.title | markdownify | remove: '<p>' | remove: '</p>' }}</h1>
+                {% endif %}
                 <p>
-                    {{ page.intro }}
-                    {% if page.date %}
+                    {% if page.collection == "tools" %}{{ parts[1] | slice: 0 | upcase }}{{ parts[1] | slice: 1, 200 }}{% else %}{{ page.intro }}{% endif %}
+                    {% if page.collection == "posts" %}
                     <br/><i>(Posted {{ page.date | date: '%A, %B %d, %Y'}})</i>
                     {% endif %}
                 </p>
@@ -23,6 +28,11 @@
         </div>
     </header>
   <main id="main-content">
+    {% if page.collection == "tools" %}
+    <div class="page-nav narrow"><p>
+    {% for tool in site.tools %}{% assign label = tool.title | split: ": " | first | remove: "MOLGENIS " %}<a href="{{ tool.url }}"{% if tool.url == page.url %} aria-current="page"><strong>{{ label }}</strong>{% else %}>{{ label }}{% endif %}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+    </p></div>
+    {% endif %}
     {{ content }}
   </main>
 </article>
