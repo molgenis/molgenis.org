@@ -3,7 +3,7 @@ title: How does the disclosure protection system of DataSHIELD work?
 citation: 'Avraam et al (2025) DataSHIELD: mitigating disclosure risk in a multi-site federated analysis platform. Bioinformatics Advances'
 doi: https://doi.org/10.1093/bioadv/vbaf046
 layout: blue
-tool: armadillo
+tools: [armadillo]
 category: publication
 ---
 

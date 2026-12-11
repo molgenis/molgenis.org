@@ -2,7 +2,7 @@
 title: Finally, the MOLGENIS Armadillo publication - a lightweight server for federated analysis solutions such as DataSHIELD.
 layout: blue
 category: publication
-tool: armadillo
+tools: [armadillo]
 citation: 'Cadman et al (2024) MOLGENIS Armadillo: a lightweight server for federated analysis using DataSHIELD. Bioinformatics.'
 doi: https://doi.org/10.1093/bioinformatics/btae726
 ---

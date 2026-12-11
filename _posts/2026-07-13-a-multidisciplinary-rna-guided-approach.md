@@ -2,7 +2,7 @@
 title: A multidisciplinary RNA-guided approach to complement genomic analysis of unsolved patients with an inborn error of immunity
 category: publication
 layout: blue
-tool: vip
+tools: [vip]
 citation: Willem T.K. Maassen et al (2025) A multidisciplinary RNA-guided approach to complement genomic analysis of unsolved patients with an inborn error of immunity
 doi: https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1829883/full
 ---

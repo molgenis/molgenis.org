@@ -2,7 +2,7 @@
 title: Variant Interpretation Pipeline (VIP) highlighted by Oxford Nanopore Technologies
 category: publication
 layout: blue
-tool: vip
+tools: [vip]
 citation: De Boer et al (2025) Nanopore Long-Read Sequencing as a First-Tier Diagnostic Test to Detect Repeat Expansions in Neurological Disorders
 doi: https://www.mdpi.com/1422-0067/26/7/2850
 ---
