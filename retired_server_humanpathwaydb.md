@@ -2,6 +2,7 @@
 title: HumanPathwayDB
 intro: HumanPathwayDB was taken off-line on the 9th of February 2021.
 layout: blue
+sitemap: false
 ---
 
  

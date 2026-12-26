@@ -37,6 +37,8 @@ defaults:
     values: { layout: blue }
   - scope: { type: partners }
     values: { layout: blue }
+  - scope: { path: test }
+    values: { sitemap: false }
   - scope: { type: redirects }
     values: { layout: redirect, sitemap: false }
   - scope: { type: shortlinks }
