@@ -1,8 +1,8 @@
 ---
 name: catalogue
 permalink: /catalogue/
-title: "MOLGENIS Catalogue: data catalog for health data"
-excerpt: "Open-source metadata catalogue for health research: make cohorts, biobanks and samples findable and requestable, as HealthDCAT-AP and a FAIR Data Point."
+title: "MOLGENIS Catalogue: open-source health data catalogue software"
+excerpt: "Open-source research data catalogue software for health: make cohorts, biobanks and samples findable and requestable, with HealthDCAT-AP terms."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_Share_2020990_blue.svg
 icon: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>'

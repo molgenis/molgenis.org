@@ -1,7 +1,7 @@
 ---
 name: armadillo
 permalink: /armadillo/
-title: "MOLGENIS Armadillo: federated analysis with DataSHIELD"
+title: "MOLGENIS Armadillo: open-source federated analysis with DataSHIELD"
 excerpt: "Open-source federated analysis with DataSHIELD: privacy-preserving analysis of cohort and hospital data that stays on each site's own Armadillo server."
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
