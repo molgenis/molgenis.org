@@ -1,7 +1,7 @@
 ---
 name: platform
 permalink: /platform/
-title: "MOLGENIS Research Data Platform: open source for health research"
+title: "MOLGENIS Research Data Platform: open-source research database for health"
 excerpt: "Open-source research data management software for health: a database, forms and an API from your data model, linking patients, samples and omics data."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
