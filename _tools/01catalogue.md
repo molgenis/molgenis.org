@@ -59,12 +59,11 @@ Get your own catalogue instead if you want it private or on your own web address
 
 <figure><a href="/images/tools/catalogue-network.jpg"><img class="screenshot" src="/images/tools/catalogue-network.jpg" width="1600" height="835" alt="The catalogue of the EU Child Cohort Network on molgeniscatalogue.org: 49 data and sample collections, 3 networks and 2405 harmonised variables, each with a button to browse them."></a><figcaption>The catalogue of the EU Child Cohort Network on molgeniscatalogue.org.</figcaption></figure>
 
-## How it compares with CKAN and Dataverse
+## How it compares to other solutions
 
-All three are open source and make data findable. They differ in how much they tell you about the data.
-
-- **CKAN** describes each dataset with general fields, such as title, organisation and licence, and you can add your own. It holds the files or links to them.
-- **Dataverse** keeps the data files and gives each dataset a citation with a DOI.
+- **Data portals**, such as CKAN, describe each dataset with general fields that you can extend, and hold the files or links to them.
+- **Data repositories**, such as Dataverse, Figshare and Zenodo, keep datasets as files that others can find and cite.
+- **Company data catalogues**, such as DataHub and OpenMetadata, describe the tables, dashboards and pipelines in the IT systems of an organisation.
 - **MOLGENIS Catalogue** describes the study behind the data: who took part, which variables and samples were collected, and how the variables compare with other studies. You can add your own fields and tables in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema). It runs on the [MOLGENIS Research Data Platform](/platform/), so one server can hold your catalogue and also the data of your registry or study.
 
 ## How to get it

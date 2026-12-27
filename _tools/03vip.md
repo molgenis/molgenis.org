@@ -30,13 +30,11 @@ It is for clinical geneticists, laboratory specialists and bioinformaticians in 
 
 <figure><a href="/images/tools/vip-report.png"><img class="screenshot" src="/images/tools/vip-report.png" width="1600" height="547" alt="VIP report for sample HG002: the reported variants with their position, genotypes of the trio, effect, gene, inheritance pattern and HPO phenotype, sorted by CAPICE score, with filters for variant type, locus, gene and phenotype."></a><figcaption>A VIP report for sample HG002, with the variants ranked by CAPICE score.</figcaption></figure>
 
-## How it compares with Exomiser and nf-core/raredisease
+## How it compares to other solutions
 
-All three are open source and look for the variants that cause a rare disease.
-
-- **Exomiser** starts from a VCF file and the patient's phenotypes in HPO terms. It annotates, filters and prioritises the variants.
-- **nf-core/raredisease** starts from fastq, bam, cram or VCF files of whole genome or exome sequencing. It calls the variants, annotates them and ranks them.
-- **MOLGENIS VIP** starts from the same kinds of files, with short-read or long-read data. It classifies each variant with a decision tree that you can change, and gives you an interactive report with a genome browser that shows how each variant got its class.
+- **Variant prioritisation tools**, such as Exomiser, start from a VCF file and the patient's phenotypes in HPO terms, and rank the variants.
+- **Variant calling pipelines**, such as nf-core/raredisease, start from sequencing data, call the variants, annotate them and rank them.
+- **MOLGENIS VIP** starts from sequencing data or from a VCF file, with short-read or long-read data. It classifies each variant with a decision tree that you can change, and gives you an interactive report with a genome browser that shows how each variant got its class.
 
 ## How to get it
 

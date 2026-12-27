@@ -36,6 +36,12 @@ Federated analysis is a way to analyse the data of several sites without bringin
 
 <figure><a href="/images/tools/armadillo-setup.png"><img class="screenshot" src="/images/tools/armadillo-setup.png" width="778" height="694" alt="Federated analysis with DataSHIELD: a researcher sends DataSHIELD analysis commands from R to three biobanks, two running Armadillo and one running Opal, and gets back only non-disclosive statistics. The data stays at each biobank."></a><figcaption>A researcher sends DataSHIELD commands to Armadillo and Opal servers, and gets back only non-disclosive statistics.</figcaption></figure>
 
+## How it compares to other solutions
+
+- **Federated learning platforms**, such as Flower and vantage6, send algorithms to each site, for example to train a model.
+- **Data management software with DataSHIELD**, such as Opal, imports, transforms and describes the data, and also lets researchers analyse it with DataSHIELD.
+- **MOLGENIS Armadillo** is a compact server made for DataSHIELD. Researchers use ready-made analysis functions in R, and each function checks its result before it leaves the site.
+
 ## How to get it
 
 - [Hosting by our team](/services/#hosting): we run an Armadillo server for you.

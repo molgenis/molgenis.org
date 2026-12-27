@@ -44,12 +44,12 @@ Link each patient to their samples, each sample to the experiments done on it, a
 
 The 'Patient registry' template has these tables ready, for short- and long-read genome sequencing, RNA sequencing and optical genome mapping. For other data, such as proteomics or imaging, you add your own tables. The files can stay on your own storage, and the database records where each one is.
 
-## How it compares with Dataverse
+## How it compares to other solutions
 
-Both are open source and keep research data.
-
-- **Dataverse** keeps a dataset as files, with a description and a citation with a DOI, so that others can find and cite it.
-- **MOLGENIS** keeps the data as records in a database. You enter, correct, link and query each patient, sample and experiment while the study runs.
+- **Data repositories**, such as Dataverse, Figshare and Zenodo, keep datasets as files that others can find and cite.
+- **Data capture systems**, such as Castor, OpenClinica and REDCap, collect the data of a study with forms.
+- **Lab data systems**, such as LabKey, keep track of samples, workflows and results in the lab.
+- **MOLGENIS** is a research database that links all of these data: patients, samples, experiments and files. You choose the data model, enter data in forms, or load it from other systems with files, scripts or the API.
 
 ## How to get it
 

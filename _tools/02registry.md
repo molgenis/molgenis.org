@@ -32,6 +32,12 @@ Our team can host it for you, with daily backups and support during office hours
 
 <figure><a href="/images/tools/registry-rd3.jpg"><img class="screenshot" src="/images/tools/registry-rd3.jpg" width="1600" height="1155" alt="MOLGENIS-RD3, the rare disease database: an overview that counts the individuals, samples, experiments and files it holds."></a><figcaption>RD3, the rare disease database.</figcaption></figure>
 
+## How it compares to other solutions
+
+- **Data capture systems**, such as Castor, OpenClinica and REDCap, collect the data of a study with forms.
+- **Rare disease registry software**, such as OSSE, builds a registry for one disease, with web forms.
+- **MOLGENIS Registry** also has forms, and links each patient to their samples, experiments, files and gene variants. You can change the data model yourself, and the registry comes with a catalogue so that researchers can find it.
+
 ## How to get it
 
 - [Hosting by our team](/services/#hosting): we run a private server for you.
