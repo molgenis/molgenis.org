@@ -38,6 +38,25 @@ Our team can host it for you, with daily backups and support during office hours
 - [Start it yourself on SURF Research Cloud](/services/#surf), for Dutch research institutions.
 - [Run the MOLGENIS Research Data Platform](/platform/) yourself, create a database from the 'Patient registry' template, and adapt the disease details.
 
+## A registry for a university hospital
+
+A university hospital can run all its research registries on one MOLGENIS server.
+
+- **On your own servers, or hosted by us.** Your IT installs it on Linux or Kubernetes, and [we can help](/services/#own-infrastructure). Or [our team hosts it](/services/#hosting) at UMCG, under UMCG's information security policies, which include ISO 27001 certification.
+- **Access rights per registry.** Each registry is its own database, with its own managers, editors and viewers. Some users can see only counts, not patients. Staff sign in with their hospital account through OpenID Connect.
+- **Several hospitals in one registry.** Give each hospital a role that sees and edits only its own patients, while the coordinating centre sees all of them. Or give each hospital its own registry, as NESTOR does for hereditary cancer risk.
+
+## Gene variant databases
+
+A gene variant database, also called a mutation database, collects the variants found in one or more genes and what they mean for patients. The 'Patient registry' template has tables for variants and for their interpretation. They record the gene, the HGVS notation, the classification, the disease and the patient.
+
+Example gene variant databases that run on MOLGENIS:
+
+- [DEB registry (deb-central)](https://deb-central.org/): patients with dystrophic epidermolysis bullosa and their variants in COL7A1
+- [ARVD/C Genetic Variants Database](https://arvc.molgeniscloud.org): variants in the genes that cause arrhythmogenic right ventricular cardiomyopathy
+- [CHD7 database](https://www.chd7.org): variants in the CHD7 gene, which causes CHARGE syndrome, with the phenotype of the patients
+- [MVID registry](http://www.mvid-central.org): patients with microvillus inclusion disease and their variants in MYO5B, STX3 and STXBP2
+
 ## Used by
 
 - [ERDERA](https://erdera.org/), the European Rare Diseases Research Alliance
@@ -48,9 +67,6 @@ Our team can host it for you, with daily backups and support during office hours
 - [ERN ReCONNET](https://ern-reconnet.eu/), for rare connective tissue and musculoskeletal diseases (registry planned)
 - [ERN-Skin ERRAS registry](https://ern-skin.eu/erras-registry/), for rare and undiagnosed skin diseases
 - NESTOR, the Dutch registry of hereditary cancer risk, with a registry in each university medical centre
-- [International registry of Microvillus Inclusion Disease (MVID) patients and associated MYO5B, STX3 and STXBP2 mutations](http://www.mvid-central.org)
-- [Arrhythmogenic Right Ventricular Dysplasia/Cardiomyopathy (ARVD/C) Genetic Variants Database](https://arvc.molgeniscloud.org)
-- [Open-access database on CHD7 mutations](http://www.CHD7.org)
 
 ## Docs
 
