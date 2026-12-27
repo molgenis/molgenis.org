@@ -11,7 +11,7 @@ excerpt: "Open-source data infrastructure for health research: tools, hosting an
 <h2 id="start">What do you need?</h2>
 <div class="doors">
 <div class="door"><h3>The 'data work package' for your project</h3><ul><li><a href="#services">Data modeling, management, hosting, storage, HPC and AI</a></li><li><a href="/services/#hpc">Secure research environments</a> or <a href="/armadillo/">federated analysis</a> for sensitive data</li><li>Sustainability after your project ends</li></ul></div>
-<div class="door"><h3>Research data management platform</h3><ul><li>A <a href="/registry/">FAIR patient registry or research database</a> for your clinical, sample and experiment data, and their large omics and imaging files</li><li>A <a href="/catalogue/">FAIR catalogue</a> to publish your metadata as HealthDCAT-AP and a FAIR Data Point, ready for the EHDS</li></ul></div>
+<div class="door"><h3>Research data management platform</h3><ul><li>A <a href="/registry/">FAIR patient registry or research database</a> for your clinical, sample and experiment data, and their large omics and imaging files</li><li>A <a href="/catalogue/">FAIR catalogue</a> to publish your metadata with HealthDCAT-AP terms and as a FAIR Data Point, ready for the EHDS</li></ul></div>
 <div class="door"><h3>Run or build your own application</h3><ul><li><a href="/docs.html">Docs</a> and <a href="https://github.com/molgenis">source code</a></li><li><a href="/services/#surf">Our template on SURF Research Cloud</a></li><li>Build your own application from your own data model, and plug in your own apps</li></ul></div>
 </div>
 
