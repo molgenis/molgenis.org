@@ -64,12 +64,12 @@ Get your own catalogue instead if you want it private or on your own web address
 - **Data portals**, such as CKAN, describe each dataset with general fields that you can extend, and hold the files or links to them.
 - **Data repositories**, such as Dataverse, Figshare and Zenodo, keep datasets as files that others can find and cite.
 - **Company data catalogues**, such as DataHub and OpenMetadata, describe the tables, dashboards and pipelines in the IT systems of an organisation.
-- **MOLGENIS Catalogue** describes the study behind the data: who took part, which variables and samples were collected, and how the variables compare with other studies. You can add your own fields and tables in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema). It runs on the [MOLGENIS Research Data Platform](/platform/), so one server can hold your catalogue and also the data of your registry or study.
+- **MOLGENIS Catalogue** describes the study behind the data: who took part, which variables and samples were collected, and how the variables compare with other studies. You can add your own fields and tables in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema). It runs on the [MOLGENIS Platform](/platform/), so one server can hold your catalogue and also the data of your registry or study.
 
 ## How to get it
 
 - [Join the shared European catalogue](#join-the-shared-european-catalogue): any consortium can.
-- Get your own catalogue: [hosting by our team](/services/#hosting), [start it on SURF Research Cloud](/services/#surf), or [run the MOLGENIS Research Data Platform](/platform/) yourself and create a database from the 'Data catalogue' template.
+- Get your own catalogue: [hosting by our team](/services/#hosting), [start it on SURF Research Cloud](/services/#surf), or [run the MOLGENIS Platform](/platform/) yourself and create a database from the 'Data catalogue' template.
 
 ## More public catalogues
 

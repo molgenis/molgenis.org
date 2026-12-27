@@ -43,7 +43,7 @@ Our team can host it for you, with daily backups and support during office hours
 
 - [Hosting by our team](/services/#hosting): we run a private server for you.
 - [Start it yourself on SURF Research Cloud](/services/#surf), for Dutch research institutions.
-- [Run the MOLGENIS Research Data Platform](/platform/) yourself, create a database from the 'Patient registry' template, and adapt the disease details.
+- [Run the MOLGENIS Platform](/platform/) yourself, create a database from the 'Patient registry' template, and adapt the disease details.
 
 ## A registry for a university hospital
 

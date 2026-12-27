@@ -4,8 +4,8 @@ The words this site uses, and what each means here.
 
 ## Tool
 
-Something a user runs for one purpose, under its own name, with its own docs. MOLGENIS Research
-Data Platform, Catalogue, Registry, Armadillo and VIP are tools. Catalogue and Registry are each the
+Something a user runs for one purpose, under its own name, with its own docs. MOLGENIS
+Platform, Catalogue, Registry, Armadillo and VIP are tools. Catalogue and Registry are each the
 platform plus a template plus apps. We do not say "product": MOLGENIS is not a company.
 
 ## Template
