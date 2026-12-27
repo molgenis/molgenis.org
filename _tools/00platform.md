@@ -17,6 +17,12 @@ MOLGENIS Research Data Platform is open-source research data management software
 
 It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it. It is also an open-source REDCap alternative for data capture in observational studies and registries.
 
+## What is a research data platform?
+
+A research data platform is the place where a research team collects, links and shares its data while the study runs. It replaces separate spreadsheets and files with one research database that the whole team can search, each person with their own access rights.
+
+In MOLGENIS everything follows from your data model. When your study changes, you change the model, and the database, the forms and the API change with it.
+
 ## Features
 
 - Model your data in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema) or as a spreadsheet, with ontology terms.
@@ -31,6 +37,19 @@ It is for data managers and principal investigators who run a research database 
 - [Scripts and jobs](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_scripts_jobs) on the server, and [reports](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_reports) in SQL.
 
 <figure><a href="/images/tools/platform-features.png"><img class="screenshot" src="/images/tools/platform-features.jpg" width="1100" height="1098" alt="How the MOLGENIS Research Data Platform works. You describe your data model in the schema designer; the platform builds the database, the screens and the APIs, and stores your data in PostgreSQL. For data managers and researchers you get a table navigator, queries and filters, data entry forms, batch upload from CSV and Excel, dashboards and maps, custom home pages, login with OpenID, SURFconext or LS Login, and templates. For developers you get jobs and scripts in Python and bash, a Python client, a GraphQL and JSON API, and a semantic API with RDF and SHACL."></a><figcaption>How the platform turns your data model into a database, and what you get as a data manager or a developer.</figcaption></figure>
+
+## Link genomics and other omics data to patients and samples
+
+Link each patient to their samples, each sample to the experiments done on it, and each experiment to the files it produced, as RD3, the rare disease database on the [Registry page](/registry/), does. You can then ask one question across all of them, such as which RNA files you have from patients with a certain diagnosis.
+
+The 'Patient registry' template has these tables ready, for short- and long-read genome sequencing, RNA sequencing and optical genome mapping. For other data, such as proteomics or imaging, you add your own tables. The files can stay on your own storage, and the database records where each one is.
+
+## How it compares with Dataverse
+
+Both are open source and keep research data.
+
+- **Dataverse** keeps a dataset as files, with a description and a citation with a DOI, so that others can find and cite it.
+- **MOLGENIS** keeps the data as records in a database. You enter, correct, link and query each patient, sample and experiment while the study runs.
 
 ## How to get it
 
