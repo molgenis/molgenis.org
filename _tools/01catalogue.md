@@ -55,7 +55,7 @@ All three are open source and make data findable. They differ in how much they t
 
 - **CKAN** describes each dataset with general fields, such as title, organisation and licence, and you can add your own. It holds the files or links to them.
 - **Dataverse** keeps the data files and gives each dataset a citation with a DOI.
-- **MOLGENIS Catalogue** describes the study behind the data: who took part, which variables and samples were collected, and how the variables compare with other studies. It runs on the [MOLGENIS Research Data Platform](/platform/), so one server can hold your catalogue and also the data of your registry or study.
+- **MOLGENIS Catalogue** describes the study behind the data: who took part, which variables and samples were collected, and how the variables compare with other studies. You can add your own fields and tables in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema). It runs on the [MOLGENIS Research Data Platform](/platform/), so one server can hold your catalogue and also the data of your registry or study.
 
 ## How to get it
 
