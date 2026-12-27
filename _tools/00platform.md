@@ -21,8 +21,6 @@ It is for data managers and principal investigators who run a research database 
 
 A research data platform is the place where a research team collects, links and shares its data while the study runs. It replaces separate spreadsheets and files with one research database that the whole team can search, each person with their own access rights.
 
-In MOLGENIS everything follows from your data model. When your study changes, you change the model, and the database, the forms and the API change with it.
-
 ## Features
 
 - Model your data in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema) or as a spreadsheet, with ontology terms.
@@ -38,7 +36,13 @@ In MOLGENIS everything follows from your data model. When your study changes, yo
 
 <figure><a href="/images/tools/platform-features.png"><img class="screenshot" src="/images/tools/platform-features.jpg" width="1100" height="1098" alt="How the MOLGENIS Research Data Platform works. You describe your data model in the schema designer; the platform builds the database, the screens and the APIs, and stores your data in PostgreSQL. For data managers and researchers you get a table navigator, queries and filters, data entry forms, batch upload from CSV and Excel, dashboards and maps, custom home pages, login with OpenID, SURFconext or LS Login, and templates. For developers you get jobs and scripts in Python and bash, a Python client, a GraphQL and JSON API, and a semantic API with RDF and SHACL."></a><figcaption>How the platform turns your data model into a database, and what you get as a data manager or a developer.</figcaption></figure>
 
-## Link genomics and other omics data to patients and samples
+## Link your data with any data model
+
+You decide which tables and fields you need, and how they link to each other. That can be patients and their visits, the collections of a biobank, or experiments on model organisms. Start with an empty database, or with one of our [templates](#templates-reusable-fair-data-models).
+
+When your study changes, you change the model, and the database, the forms and the API change with it.
+
+### Example: link genomics and other omics data to patients and samples
 
 Link each patient to their samples, each sample to the experiments done on it, and each experiment to the files it produced, as RD3, the rare disease database on the [Registry page](/registry/), does. You can then ask one question across all of them, such as which RNA files you have from patients with a certain diagnosis.
 
@@ -49,7 +53,8 @@ The 'Patient registry' template has these tables ready, for short- and long-read
 - **Data repositories**, such as Dataverse, Figshare and Zenodo, keep datasets as files that others can find and cite.
 - **Data capture systems**, such as Castor, OpenClinica and REDCap, collect the data of a study with forms.
 - **Lab data systems**, such as LabKey, keep track of samples, workflows and results in the lab.
-- **MOLGENIS** is a research database that links all of these data: patients, samples, experiments and files. You choose the data model, enter data in forms, or load it from other systems with files, scripts or the API.
+- **Data modelling standards**, such as ISA-Tab and LinkML, describe how data is structured, in files that other tools can read.
+- **MOLGENIS** turns your data model into a working research database. It links patients, samples, experiments, files and whatever else you model. You enter data in forms, or load it from other systems with files, scripts or the API.
 
 ## How to get it
 
