@@ -53,6 +53,7 @@ The 'Patient registry' template has these tables ready, for short- and long-read
 - **Data repositories**, such as Dataverse, Figshare and Zenodo, keep datasets as files that others can find and cite.
 - **Data capture systems**, such as Castor, OpenClinica and REDCap, collect the data of a study with forms.
 - **Lab data systems**, such as LabKey, keep track of samples, workflows and results in the lab.
+- **Project data platforms**, such as FAIRDOM-SEEK, share the datasets, models and procedures of a research project.
 - **Data modelling standards**, such as ISA-Tab and LinkML, describe how data is structured, in files that other tools can read.
 - **MOLGENIS** turns your data model into a working research database. It links patients, samples, experiments, files and whatever else you model. You enter data in forms, or load it from other systems with files, scripts or the API.
 
