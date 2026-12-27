@@ -18,7 +18,7 @@ MOLGENIS Catalogue is open-source research data catalogue software for health. I
 
 It is for consortia, data stewards and data managers who must make their data findable, and for researchers who search for cohorts, samples and variables. With each partner, we grow and refine the metadata options for the benefit of all. To not be overwhelmed, you can run a personal profile that suits your organisation.
 
-You can run it yourself, join our open access [European catalogue](https://molgeniscatalogue.org), or get a private catalogue as a service.
+There are two ways to use it. [Join the shared European catalogue](#join-the-shared-european-catalogue) and build it together with other organisations, or [get your own catalogue](#how-to-get-it).
 
 The catalogue publishes its metadata in standard formats, so that national and European portals can collect it automatically. It uses DCAT-AP, the European standard for describing datasets, HealthDCAT-AP, the health version of DCAT-AP for the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/), a standard web service that makes metadata findable. Health-RI, the Dutch national health data infrastructure, already collects the metadata of MOLGENIS catalogues this way. This is also how data holders under the EHDS can publish their dataset descriptions to a health data access body.
 
@@ -30,11 +30,21 @@ A research data catalogue describes the data that an organisation or a network h
 
 MOLGENIS Catalogue goes down to the variables that each study collects, and shows how they map to the common data model of a network. You can compare studies before you ask for access.
 
-Three research data catalogues that run on MOLGENIS:
+Example research data catalogues that run on MOLGENIS:
 
 - [UMCG Research Data Catalogue](https://umcgresearchdatacatalogue.nl/): clinical studies, cohorts, databanks and biobanks
 - [Health Data Space Utrecht](https://catalogue.hdsu.nl/): research projects with health data from the Utrecht region
 - [Datapoort Noord](https://catalogue.datapoortnoord.nl/): data sources in the north of the Netherlands
+
+## Join the shared European catalogue
+
+Research networks, projects and institutions build one public catalogue together: the [European Health Research Data and Samples Catalogue](https://molgeniscatalogue.org/). It describes more than 1,100 collections and 3,500 harmonised variables.
+
+Each network or project has its own catalogue in it, such as the [EU Child Cohort Network](https://molgeniscatalogue.org/EUChildNetwork) and the [Netherlands Cohorts Consortium](https://molgeniscatalogue.org/NCC). Researchers search one of these catalogues, or all of them at once.
+
+Any consortium can join, and so can an institution that is not part of one. A group of active consortia pays for the catalogue. To join, email [support@molgenis.org](mailto:support@molgenis.org).
+
+Get your own catalogue instead if you want it private or on your own web address.
 
 ## Features
 
@@ -59,12 +69,11 @@ All three are open source and make data findable. They differ in how much they t
 
 ## How to get it
 
-- Join the [shared MOLGENIS data catalogue](/communities.html#multi-center-cohort-studies): any consortium can.
+- [Join the shared European catalogue](#join-the-shared-european-catalogue): any consortium can.
 - Get your own catalogue: [hosting by our team](/services/#hosting), [start it on SURF Research Cloud](/services/#surf), or [run the MOLGENIS Research Data Platform](/platform/) yourself and create a database from the 'Data catalogue' template.
 
 ## More public catalogues
 
-- [European health data and sample network catalogue](https://molgeniscatalogue.org/)
 - [European directory of biobank collections (BBMRI-ERIC)](http://directory.bbmri-eric.eu)
 - [Dutch catalogue of human data and sample collections (BBMRI-NL)](http://catalogue.bbmri.nl)
 - [Catalogue of rare disease samples (RD-Connect)](http://samples.rd-connect.eu)
