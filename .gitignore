@@ -5,6 +5,7 @@
 # *.[oa]
 # *~
 .idea
+.vscode
 *.iml
 .DS_Store
 _site
