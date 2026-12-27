@@ -36,6 +36,7 @@ Our team can host it for you, with daily backups and support during office hours
 
 - **Data capture systems**, such as Castor, OpenClinica and REDCap, collect the data of a study with forms.
 - **Rare disease registry software**, such as OSSE, builds a registry for one disease, with web forms.
+- **Mutation database software**, such as LOVD, collects and shows the variants found in each gene, with their phenotypes.
 - **MOLGENIS Registry** also has forms, and links each patient to their samples, experiments, files and gene variants. You can change the data model yourself, and the registry comes with a catalogue so that researchers can find it.
 
 ## How to get it
@@ -52,7 +53,7 @@ A university hospital can run all its research registries on one MOLGENIS server
 - **Access rights per registry.** Each registry is its own database, with its own managers, editors and viewers. Some users can see only counts, not patients. Staff sign in with their hospital account through OpenID Connect.
 - **Several hospitals in one registry.** Give each hospital a role that sees and edits only its own patients, while the coordinating centre sees all of them. Or give each hospital its own registry, as NESTOR does for hereditary cancer risk.
 
-## Gene variant databases
+## Gene variant and mutation databases
 
 A gene variant database, also called a mutation database, collects the variants found in one or more genes and what they mean for patients. The 'Patient registry' template has tables for variants and for their interpretation. They record the gene, the HGVS notation, the classification, the disease and the patient.
 
