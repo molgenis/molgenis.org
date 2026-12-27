@@ -12,14 +12,14 @@ get_started:
   - {name: Source code, url: "https://github.com/molgenis/vip"}
 ---
 
-MOLGENIS VIP does variant interpretation for rare disease. It is open-source variant interpretation software that takes your sequencing data and returns the annotated, classified and filtered variants, with an interactive report that ranks them by CAPICE score: a machine-learning prediction of how likely a variant causes disease. It works for single patients, families and cohorts.
+MOLGENIS VIP is an open-source genome diagnostics bioinformatics pipeline for variant interpretation in rare disease. It takes your sequencing data, such as short-read or long-read whole genome sequencing, and returns the annotated, classified and filtered variants, with an interactive report that ranks them by CAPICE score: a machine-learning prediction of how likely a variant causes disease. It works for single patients, families and cohorts.
 
 It is for clinical geneticists, laboratory specialists and bioinformaticians in genome diagnostics, and for researchers who look for the cause of a rare disease.
 
 ## Features
 
 - Input as fastq, bam, cram, g.vcf or vcf.
-- Short reads (Illumina) and long reads (Oxford Nanopore, PacBio HiFi).
+- Short-read data (Illumina) and long-read data (Oxford Nanopore, PacBio HiFi).
 - Detects short variants, structural variants and short tandem repeats, and copy number variants in long-read data.
 - Variant prioritization with CAPICE pathogenicity prediction.
 - Phenotype matching with HPO terms, and inheritance matching.
@@ -29,6 +29,14 @@ It is for clinical geneticists, laboratory specialists and bioinformaticians in 
 - Built with Nextflow. It runs its tools in Apptainer containers on Linux, and uses Slurm when the system has it.
 
 <figure><a href="/images/tools/vip-report.png"><img class="screenshot" src="/images/tools/vip-report.png" width="1600" height="547" alt="VIP report for sample HG002: the reported variants with their position, genotypes of the trio, effect, gene, inheritance pattern and HPO phenotype, sorted by CAPICE score, with filters for variant type, locus, gene and phenotype."></a><figcaption>A VIP report for sample HG002, with the variants ranked by CAPICE score.</figcaption></figure>
+
+## How it compares with Exomiser and nf-core/raredisease
+
+All three are open source and look for the variants that cause a rare disease.
+
+- **Exomiser** starts from a VCF file and the patient's phenotypes in HPO terms. It annotates, filters and prioritises the variants.
+- **nf-core/raredisease** starts from fastq, bam, cram or VCF files of whole genome or exome sequencing. It calls the variants, annotates them and ranks them.
+- **MOLGENIS VIP** starts from the same kinds of files, with short-read or long-read data. It classifies each variant with a decision tree that you can change, and gives you an interactive report with a genome browser that shows how each variant got its class.
 
 ## How to get it
 

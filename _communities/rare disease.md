@@ -20,7 +20,7 @@ partners:
 - gonl
 - gen2phen
 old_anchors: [genetics]
-built: "Registries for four European Reference Networks, the database and HPC to reanalyse the genomes of 19,000+ undiagnosed patients, the VIP pipeline for genome diagnostics, and the FAIR Genomes standard."
+built: "Registries for European Reference Networks, the database and HPC to reanalyse the genomes of 19,000+ undiagnosed patients, the VIP pipeline for genome diagnostics, and the FAIR Genomes standard."
 order: 3
 short: "Registries for European Reference Networks, and genome reanalysis for undiagnosed patients."
 ---

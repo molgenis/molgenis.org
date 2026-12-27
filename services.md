@@ -42,6 +42,10 @@ Only need a catalogue for your consortium? Any consortium can join the [shared M
 
 Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf), [Example service agreement](/attachments/MOLGENIS_DVO_annex4_20201120.pdf)
 
+<h2 id="consortium-registry">Host a patient registry for a European consortium</h2>
+
+Our team hosts [patient registries](/registry/) for European consortia, such as European Reference Networks. The hospitals enter their data in one registry, and you can give each hospital access to only its own patients. The [hosting terms](#hosting) are the same as above. After your project, we can [keep the registry running](#sustainability) for at least 5 years.
+
 <h2 id="run-it-yourself">Run it yourself</h2>
 
 MOLGENIS is free and open source (LGPLv3), so you can self-host it. Try it on your own computer with Docker Compose: download, run and log in, in about 3 minutes.

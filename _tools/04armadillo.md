@@ -18,6 +18,10 @@ We are extending Armadillo to federated learning with Flower, and piloting vanta
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
 
+## What is federated analysis?
+
+Federated analysis is a way to analyse the data of several sites without bringing that data together. The researcher sends the analysis to each site. Each site runs it on its own data and returns only summary results, which the researcher combines. The patient records stay where they are, so hospitals and cohorts can do one study together without sharing them.
+
 ## Features
 
 - Privacy-preserving analysis: individual-level data never leaves the site. Each DataSHIELD function checks its result before it leaves, for example against a minimum cell count that the data owner sets, so researchers get only summary statistics that cannot identify a person.
