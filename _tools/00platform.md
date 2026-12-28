@@ -30,7 +30,7 @@ A research data platform is the place where a research team collects, links and 
 - Dashboards with counts, bar, column, pie and scatter charts, and maps.
 - [Role-based permissions](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_permissions) per database.
 - A changelog of every edit, when you switch it on.
-- A [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), a [batch API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) and a [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient) for your scripts.
+- A [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), a [REST API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) for CSV, Excel and JSON, and a [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient) for your scripts.
 - FAIR data sharing through [RDF](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) and [Beacon v2](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_beaconv2).
 - [Scripts and jobs](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_scripts_jobs) on the server, and [reports](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_reports) in SQL.
 
@@ -57,7 +57,8 @@ The 'Patient registry' template has these tables ready, for short- and long-read
 - **Lab data systems**, such as LabKey, keep track of samples, workflows and results in the lab.
 - **Project data platforms**, such as FAIRDOM-SEEK, share the datasets, models and procedures of a research project.
 - **Data modelling standards**, such as ISA-Tab and LinkML, describe how data is structured, in files that other tools can read.
-- **MOLGENIS** turns your data model into a working research database. It links patients, samples, experiments, files and whatever else you model. You enter data in forms, or load it from other systems with files, scripts or the API.
+- **Database API tools**, such as Directus and Hasura, generate an API on top of your database.
+- **MOLGENIS** turns your data model into a working research database, with forms and APIs. It links patients, samples, experiments, files and whatever else you model. You enter data in forms, or upload CSV and Excel files. Other systems and your scripts use the GraphQL API or the REST API, which takes CSV, Excel and JSON. They can also read your data as RDF, for linked data.
 
 ## How to get it
 
