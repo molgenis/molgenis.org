@@ -142,7 +142,7 @@ nav li {
     width: 65%;
   }
   footer ul {
-    width: 30%;
+    width: auto;
     padding-right: 1.6rem;
   }
   h1 {
@@ -487,6 +487,13 @@ footer {
 
 footer ul {
   padding-left: 0px;
+}
+
+@media (min-width: 40em) {
+  footer {
+    flex-wrap: nowrap;
+    column-gap: 1.6rem;
+  }
 }
 
 footer li {
