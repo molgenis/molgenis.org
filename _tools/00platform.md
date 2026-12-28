@@ -2,7 +2,7 @@
 name: platform
 permalink: /platform/
 title: "MOLGENIS Platform: open-source research database"
-excerpt: "Open-source research data management software for health: a database, forms and an API from your data model, linking patients, samples and omics data."
+excerpt: "Open-source research data management software for health and other research: a database, forms and an API from your own data model."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
 icon: '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>'
@@ -41,6 +41,8 @@ A research data platform is the place where a research team collects, links and 
 You decide which tables and fields you need, and how they link to each other. That can be patients and their visits, the collections of a biobank, or experiments on model organisms. Start with an empty database, or with one of our [templates](#templates-reusable-fair-data-models).
 
 When your study changes, you change the model, and the database, the forms and the API change with it.
+
+Most of our users work in health research, but the platform is not limited to health. Your data model decides what the database is about. WormQTL, for example, holds genetic variation data of worms.
 
 ### Example: link genomics and other omics data to patients and samples
 
