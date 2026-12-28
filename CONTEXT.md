@@ -27,7 +27,7 @@ services, and links into the docs. We do not say "solution" or "use case".
 
 ## Docs
 
-The manuals of one tool. A docs page is never called a "guide", so that word keeps one meaning. The menu labels `/docs.html` "Help".
+The manuals of one tool. A docs page is never called a "guide", so that word keeps one meaning. The menu labels `/docs.html` "Docs".
 
 ## Research infrastructure
 
