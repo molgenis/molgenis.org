@@ -19,7 +19,7 @@ It is for data managers and principal investigators who run a research database 
 
 ## What is a research data platform?
 
-A research data platform is the place where a research team collects, links and shares its data while the study runs. It replaces separate spreadsheets and files with one research database that the whole team can search, each person with their own access rights.
+A research data platform is the place where a research team collects, links and shares its data while the study runs. MOLGENIS Platform is an open-source research data platform. It replaces separate spreadsheets and files with one research database that the whole team can search, each person with their own access rights.
 
 ## Features
 
@@ -42,7 +42,7 @@ You decide which tables and fields you need, and how they link to each other. Th
 
 When your study changes, you change the model, and the database, the forms and the API change with it.
 
-Most of our users work in health research, but the platform is not limited to health. Your data model decides what the database is about. WormQTL, for example, holds genetic variation data of worms.
+Most of our users work in health research, but the platform is not limited to health. Your data model decides what the database is about. WormQTL, for example, runs on an earlier version of MOLGENIS and holds genetic variation data of worms.
 
 ### Example: link genomics and other omics data to patients and samples
 

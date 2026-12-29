@@ -20,7 +20,7 @@ It is for consortia, data stewards and data managers who must make their data fi
 
 There are two ways to use it. [Join the shared European catalogue](#join-the-shared-european-catalogue) and build it together with other organisations, or [get your own catalogue](#how-to-get-it).
 
-The catalogue publishes its metadata in standard formats, so that national and European portals can collect it automatically. It uses DCAT-AP, the European standard for describing datasets, HealthDCAT-AP, the health version of DCAT-AP for the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/), a standard web service that makes metadata findable. Health-RI, the Dutch national health data infrastructure, already collects the metadata of MOLGENIS catalogues this way. This is also how data holders under the EHDS can publish their dataset descriptions to a health data access body.
+The catalogue publishes its metadata in standard formats, so that national and European portals can collect it automatically. It uses DCAT-AP, the European standard for describing datasets, with terms from HealthDCAT-AP, the health version for the European Health Data Space (EHDS). Each catalogue can also serve as a [FAIR Data Point (FDP)](https://specs.fairdatapoint.org/), a standard web service that makes metadata findable. Health-RI, the Dutch national health data infrastructure, already collects the metadata of MOLGENIS catalogues this way. This is also how data holders under the EHDS can publish their dataset descriptions to a health data access body.
 
 To see exactly what we support, read the [SHACL shapes](https://github.com/molgenis/molgenis-emx2/tree/master/data/_shacl) in our code: the machine-readable rules that a metadata export must pass. The [RDF manual](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) explains them.
 
@@ -64,7 +64,7 @@ Get your own catalogue instead if you want it private or on your own web address
 - **Data portals**, such as CKAN, describe each dataset with general fields that you can extend, and hold the files or links to them.
 - **Data repositories**, such as Dataverse, Figshare and Zenodo, keep datasets as files that others can find and cite.
 - **Company data catalogues**, such as DataHub and OpenMetadata, describe the tables, dashboards and pipelines in the IT systems of an organisation.
-- **MOLGENIS Catalogue** describes the study behind the data: who took part, which variables and samples were collected, and how the variables compare with other studies. You can add your own fields and tables in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema). It runs on the [MOLGENIS Platform](/platform/), so one server can hold your catalogue and also the data of your registry or study.
+- **MOLGENIS Catalogue** describes the study behind the data: who took part, which variables and samples were collected, and how the variables compare with other studies. You can add your own fields and tables in the [schema editor](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_schema), which then show in the forms, the tables and the API. It runs on the [MOLGENIS Platform](/platform/), so one server can hold your catalogue and also the data of your registry or study.
 
 ## How to get it
 
