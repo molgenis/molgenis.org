@@ -324,10 +324,16 @@ main h2, main h3 {
 /* site nav */
 /* toggle for the menu when on small screens, works like a checkbox */
 #menu {
-  display:none;
+  position: absolute;
+  right: 0;
+  opacity: 0;
 }
 #menu + label {
   cursor:pointer;
+}
+#menu:focus-visible + label {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
 }
 #menu:checked ~ ul {
   flex-direction: column;
@@ -364,7 +370,7 @@ main h2, main h3 {
     border-radius: 0;
     width: auto;
   }
-  label[for=menu] {
+  #menu, label[for=menu] {
     display: none;
   }
   nav li:first-child {

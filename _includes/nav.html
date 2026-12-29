@@ -15,7 +15,11 @@
   </ul>
 </nav>
 <script>
-  function closeToolsMenu() { document.querySelector(".tools-menu").open = false; }
-  document.addEventListener("click", function (e) { if (!e.target.closest(".tools-menu")) closeToolsMenu(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeToolsMenu(); });
+  var toolsMenu = document.querySelector(".tools-menu");
+  document.addEventListener("click", function (e) { if (!toolsMenu.contains(e.target)) toolsMenu.open = false; });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape" || !toolsMenu.open) return;
+    if (toolsMenu.contains(document.activeElement)) toolsMenu.querySelector("summary").focus();
+    toolsMenu.open = false;
+  });
 </script>
