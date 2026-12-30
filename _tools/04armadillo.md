@@ -20,7 +20,9 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 
 ## What is federated analysis?
 
-Federated analysis is a way to analyse the data of several sites without bringing that data together. The researcher sends the analysis to each site. Each site runs it on its own data and returns only summary results, which the researcher combines. The patient records stay where they are, so hospitals and cohorts can do one study together without sharing them.
+Federated analysis is a way to analyse the data of several sites together when that data cannot be brought to one place, for legal, ethical or practical reasons. Together, the sites give a study more statistical power and a more diverse group of participants. They also make it possible to study rare outcomes, and to check whether a finding holds elsewhere.
+
+The researcher sends the analysis to each site. Each site runs it on its own data and returns only summary results, which the researcher combines. The patient records stay where they are, so hospitals and cohorts can do one study together without sharing them.
 
 ## Features
 
