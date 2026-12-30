@@ -31,9 +31,11 @@ offers:
     description: Start your own virtual machine from our MOLGENIS template on SURF Research Cloud. You pay SURF, or a SURF grant can cover it.
 ---
 
+<a id="top"></a>
+
 - Are you writing a research grant proposal? We write the [data work package](#data-work-package) with you, and join your project as its data partner.
-- Do you need a server, storage or compute? We run [hosting](#hosting), [large data storage](#storage) and [high performance compute](#hpc) for you, and [keep your data available](#sustainability) after your project.
-- Do you want help with your data or with your own server? We do [FAIR data management and training](#training), and [technical management](#own-infrastructure). You can also run MOLGENIS yourself for free, on [your own servers](#run-it-yourself) or on [SURF Research Cloud](#surf).
+- Do you need a server, storage or compute? We run [hosting](#hosting), [large data storage](#storage) and [high performance compute](#hpc) for you, and [keep your catalogue or database running](#sustainability) after your project.
+- Do you want help with your data or with your own server? We do [FAIR data management and training](#training), and [technical management](#own-infrastructure). You can also run MOLGENIS yourself: for free on [your own servers](#run-it-yourself), or on [SURF Research Cloud](#surf).
 
 Manuals and issue trackers are in [Docs](/docs.html).
 
@@ -57,7 +59,7 @@ We lead or led the data work package in research projects, for example in [ERDER
 
 Price: part of the project budget. We estimate it with you, from the data you collect and the number of centres that take part.
 
-First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> as soon as you know the call. Tell us the call and its deadline, what data you collect, how much, and how many centres take part. If you know one of our project managers or [principal investigators (PIs)](/about.html), please include them.
+First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> as soon as you know the call. Tell us the call and its deadline, what data you collect, how much, and how many centres take part. If you know one of our project managers or principal investigators (PIs), please include them.
 
 <p style="text-align: right;"><a href="#top">Back to top ↑</a></p>
 
