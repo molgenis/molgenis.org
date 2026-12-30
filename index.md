@@ -11,7 +11,7 @@ excerpt: "Open-source data infrastructure for health research: tools, hosting an
 <h2 id="start">What do you need?</h2>
 <div class="doors">
 <div class="door"><h3>The 'data work package' for your project</h3><ul><li>We <a href="/services/#data-work-package">design, build and run the data infrastructure</a> of your project, as a project partner</li><li><a href="/services/#training">FAIR data management</a>: modelling, loading and harmonising your data</li><li><a href="/services/#data-work-package">Help with your proposal</a>, and <a href="/services/#sustainability">sustainability</a> after your project ends</li></ul></div>
-<div class="door"><h3>Research data management platform</h3><ul><li>A <a href="/registry/">FAIR patient registry or research database</a> for your clinical, sample and experiment data</li><li>A <a href="/catalogue/">FAIR catalogue</a> to publish your metadata with HealthDCAT-AP terms and as a FAIR Data Point, ready for the EHDS</li><li>On <a href="/services/#surf">SURF</a> or on <a href="/services/#run-it-yourself">your own servers</a>: run it yourself, or let our team do the <a href="/services/#own-infrastructure">technical management</a></li><li><a href="/platform/">Build your own application</a> on it</li></ul></div>
+<div class="door"><h3>Research data management platform</h3><ul><li>A <a href="/registry/">FAIR patient registry or research database</a> for your clinical, sample and experiment data</li><li>A <a href="/catalogue/">FAIR catalogue</a> to publish your metadata with HealthDCAT-AP terms and as a FAIR Data Point, ready for the EHDS</li><li>On <a href="/services/#surf">SURF</a> or on <a href="/services/#run-it-yourself">your own servers</a>: run it yourself, or let our team do the <a href="/services/#own-infrastructure">technical management</a></li><li><a href="/services/#build-your-own">Build your own application</a> on it</li></ul></div>
 <div class="door"><h3>Hosting, large data and high performance compute</h3><ul><li><a href="/services/#hosting">Hosting</a>: we run your MOLGENIS server for you, under UMCG's ISO 27001 certified information security</li><li><a href="/services/#storage">Large data storage</a> for omics and imaging files</li><li><a href="/services/#hpc">High performance compute and AI</a> in a secure research environment, next to your data</li><li><a href="/armadillo/">Federated analysis</a>, when the data must stay at each centre</li></ul></div>
 </div>
 
@@ -41,7 +41,7 @@ We run MOLGENIS for you, or help you run it yourself. We provide data management
 <div class="group you"><h3>You run it yourself</h3><ul>
 <li><b><a href="/services/#run-it-yourself">On your own servers</a></b>: install it with a Linux package, Docker Compose or a Helm chart</li>
 <li><b><a href="/services/#surf">On SURF Research Cloud</a></b>: start from our template, for Dutch research institutions. You pay SURF, or a SURF grant covers it</li>
-<li><b><a href="/services/#run-it-yourself">As a developer</a></b>: run the Java jar</li>
+<li><b><a href="/services/#build-your-own">Build your own application</a></b>: your own user interface, on the MOLGENIS database and APIs</li>
 </ul><p class="g-terms"><b>Terms:</b> Source code open and free, forever.</p></div>
 </div>
 

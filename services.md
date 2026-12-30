@@ -35,7 +35,7 @@ offers:
 
 - Are you writing a research grant proposal? We write the [data work package](#data-work-package) with you, and join your project as its data partner.
 - Do you need a server, storage or compute? We run [hosting](#hosting), [large data storage](#storage) and [high performance compute](#hpc) for you, and [keep your catalogue or database running](#sustainability) after your project.
-- Do you want help with your data or with your own server? We do [FAIR data management and training](#training), and [technical management](#own-infrastructure). You can also run MOLGENIS yourself: for free on [your own servers](#run-it-yourself), or on [SURF Research Cloud](#surf).
+- Do you want help with your data or with your own server? We do [FAIR data management and training](#training), and [technical management](#own-infrastructure). You can also run MOLGENIS yourself: for free on [your own servers](#run-it-yourself), or on [SURF Research Cloud](#surf). And you can [build your own application](#build-your-own) on it.
 
 Manuals and issue trackers are in [Docs](/docs.html).
 
@@ -177,5 +177,16 @@ For Dutch research institutions. Start your own virtual machine (VM) from our MO
 Price: you pay SURF, or a SURF grant can cover it.
 
 First step: log in to [SURF Research Cloud](https://www.surf.nl/en/services/compute/surf-research-cloud) and, in its catalog, search for MOLGENIS.
+
+<h3 id="build-your-own">Build your own application on MOLGENIS</h3>
+
+Use MOLGENIS as the database behind your own user interface. You describe your data model, and MOLGENIS gives you the database, the access rights and the APIs. You build the screens that your users need, such as a landing page, a dashboard or a complete application:
+
+- **Inside MOLGENIS.** Build a [frontend app](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_apps) and deploy it on your own MOLGENIS server.
+- **Outside MOLGENIS.** Let your own software read and write the data through the [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), the [REST API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) or the [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient).
+
+Price: free.
+
+First step: read [Building frontend apps](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_apps) in the platform manual.
 
 <p style="text-align: right;"><a href="#top">Back to top ↑</a></p>
