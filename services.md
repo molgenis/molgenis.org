@@ -31,9 +31,9 @@ offers:
     description: Start your own virtual machine from our MOLGENIS template on SURF Research Cloud. You pay SURF, or a SURF grant can cover it.
 ---
 
-- [Are you writing a research grant proposal?](#data-work-package) We write the data work package with you, and join your project as its data partner.
-- [Do you need hosting, large data storage or high performance compute?](#we-run-it-for-you) We run it for you.
-- [Do you want help with your data or with your own server?](#we-help-you) We do FAIR data management, training and technical management. You can also [run MOLGENIS yourself](#you-run-it-yourself) for free.
+- Are you writing a research grant proposal? We write the [data work package](#data-work-package) with you, and join your project as its data partner.
+- Do you need a server, storage or compute? We run [hosting](#hosting), [large data storage](#storage) and [high performance compute](#hpc) for you, and [keep your data available](#sustainability) after your project.
+- Do you want help with your data or with your own server? We do [FAIR data management and training](#training), and [technical management](#own-infrastructure). You can also run MOLGENIS yourself for free, on [your own servers](#run-it-yourself) or on [SURF Research Cloud](#surf).
 
 Manuals and issue trackers are in [Docs](/docs.html).
 
@@ -58,6 +58,8 @@ We lead or led the data work package in research projects, for example in [ERDER
 Price: part of the project budget. We estimate it with you, from the data you collect and the number of centres that take part.
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> as soon as you know the call. Tell us the call and its deadline, what data you collect, how much, and how many centres take part. If you know one of our project managers or [principal investigators (PIs)](/about.html), please include them.
+
+<p style="text-align: right;"><a href="#top">Back to top ↑</a></p>
 
 <h2 id="we-run-it-for-you">We run it for you</h2>
 
@@ -119,13 +121,15 @@ Price: included when we are a partner in your project. Otherwise it is fee for s
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
 
+<p style="text-align: right;"><a href="#top">Back to top ↑</a></p>
+
 <h2 id="we-help-you">We help you</h2>
 
-You manage your own data or your own server, and our team does the part that you need help with. That can be a training session for your data managers, or the technical management of your server all year. Small questions are free, and we offer a first call to scope the work: see [Support](/docs.html#support).
+You have your own data or your own server, and our team does the part that you need help with. We help you load and maintain your data, and we train your data managers. We can also do the technical management of your server. Small questions are free, and we offer a first call to scope the work: see [Support](/docs.html#support).
 
 <h3 id="training">{{ page.offers[5].name }}</h3>
 
-We help you make your data FAIR: findable, accessible, interoperable and reusable. We model your data, load it, and harmonise it with the data of other centres. We also give training sessions.
+We help you make your data FAIR: findable, accessible, interoperable and reusable. We model your data, load it, maintain it, and harmonise it with the data of other centres. We also give training sessions.
 
 Price: per hour, or paid by a project.
 
@@ -144,7 +148,11 @@ Price: technical management is a fixed amount per year. Help for your IT and ext
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> for a quote.
 
+<p style="text-align: right;"><a href="#top">Back to top ↑</a></p>
+
 <h2 id="you-run-it-yourself">You run it yourself</h2>
+
+All our tools are free and open source. You install and manage them yourself, and you do not need a contract with us. If you want help later, our team can still do the [technical management](#own-infrastructure).
 
 <h3 id="run-it-yourself">Run it yourself on your own servers</h3>
 
@@ -155,8 +163,6 @@ We ship MOLGENIS in four ways:
 - Docker Compose
 - a [Helm chart](https://github.com/molgenis/molgenis-emx2/tree/master/helm-chart) for Kubernetes
 - for developers, a single Java jar: `java -jar molgenis-emx2-<version>-all.jar`
-
-If you do not want to manage the server yourself, our team can do the [technical management](#own-infrastructure).
 
 Price: free.
 
@@ -169,3 +175,5 @@ For Dutch research institutions. Start your own virtual machine (VM) from our MO
 Price: you pay SURF, or a SURF grant can cover it.
 
 First step: log in to [SURF Research Cloud](https://www.surf.nl/en/services/compute/surf-research-cloud) and, in its catalog, search for MOLGENIS.
+
+<p style="text-align: right;"><a href="#top">Back to top ↑</a></p>
