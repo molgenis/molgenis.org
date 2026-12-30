@@ -16,6 +16,10 @@ MOLGENIS VIP is an open-source genome diagnostics bioinformatics pipeline for va
 
 It is for clinical geneticists, laboratory specialists and bioinformaticians in genome diagnostics, and for researchers who look for the cause of a rare disease.
 
+## What is variant interpretation?
+
+Every patient has millions of DNA variants, and almost all are harmless. Variant interpretation is the step in DNA variant analysis that finds the few that may cause the disease. VIP adds what is known about each variant, filters out those that are unlikely to matter, and ranks the rest, so that a specialist can judge a short list.
+
 ## Features
 
 - Input as fastq, bam, cram, g.vcf or vcf.

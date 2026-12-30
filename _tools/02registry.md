@@ -14,11 +14,15 @@ get_started:
   - {name: Source code, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
-MOLGENIS Registry is open-source patient registry and research database software. It manages and queries individual, clinical, research, sample, omics and imaging data of patients and healthy research participants, over time. Several European Reference Networks use it as their rare disease registry, and several consortia use it for deep metadata capture and sharing including the clinical data, cohort study data, samples, experiments, omics and imaging, down to their data lake of files. This enables deep queries and powers multi-modal analyses.
+MOLGENIS Registry is open-source patient registry software, also used as a research database. It manages the clinical data, samples, omics and imaging data of patients and healthy research participants, over time. Several European Reference Networks use it as their rare disease registry. Several consortia use it to describe their cohorts, samples and experiments in detail, down to the files in their data lake. You can then search across all of it at once, and select data for analysis.
 
 It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also open-source EDC software, for electronic data capture in observational clinical research, and a REDCap alternative. If your patients fill in questionnaires in REDCap, you can load that data into MOLGENIS with a script, and link it to their samples, images and omics data.
 
 Our team can host it for you, with daily backups and support during office hours, so you need no IT staff of your own.
+
+## What is a patient registry?
+
+A patient registry collects the same information about every patient with a certain disease or treatment, often from several hospitals, and follows them over the years. Researchers use it to learn how a disease develops and how well treatments work. This matters most for rare diseases, where one hospital sees only a few patients.
 
 ## Features
 

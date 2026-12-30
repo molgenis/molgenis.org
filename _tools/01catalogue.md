@@ -73,7 +73,7 @@ Get your own catalogue instead if you want it private or on your own web address
 
 ## More public catalogues
 
-- [European directory of biobank collections (BBMRI-ERIC)](http://directory.bbmri-eric.eu)
+- [European biobank directory (BBMRI-ERIC)](http://directory.bbmri-eric.eu)
 - [Dutch catalogue of human data and sample collections (BBMRI-NL)](http://catalogue.bbmri.nl)
 - [Catalogue of rare disease samples (RD-Connect)](http://samples.rd-connect.eu)
 - [Dutch catalogue of pathology samples (PALGA)](http://www.palgaopenbaredatabank.nl/)
