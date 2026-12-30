@@ -142,7 +142,7 @@ nav li {
     width: 65%;
   }
   footer ul {
-    width: 30%;
+    width: auto;
     padding-right: 1.6rem;
   }
   h1 {
@@ -324,10 +324,16 @@ main h2, main h3 {
 /* site nav */
 /* toggle for the menu when on small screens, works like a checkbox */
 #menu {
-  display:none;
+  position: absolute;
+  right: 0;
+  opacity: 0;
 }
 #menu + label {
   cursor:pointer;
+}
+#menu:focus-visible + label {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
 }
 #menu:checked ~ ul {
   flex-direction: column;
@@ -364,7 +370,7 @@ main h2, main h3 {
     border-radius: 0;
     width: auto;
   }
-  label[for=menu] {
+  #menu, label[for=menu] {
     display: none;
   }
   nav li:first-child {
@@ -391,6 +397,56 @@ nav ul {
 
 nav li {
   text-align:right;
+}
+
+.tools-menu {
+  position: relative;
+}
+.tools-menu summary {
+  font-size: 2.0rem;
+  line-height: 2.2rem;
+  cursor: pointer;
+  list-style: none;
+}
+.tools-menu summary::-webkit-details-marker {
+  display: none;
+}
+.tools-menu summary::after {
+  content: " \25BE";
+}
+#menu ~ ul .tools-menu ul {
+  display: block;
+  margin: 0.8rem 0 0;
+  padding: 0.8rem 1.6rem;
+  background: white;
+  border-radius: 8px;
+}
+#menu ~ ul .tools-menu li {
+  display: block;
+  padding: 0.8rem 0;
+  text-align: left;
+}
+#menu ~ ul .tools-menu a {
+  display: block;
+  color: #353535;
+}
+#menu ~ ul .tools-menu a:hover, #menu ~ ul .tools-menu a[aria-current] {
+  text-decoration: underline;
+}
+.tools-menu span {
+  display: block;
+  font-family: IBMPlexSans, Roboto, sans-serif;
+  font-size: 1.4rem;
+  text-transform: none;
+}
+@media (min-width: 67em) {
+  #menu ~ ul .tools-menu ul {
+    position: absolute;
+    left: 0;
+    z-index: 9999;
+    white-space: nowrap;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  }
 }
 
 #logo {
@@ -437,6 +493,13 @@ footer {
 
 footer ul {
   padding-left: 0px;
+}
+
+@media (min-width: 40em) {
+  footer {
+    flex-wrap: nowrap;
+    column-gap: 1.6rem;
+  }
 }
 
 footer li {

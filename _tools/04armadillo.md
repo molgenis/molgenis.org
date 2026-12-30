@@ -1,7 +1,7 @@
 ---
 name: armadillo
 permalink: /armadillo/
-title: "MOLGENIS Armadillo: federated analysis with DataSHIELD"
+title: "MOLGENIS Armadillo: open-source federated analysis with DataSHIELD"
 excerpt: "Open-source federated analysis with DataSHIELD: privacy-preserving analysis of cohort and hospital data that stays on each site's own Armadillo server."
 repository: https://github.com/molgenis/molgenis-service-armadillo
 logo: /images/noun_data_integration_1630965_blue.svg
@@ -18,6 +18,12 @@ We are extending Armadillo to federated learning with Flower, and piloting vanta
 
 It is for data stewards of cohorts and hospitals who share data without handing it over, and for researchers who analyse data from many sites in R.
 
+## What is federated analysis?
+
+Federated analysis is a way to analyse the data of several sites together when that data cannot be brought to one place, for legal, ethical or practical reasons. Together, the sites give a study more statistical power and a more diverse group of participants. They also make it possible to study rare outcomes, and to check whether a finding holds elsewhere.
+
+The researcher sends the analysis to each site. Each site runs it on its own data and returns only summary results, which the researcher combines. The patient records stay where they are, so hospitals and cohorts can do one study together without sharing them.
+
 ## Features
 
 - Privacy-preserving analysis: individual-level data never leaves the site. Each DataSHIELD function checks its result before it leaves, for example against a minimum cell count that the data owner sets, so researchers get only summary statistics that cannot identify a person.
@@ -31,6 +37,12 @@ It is for data stewards of cohorts and hospitals who share data without handing 
 - Support for federated learning with Flower is in development.
 
 <figure><a href="/images/tools/armadillo-setup.png"><img class="screenshot" src="/images/tools/armadillo-setup.png" width="778" height="694" alt="Federated analysis with DataSHIELD: a researcher sends DataSHIELD analysis commands from R to three biobanks, two running Armadillo and one running Opal, and gets back only non-disclosive statistics. The data stays at each biobank."></a><figcaption>A researcher sends DataSHIELD commands to Armadillo and Opal servers, and gets back only non-disclosive statistics.</figcaption></figure>
+
+## How it compares to other solutions
+
+- **Federated learning platforms**, such as Flower and vantage6, send algorithms to each site, for example to train a model.
+- **Data management software with DataSHIELD**, such as Opal, imports, transforms and describes the data, and also lets researchers analyse it with DataSHIELD.
+- **MOLGENIS Armadillo** is a compact server made for DataSHIELD. Researchers use ready-made analysis functions in R, and each function checks its result before it leaves the site.
 
 ## How to get it
 

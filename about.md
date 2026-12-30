@@ -5,7 +5,7 @@ intro: MOLGENIS consists of a team of over 40 developers, researchers and data m
   Furthermore we 
   have a large community of international and national partners supporting the infrastructure.
 layout: blue
-excerpt: "About MOLGENIS: history, team, governance, and partnerships of the open-source scientific data platform."
+excerpt: "About MOLGENIS: history, team, governance and partners of the open-source data infrastructure for health research."
 ---
 
 The MOLGENIS teams enable new software development, hosting, (data management) support and advice. In addition we coordinate a wider community of users, sponsors and enthusiasts. We look forward to hear about your experiences with MOLGENIS and suggestions for improvement. Please help us to improve MOLGENIS and send your feedback and ideas to: <a href="mailto:support@molgenis.org">support@molgenis.org</a>. You can also post your ideas open source at [GitHub](https://github.com/molgenis/).

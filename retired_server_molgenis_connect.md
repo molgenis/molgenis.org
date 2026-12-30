@@ -2,6 +2,7 @@
 title: MOLGENIS/connect
 intro: MOLGENIS/connect is archived on the 22th of September 2021.
 layout: blue
+sitemap: false
 ---
 
 

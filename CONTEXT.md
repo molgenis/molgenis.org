@@ -4,8 +4,8 @@ The words this site uses, and what each means here.
 
 ## Tool
 
-Something a user runs for one purpose, under its own name, with its own docs. MOLGENIS Research
-Data Platform, Catalogue, Registry, Armadillo and VIP are tools. Catalogue and Registry are each the
+Something a user runs for one purpose, under its own name, with its own docs. MOLGENIS
+Platform, Catalogue, Registry, Armadillo and VIP are tools. Catalogue and Registry are each the
 platform plus a template plus apps. We do not say "product": MOLGENIS is not a company.
 
 ## Template
@@ -23,10 +23,11 @@ large data storage, sustainability after a project, training and help. Each offe
 
 A page that starts from a goal, such as "run a patient registry across hospitals", spans tools and
 services, and links into the docs. We do not say "solution" or "use case".
+"Solution" is allowed for the products of others, as in "How it compares to other solutions".
 
 ## Docs
 
-The manuals of one tool. A docs page is never called a "guide", so that word keeps one meaning. The menu labels `/docs.html` "Help".
+The manuals of one tool. A docs page is never called a "guide", so that word keeps one meaning. The menu labels `/docs.html` "Docs".
 
 ## Research infrastructure
 

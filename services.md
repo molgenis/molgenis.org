@@ -38,9 +38,13 @@ The **Genomics Coordination Center (GCC)**, University Medical Center Groningen 
 
 It runs at UMCG, under UMCG's information security policies, which include ISO 27001 certification.
 
-Only need a catalogue for your consortium? Any consortium can join the [shared MOLGENIS data catalogue](/communities.html#multi-center-cohort-studies).
+Only need a catalogue for your consortium? Any consortium can join the [shared European catalogue](/catalogue/#join-the-shared-european-catalogue).
 
 Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf), [Example service agreement](/attachments/MOLGENIS_DVO_annex4_20201120.pdf)
+
+<h2 id="consortium-registry">Host a patient registry for a European consortium</h2>
+
+Our team hosts [patient registries](/registry/) for European consortia, such as European Reference Networks. The hospitals enter their data in one registry, and you can give each hospital access to only its own patients. The [hosting terms](#hosting) are the same as above. After your project, we can [keep the registry running](#sustainability) for at least 5 years.
 
 <h2 id="run-it-yourself">Run it yourself</h2>
 

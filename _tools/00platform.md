@@ -1,8 +1,8 @@
 ---
 name: platform
 permalink: /platform/
-title: "MOLGENIS Research Data Platform: research data management"
-excerpt: "Open-source research data management software and REDCap alternative: forms and a GraphQL API from your data model, on PostgreSQL, Docker or Kubernetes."
+title: "MOLGENIS Platform: open-source research database"
+excerpt: "Open-source research data management software for health and other research: a database, forms and an API from your own data model."
 repository: https://github.com/molgenis/molgenis-emx2
 logo: /images/noun_RELATIONAL DATABASE_1875885_blue.svg
 icon: '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>'
@@ -13,9 +13,13 @@ get_started:
   - {name: Source code, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
-MOLGENIS Research Data Platform is open-source research data management software, also known as MOLGENIS EMX2, the name of its code. You describe your data model, and the platform creates the database tables, the forms and the API for it right away, with no code to write. Your data is stored in PostgreSQL.
+MOLGENIS Platform is open-source research data management software, also known as MOLGENIS EMX2, the name of its code. You describe your data model, and the platform creates the database tables, the forms and the API for it right away, with no code to write. Your data is stored in PostgreSQL.
 
-It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it. It is also an open-source REDCap alternative for data capture in observational studies and registries.
+It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium. Data scientists and data engineers read and load the data with their own scripts and pipelines, and research software engineers build apps on top of it.
+
+## What is a research data platform?
+
+A research data platform is the place where a research team collects, links and shares its data while the study runs. MOLGENIS Platform is an open-source research data platform. It replaces separate spreadsheets and files with one research database that the whole team can search, each person with their own access rights.
 
 ## Features
 
@@ -26,11 +30,35 @@ It is for data managers and principal investigators who run a research database 
 - Dashboards with counts, bar, column, pie and scatter charts, and maps.
 - [Role-based permissions](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_permissions) per database.
 - A changelog of every edit, when you switch it on.
-- A [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), a [batch API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) and a [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient) for your scripts.
+- A [GraphQL API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_graphql), a [REST API](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_batchapi) for CSV, Excel and JSON, and a [Python client](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_usingpyclient) for your scripts.
 - FAIR data sharing through [RDF](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_rdf) and [Beacon v2](https://molgenis.github.io/molgenis-emx2/#/molgenis/dev_beaconv2).
 - [Scripts and jobs](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_scripts_jobs) on the server, and [reports](https://molgenis.github.io/molgenis-emx2/#/molgenis/use_reports) in SQL.
 
-<figure><a href="/images/tools/platform-features.png"><img class="screenshot" src="/images/tools/platform-features.jpg" width="1100" height="1098" alt="How the MOLGENIS Research Data Platform works. You describe your data model in the schema designer; the platform builds the database, the screens and the APIs, and stores your data in PostgreSQL. For data managers and researchers you get a table navigator, queries and filters, data entry forms, batch upload from CSV and Excel, dashboards and maps, custom home pages, login with OpenID, SURFconext or LS Login, and templates. For developers you get jobs and scripts in Python and bash, a Python client, a GraphQL and JSON API, and a semantic API with RDF and SHACL."></a><figcaption>How the platform turns your data model into a database, and what you get as a data manager or a developer.</figcaption></figure>
+<figure><a href="/images/tools/platform-features.png"><img class="screenshot" src="/images/tools/platform-features.jpg" width="1100" height="1098" alt="How the MOLGENIS Platform works. You describe your data model in the schema designer; the platform builds the database, the screens and the APIs, and stores your data in PostgreSQL. For data managers and researchers you get a table navigator, queries and filters, data entry forms, batch upload from CSV and Excel, dashboards and maps, custom home pages, login with OpenID, SURFconext or LS Login, and templates. For data scientists, data engineers and developers you get jobs and scripts in Python and bash, a Python client, a GraphQL and JSON API, and a semantic API with RDF and SHACL."></a><figcaption>How the platform turns your data model into a database, and what each kind of user gets.</figcaption></figure>
+
+## Link your data with any data model
+
+You decide which tables and fields you need, and how they link to each other. That can be patients and their visits, the collections of a biobank, or experiments on model organisms. Start with an empty database, or with one of our [templates](#templates-reusable-fair-data-models).
+
+When your study changes, you change the model, and the database, the forms and the API change with it.
+
+Most of our users work in health research, but the platform is not limited to health. Your data model decides what the database is about. WormQTL, for example, runs on an earlier version of MOLGENIS and holds genetic variation data of worms.
+
+### Example: link genomics and other omics data to patients and samples
+
+Link each patient to their samples, each sample to the experiments done on it, and each experiment to the files it produced, as RD3, the rare disease database on the [Registry page](/registry/), does. You can then ask one question across all of them, such as which RNA files you have from patients with a certain diagnosis.
+
+The 'Patient registry' template has these tables ready, for short- and long-read genome sequencing, RNA sequencing and optical genome mapping. For other data, such as proteomics or imaging, you add your own tables. The files can stay on your own storage, and the database records where each one is.
+
+## How it compares to other solutions
+
+- **Data repositories**, such as Dataverse, Figshare and Zenodo, keep datasets as files that others can find and cite.
+- **Data capture systems**, such as Castor, OpenClinica and REDCap, collect the data of a study with forms.
+- **Lab data systems**, such as LabKey, keep track of samples, workflows and results in the lab.
+- **Project data platforms**, such as FAIRDOM-SEEK, share the datasets, models and procedures of a research project.
+- **Data modelling standards**, such as ISA-Tab and LinkML, describe how data is structured, in files that other tools can read.
+- **Database API tools**, such as Directus and Hasura, generate an API on top of your database.
+- **MOLGENIS** turns your data model into a working research database, with forms and APIs. It links patients, samples, experiments, files and whatever else you model. You enter data in forms, or upload CSV and Excel files. Other systems and your scripts use the GraphQL API or the REST API, which takes CSV, Excel and JSON. They can also read your data as RDF, for linked data.
 
 ## How to get it
 

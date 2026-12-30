@@ -2,8 +2,9 @@
 <nav aria-label="Main navigation">
   <input type="checkbox" id="menu"><label for="menu" aria-label="Toggle menu">&#9776;</label>
   <ul>
-    <li><a href="/">Home</a></li>
-    <li><a href="/#tools">Tools</a></li>
+    <li><details class="tools-menu"><summary>Tools</summary><ul>
+      {% for tool in site.tools %}{% assign parts = tool.title | split: ": " %}<li><a href="{{ tool.url }}"{% if tool.url == page.url %} aria-current="page"{% endif %}>{{ parts[0] | remove: "MOLGENIS " }} <span>{{ parts[1] | remove: "open-source " }}</span></a></li>
+      {% endfor %}</ul></details></li>
     <li><a href="/services/">Services</a></li>
     <li><a href="/communities.html">Community</a></li>
     <li><a href="/docs.html">Docs</a></li>
@@ -13,3 +14,12 @@
     <li><a href="https://github.com/molgenis" target="_blank" rel="noopener" aria-label="MOLGENIS on GitHub"><img class="icon" src="/images/github.svg" alt="GitHub"></a></li>
   </ul>
 </nav>
+<script>
+  var toolsMenu = document.querySelector(".tools-menu");
+  document.addEventListener("click", function (e) { if (!toolsMenu.contains(e.target)) toolsMenu.open = false; });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape" || !toolsMenu.open) return;
+    if (toolsMenu.contains(document.activeElement)) toolsMenu.querySelector("summary").focus();
+    toolsMenu.open = false;
+  });
+</script>
