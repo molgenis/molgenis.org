@@ -1,9 +1,9 @@
 ---
-title: "Services: data partner, hosting and HPC for your research project"
-intro: "The MOLGENIS team at UMCG helps you write the data part of your research grant proposal, and builds and runs the data infrastructure of your project."
+title: "Services: data partner, hosting and compute for your research project"
+intro: "The MOLGENIS team at UMCG helps you write the data part of your research grant proposal, and builds and runs the data and compute infrastructure of your project."
 layout: blue
 permalink: /services/
-excerpt: "The MOLGENIS team at UMCG helps you write the data part of your research grant proposal, and builds and runs the data infrastructure of your project."
+excerpt: "The MOLGENIS team at UMCG helps you write the data part of your research grant proposal and builds and runs the data and compute infrastructure of your project."
 offers:
   - id: data-work-package
     name: The data work package for your project
@@ -31,9 +31,9 @@ offers:
     description: Start your own virtual machine from our MOLGENIS template on SURF Research Cloud. You pay SURF, or a SURF grant can cover it.
 ---
 
-- **Are you writing a research grant proposal?** We write the [data work package](#data-work-package) with you, and join your project as its data partner.
-- **Do you need hosting, large data storage or high performance compute?** [We run it for you](#we-run-it-for-you).
-- **Do you manage your data or your server yourself?** [We help you](#we-help-you) with FAIR data management, training and technical management, or you [run it yourself](#you-run-it-yourself) for free.
+- [Are you writing a research grant proposal?](#data-work-package) We write the data work package with you, and join your project as its data partner.
+- [Do you need hosting, large data storage or high performance compute?](#we-run-it-for-you) We run it for you.
+- [Do you want help with your data or with your own server?](#we-help-you) We do FAIR data management, training and technical management. You can also [run MOLGENIS yourself](#you-run-it-yourself) for free.
 
 Manuals and issue trackers are in [Docs](/docs.html).
 
@@ -46,7 +46,7 @@ What we do:
 - **Proposal.** We help write the data management plan and the text of the work package.
 - **Design.** We design the data architecture and a FAIR data model.
 - **Build.** We build the [registry or research database](/registry/) or the [catalogue](/catalogue/), set up servers at each centre, and load and harmonise the data.
-- **Run.** We run the [hosting](#hosting), [large data storage](#storage), [high performance compute](#hpc), the system for data access requests, and [federated analysis](/armadillo/).
+- **Run.** We run the [hosting](#hosting), [large data storage](#storage), [high performance compute](#hpc), the [catalogue](/catalogue/) that takes data access requests, and [federated analysis](/armadillo/).
 - **After.** We give [training](#training), and [keep the catalogue or database running](#sustainability) for at least 5 years after the project.
 
 The centres enter and pseudonymise their own data. We help with the legal and ethics documents and with the data analysis.
@@ -55,13 +55,13 @@ We lead or led the data work package in research projects, for example in [ERDER
 
 Price: part of the project budget.
 
-First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> as soon as you know the call. Tell us the call and its deadline, what data you collect, how much, and how many centres take part. If you know one of our project managers or principal investigators (PIs), please include them.
+First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> as soon as you know the call. Tell us the call and its deadline, what data you collect, how much, and how many centres take part. If you know one of our project managers or [principal investigators (PIs)](/about.html), please include them.
 
 <h2 id="we-run-it-for-you">We run it for you</h2>
 
 <h3 id="hosting">{{ page.offers[1].name }}</h3>
 
-You do not need your own bioinformaticians to run MOLGENIS. The MOLGENIS team at UMCG runs a private server for you as managed hosting. It includes daily backups and support during office hours, with a first response within half a working day.
+You do not need your own bioinformaticians to run MOLGENIS. The MOLGENIS team runs a private server for you as managed hosting. It includes daily backups and support during office hours, with a first response within half a working day.
 
 Our team operates your MOLGENIS or Armadillo server in UMCG's Microsoft Azure environment, under UMCG's information security policies, which include ISO 27001 certification. MOLGENIS can also run [on your own servers](#run-it-yourself) or, for Dutch research institutions, on [SURF Research Cloud](#surf). There you manage it yourself, or our team does the [technical management](#own-infrastructure) for you.
 
@@ -79,7 +79,7 @@ Our team hosts [patient registries](/registry/) for European consortia, such as 
 
 <h3 id="storage">{{ page.offers[2].name }}</h3>
 
-The MOLGENIS team at UMCG stores large data files for your project, such as omics and imaging data. The storage is part of the same platform as our [high performance compute](#hpc), so you can analyse the data where it is stored.
+The MOLGENIS team stores large data files for your project, such as omics and imaging data. The storage is part of the same platform as our [high performance compute](#hpc), so you can analyse the data where it is stored.
 
 The hardware is in the data centre of the University of Groningen (CIT). Our team runs it under the supervision of UMCG. The CIT is not ISO 27001 certified yet.
 
@@ -89,7 +89,7 @@ First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 
 <h3 id="hpc">{{ page.offers[3].name }}</h3>
 
-The MOLGENIS team at UMCG runs high performance compute (HPC) clusters for large-scale genomic analysis, data processing and AI. The clusters have GPUs for AI work. You can run Nextflow pipelines, Jupyter notebooks, RStudio and containers, and schedule large jobs with Slurm. Our team also runs [VIP](/vip/), our pipeline for genome diagnostics, on these clusters for you.
+The MOLGENIS team runs high performance compute (HPC) clusters for large-scale genomic analysis, data processing and AI. The clusters have GPUs for AI work. You can run Nextflow pipelines, Jupyter notebooks, RStudio and containers, and schedule large jobs with Slurm. Our team also runs [VIP](/vip/), our pipeline for genome diagnostics, on these clusters for you.
 
 Do you have sensitive data? There are two ways to analyse it:
 

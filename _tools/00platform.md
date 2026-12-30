@@ -64,7 +64,7 @@ The 'Patient registry' template has these tables ready, for short- and long-read
 
 - [Hosting by our team](/services/#hosting): we run a private server for you.
 - [Start it yourself on SURF Research Cloud](/services/#surf), for Dutch research institutions.
-- [Run it yourself](/services/#run-it-yourself) with Docker Compose, a Linux package or a Helm chart, or [let us help your IT](/services/#own-infrastructure).
+- [Run it yourself](/services/#run-it-yourself) with Docker Compose, a Linux package or a Helm chart, or [let our team do the technical management](/services/#own-infrastructure).
 
 ## Templates: reusable FAIR data models
 
