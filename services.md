@@ -1,9 +1,9 @@
 ---
-title: "Services: data partner, hosting and compute for your research project"
-intro: "The MOLGENIS team at UMCG helps you write the data part of your research grant proposal, and builds and runs the data and compute infrastructure of your project."
+title: "Services: data partner, hosting and compute for your research projects"
+intro: "The MOLGENIS team at UMCG helps you write the data part of research grant proposals, and builds and runs the data and compute infrastructure of your projects."
 layout: blue
 permalink: /services/
-excerpt: "The MOLGENIS team at UMCG helps you write the data part of your research grant proposal and builds and runs the data and compute infrastructure of your project."
+excerpt: "The MOLGENIS team at UMCG helps you write the data part of research grant proposals, and builds and runs the data and compute infrastructure of your projects."
 offers:
   - id: data-work-package
     name: The data work package for your project
@@ -63,13 +63,13 @@ First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 
 <h3 id="hosting">{{ page.offers[1].name }}</h3>
 
-You do not need your own bioinformaticians to run MOLGENIS. The MOLGENIS team runs a private server for you as managed hosting. It includes daily backups and support during office hours, with a first response within half a working day.
+You do not need your own bioinformaticians to run MOLGENIS. The MOLGENIS team at UMCG runs a private server for you as managed hosting. It includes daily backups and support during office hours, with a first response within half a working day.
 
 Our team operates your MOLGENIS or Armadillo server in UMCG's Microsoft Azure environment, under UMCG's information security policies, which include ISO 27001 certification. MOLGENIS can also run [on your own servers](#run-it-yourself) or, for Dutch research institutions, on [SURF Research Cloud](#surf). There you manage it yourself, or our team does the [technical management](#own-infrastructure) for you.
 
 Only need a catalogue for your consortium? Any consortium can join the [shared European catalogue](/catalogue/#join-the-shared-european-catalogue).
 
-Price: a MOLGENIS server costs from €5,000 per year. Extra work, such as configuration, data management and support, is per hour.
+Price: a MOLGENIS or Armadillo server costs from €5,000 per year. Extra work, such as configuration, data management and support, is per hour.
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> for a quote.
 
@@ -81,7 +81,7 @@ Our team hosts [patient registries](/registry/) for European consortia, such as 
 
 <h3 id="storage">{{ page.offers[2].name }}</h3>
 
-The MOLGENIS team stores large data files for your project, such as omics and imaging data. The storage is part of the same platform as our [high performance compute](#hpc), so you can analyse the data where it is stored.
+The MOLGENIS team at UMCG stores large data files for your project, such as omics and imaging data. The storage is part of the same platform as our [high performance compute](#hpc), so you can analyse the data where it is stored.
 
 The hardware is in the data centre of the University of Groningen (CIT). Our team runs it under the supervision of UMCG. The CIT is not ISO 27001 certified yet.
 
@@ -91,7 +91,7 @@ First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 
 <h3 id="hpc">{{ page.offers[3].name }}</h3>
 
-The MOLGENIS team runs high performance compute (HPC) clusters for large-scale genomic analysis, data processing and AI. The clusters have GPUs for AI work. You can run Nextflow pipelines, Jupyter notebooks, RStudio and containers, and schedule large jobs with Slurm. Our team also runs [VIP](/vip/), our pipeline for genome diagnostics, on these clusters for you.
+The MOLGENIS team at UMCG runs high performance compute (HPC) clusters for large-scale genomic analysis, data processing and AI. The clusters have GPUs for AI work. You can run Nextflow pipelines, Jupyter notebooks, RStudio and containers, and schedule large jobs with Slurm. Our team also runs [VIP](/vip/), our pipeline for genome diagnostics, on these clusters for you.
 
 Do you have sensitive data? There are two ways to analyse it:
 
@@ -108,7 +108,9 @@ First step: researchers of UMCG and the University of Groningen [request access]
 
 <h3 id="sustainability">{{ page.offers[4].name }}</h3>
 
-When your project ends, its catalogue or database keeps running for at least 5 years. Our team runs it, so its data stays findable and available.
+When your project ends, its catalogue or database keeps running for at least 5 years. Our team runs it, so its data stays findable and available. You can still change the data, under the normal [hosting conditions](#hosting).
+
+After that period, we archive the data. If the data is large, or if you prefer it, we transfer the data to its original owner, who is then responsible for it.
 
 Price: included when we are a partner in your project. Otherwise it is fee for service.
 
@@ -130,6 +132,8 @@ MOLGENIS can run on your own Linux servers or Kubernetes, or on SURF Research Cl
 
 - **Technical management.** Our team does it for you. We install MOLGENIS, keep it up to date, and solve technical problems. We regularly install it at other hospitals.
 - **Help for your IT.** Your IT runs MOLGENIS, in one of the [ways below](#run-it-yourself), and we help them. For free help on fair use, see [Support](/docs.html#support).
+
+The access that we need depends on the level of support: SSH access to the server, or only an admin account in the application.
 
 Price: technical management is a fixed amount per year. Help for your IT and extra work, such as configuration, are per hour, or paid by a project.
 
