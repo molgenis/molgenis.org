@@ -61,11 +61,15 @@ First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 
 <h2 id="we-run-it-for-you">We run it for you</h2>
 
+MOLGENIS is free and open source, so you can always host it yourself, [on your own servers](#run-it-yourself) or, for Dutch research institutions, on [SURF Research Cloud](#surf). There you manage it yourself, or our team does the [technical management](#own-infrastructure) for you.
+
+If you prefer that we host it, or if you need storage or compute, our team runs these services for you.
+
 <h3 id="hosting">{{ page.offers[1].name }}</h3>
 
 You do not need your own bioinformaticians to run MOLGENIS. The MOLGENIS team at UMCG runs a private server for you as managed hosting. It includes daily backups and support during office hours, with a first response within half a working day.
 
-Our team operates your MOLGENIS or Armadillo server in UMCG's Microsoft Azure environment, under UMCG's information security policies, which include ISO 27001 certification. MOLGENIS can also run [on your own servers](#run-it-yourself) or, for Dutch research institutions, on [SURF Research Cloud](#surf). There you manage it yourself, or our team does the [technical management](#own-infrastructure) for you.
+Our team operates your MOLGENIS or Armadillo server in UMCG's Microsoft Azure environment, under UMCG's information security policies, which include ISO 27001 certification.
 
 Only need a catalogue for your consortium? Any consortium can join the [shared European catalogue](/catalogue/#join-the-shared-european-catalogue).
 
