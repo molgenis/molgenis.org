@@ -16,8 +16,8 @@ data and settings. In the platform's own docs a "schema" is one database. The si
 
 ## Our team
 
-The MOLGENIS team at UMCG. Page copy uses this name, then "our team" or "we". The About page also names the
-Genomics Coordination Center (GCC), the group at UMCG that the team belongs to.
+The MOLGENIS team at UMCG. Page copy uses this name, then "our team" or "we". The About page and the
+data work package section of `/services/` also name the Genomics Coordination Center (GCC), our group at UMCG.
 
 ## Service
 

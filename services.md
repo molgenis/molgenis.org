@@ -39,7 +39,9 @@ Manuals and issue trackers are in [Docs](/docs.html).
 
 <h2 id="data-work-package">{{ page.offers[0].name }}</h2>
 
-The data work package is the part of a research grant proposal about data. The MOLGENIS team at University Medical Center Groningen (UMCG) leads it or contributes to it, as a funded partner in your project.
+The data work package is the part of a research grant proposal about data. The MOLGENIS team at UMCG leads it or contributes to it, as a funded partner in your project.
+
+In the proposal, the partner is University Medical Center Groningen (UMCG), the Netherlands. Our group there is the Genomics Coordination Center (GCC).
 
 What we do:
 
@@ -53,7 +55,7 @@ The centres enter and pseudonymise their own data. We help with the legal and et
 
 We lead or led the data work package in research projects, for example in [ERDERA](/communities.html#erdera), [INTERCEPT](/communities.html#intercept-ihi), [ATHLETE](/communities.html#athlete) and [LongITools](/communities.html#longitools).
 
-Price: part of the project budget.
+Price: part of the project budget. We estimate it with you, from the data you collect and the number of centres that take part.
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> as soon as you know the call. Tell us the call and its deadline, what data you collect, how much, and how many centres take part. If you know one of our project managers or [principal investigators (PIs)](/about.html), please include them.
 
@@ -71,7 +73,7 @@ Price: a MOLGENIS server costs from €5,000 per year. Extra work, such as confi
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> for a quote.
 
-Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf), [Example service agreement](/attachments/MOLGENIS_DVO_annex4_20201120.pdf)
+Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf). You get the service agreement with your quote.
 
 <h3 id="consortium-registry">Host a patient registry for a European consortium</h3>
 
