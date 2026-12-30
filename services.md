@@ -71,6 +71,9 @@ You do not need your own bioinformaticians to run MOLGENIS. The MOLGENIS team at
 
 Our team operates your MOLGENIS or Armadillo server in UMCG's Microsoft Azure environment, under UMCG's information security policies, which include ISO 27001 certification.
 
+We also host [patient registries](/registry/) for European consortia, such as European Reference Networks. The hospitals enter their data in one registry, and you can give each hospital access to only its own patients. After your project, we can [keep the registry running](#sustainability) for at least 5 years.
+{: #consortium-registry}
+
 Only need a catalogue for your consortium? Any consortium can join the [shared European catalogue](/catalogue/#join-the-shared-european-catalogue).
 
 Price: a MOLGENIS or Armadillo server costs from €5,000 per year. Extra work, such as configuration, data management and support, is per hour.
@@ -78,10 +81,6 @@ Price: a MOLGENIS or Armadillo server costs from €5,000 per year. Extra work, 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a> for a quote.
 
 Conditions: [Acceptable Use Conditions (AUP)](/attachments/MOLGENIS_AUP.pdf). You get the service agreement with your quote.
-
-<h3 id="consortium-registry">Host a patient registry for a European consortium</h3>
-
-Our team hosts [patient registries](/registry/) for European consortia, such as European Reference Networks. The hospitals enter their data in one registry, and you can give each hospital access to only its own patients. The [hosting terms](#hosting) are the same as above. After your project, we can [keep the registry running](#sustainability) for at least 5 years.
 
 <h3 id="storage">{{ page.offers[2].name }}</h3>
 
