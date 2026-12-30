@@ -15,7 +15,7 @@ get_started:
 
 MOLGENIS Platform is open-source research data management software, also known as MOLGENIS EMX2, the name of its code. You describe your data model, and the platform creates the database tables, the forms and the API for it right away, with no code to write. Your data is stored in PostgreSQL.
 
-It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it. It is also an open-source REDCap alternative for data capture in observational studies and registries.
+It is for data managers and principal investigators who run a research database for a study, a hospital department or a consortium, and for research software engineers who build apps on top of it.
 
 ## What is a research data platform?
 
