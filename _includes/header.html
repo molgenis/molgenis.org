@@ -52,7 +52,7 @@
         "name": {{ offer.name | jsonify }},
         "description": {{ offer.description | jsonify }},
         "url": "{{ page.url | absolute_url }}#{{ offer.id }}",
-        "provider": { "@type": "Organization", "name": "Genomics Coordination Center, UMCG" }
+        "provider": { "@type": "Organization", "name": "MOLGENIS team, UMCG" }
       }{% unless forloop.last %},{% endunless %}{% endfor %}
     ]
   }

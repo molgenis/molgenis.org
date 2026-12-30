@@ -48,7 +48,7 @@ Most of our users work in health research, but the platform is not limited to he
 
 Link each patient to their samples, each sample to the experiments done on it, and each experiment to the files it produced, as RD3, the rare disease database on the [Registry page](/registry/), does. You can then ask one question across all of them, such as which RNA files you have from patients with a certain diagnosis.
 
-The 'Patient registry' template has these tables ready, for short- and long-read genome sequencing, RNA sequencing and optical genome mapping. For other data, such as proteomics or imaging, you add your own tables. The files can stay on your own storage, and the database records where each one is.
+The 'Patient registry' template has these tables ready, for short- and long-read genome sequencing, RNA sequencing and optical genome mapping. For other data, such as proteomics or imaging, you add your own tables. The files can stay on your own storage, or go to our [large data storage](/services/#storage). The database records where each one is.
 
 ## How it compares to other solutions
 

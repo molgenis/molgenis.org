@@ -25,4 +25,4 @@ MOLGENIS is free and open source (LGPLv3). You do not need your own bioinformati
 
 ## Services
 
-- [Services]({{ '/services/' | absolute_url }}): hosting, large data storage, HPC and AI, sustainability after your project, SURF Research Cloud, help to run it on your own infrastructure, training and help
+- [Services]({{ '/services/' | absolute_url }}): the data work package for your grant proposal, hosting, large data storage, high performance compute (HPC) and AI, sustainability after your project, FAIR data management and training, technical management and help for your IT, SURF Research Cloud

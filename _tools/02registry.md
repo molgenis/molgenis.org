@@ -14,7 +14,7 @@ get_started:
   - {name: Source code, url: "https://github.com/molgenis/molgenis-emx2"}
 ---
 
-MOLGENIS Registry is open-source patient registry software, also used as a research database. It manages the clinical data, samples, omics and imaging data of patients and healthy research participants, over time. Several European Reference Networks use it as their rare disease registry. Several consortia use it to describe their cohorts, samples and experiments in detail, down to the files in their data lake. You can then search across all of it at once, and select data for analysis.
+MOLGENIS Registry is open-source patient registry software, also used as a research database. It manages the clinical data, samples, omics and imaging data of patients and healthy research participants, over time. Several European Reference Networks use it as their rare disease registry. Several consortia use it to describe their cohorts, samples and experiments in detail, down to the files in their data lake. You can then search across all of it at once, and select data for analysis. Our team can also [store your large omics and imaging files](/services/#storage).
 
 It is for principal investigators, project managers and data managers who set up a registry for a disease or a network of hospitals. It is also open-source EDC software, for electronic data capture in observational clinical research, and a REDCap alternative. If your patients fill in questionnaires in REDCap, you can load that data into MOLGENIS with a script, and link it to their samples, images and omics data.
 
@@ -53,7 +53,7 @@ A patient registry collects the same information about every patient with a cert
 
 A university hospital can run all its research registries on one MOLGENIS server.
 
-- **On your own servers, or hosted by us.** Your IT installs it on Linux or Kubernetes, and [we can help](/services/#own-infrastructure). Or [our team hosts it](/services/#hosting) at UMCG, under UMCG's information security policies, which include ISO 27001 certification.
+- **On your own servers, or hosted by us.** Your IT installs it on Linux or Kubernetes, and [we can help](/services/#own-infrastructure). Or [our team operates it for you](/services/#hosting) in UMCG's Microsoft Azure environment, under UMCG's information security policies, which include ISO 27001 certification.
 - **Access rights per registry.** Each registry is its own database, with its own managers, editors and viewers. Some users can see only counts, not patients. Staff sign in with their hospital account through OpenID Connect.
 - **Several hospitals in one registry.** Give each hospital a role that sees and edits only its own patients, while the coordinating centre sees all of them. Or give each hospital its own registry, as NESTOR does for hereditary cancer risk.
 
