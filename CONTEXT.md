@@ -14,10 +14,27 @@ A ready-made data model you load into the platform when you create a database, s
 data and settings. In the platform's own docs a "schema" is one database. The site does not use
 "schema" in that sense.
 
+## Our team
+
+The MOLGENIS team at UMCG. Page copy uses this name, then "our team" or "we". The About page and the
+data work package section of `/services/` also name the Genomics Coordination Center (GCC), our group at UMCG.
+
 ## Service
 
-What our team or SURF does for you, free or paid: hosting, the SURF Research Cloud template route, HPC,
-large data storage, sustainability after a project, training and help. Each offer states its terms. A public instance, such as molgeniscatalogue.org, is not a service. A consortium can join the shared catalogue; that sits with its community, and `/services/` links to it.
+What our team or SURF does for you, free or paid: the data work package, hosting, large data storage, HPC,
+sustainability after a project, FAIR data management and training, technical management and help for your
+IT, and the SURF Research Cloud template route. Each offer states its terms. A public instance, such as molgeniscatalogue.org, is not a service. A consortium can join the shared catalogue; that sits with its community, and `/services/` links to it.
+
+## Data work package
+
+The part of a grant proposal about data, which our team leads or contributes to as a funded project
+partner.
+
+## Technical management
+
+Our team installs MOLGENIS on your own servers or on SURF Research Cloud, keeps it up to date, and solves
+technical problems, for a fixed amount per year. When the server runs in UMCG's Azure
+environment, the word is "hosting".
 
 ## Guide
 
@@ -44,7 +61,8 @@ we build for that field, such as rare disease or cohort studies.
 ## Partner
 
 An organisation or a funded project we build MOLGENIS with. Every partner belongs to at least one
-community. We do not split partners into projects and organisations.
+community. We do not split partners into projects and organisations. In a grant project, our own team is the
+"data partner" or "project partner" of that project.
 
 ## Registry
 
