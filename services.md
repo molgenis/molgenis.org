@@ -121,11 +121,13 @@ First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 
 <h2 id="we-help-you">We help you</h2>
 
+You manage your own data or your own server, and our team does the part that you need help with. That can be a training session for your data managers, or the technical management of your server all year. Small questions are free, and we offer a first call to scope the work: see [Support](/docs.html#support).
+
 <h3 id="training">{{ page.offers[5].name }}</h3>
 
 We help you make your data FAIR: findable, accessible, interoperable and reusable. We model your data, load it, and harmonise it with the data of other centres. We also give training sessions.
 
-Price: per hour, or paid by a project. Small questions are free, see [Support](/docs.html#support).
+Price: per hour, or paid by a project.
 
 First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>.
 
@@ -134,7 +136,7 @@ First step: email <a href="mailto:support@molgenis.org">support@molgenis.org</a>
 MOLGENIS can run on your own Linux servers or Kubernetes, or on SURF Research Cloud. There you have two options:
 
 - **Technical management.** Our team does it for you. We install MOLGENIS, keep it up to date, and solve technical problems. We regularly install it at other hospitals.
-- **Help for your IT.** Your IT runs MOLGENIS, in one of the [ways below](#run-it-yourself), and we help them. For free help on fair use, see [Support](/docs.html#support).
+- **Help for your IT.** Your IT runs MOLGENIS, in one of the [ways below](#run-it-yourself), and we help them.
 
 The access that we need depends on the level of support: SSH access to the server, or only an admin account in the application.
 
